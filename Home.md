@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Home
 
-> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T10:17:06Z`
+> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T12:06:25Z`
 
 Welcome to the official **AeroDebrief** operational documentation for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and squadron instructors.
 
@@ -33,6 +33,7 @@ flowchart LR
 | **[4. 3D Tacview Debrief & Tactical Vectors](3D-Tacview-Debrief-and-Tactical-Vectors)** | Loading `.acmi` / `.zip.acmi` / `.aerodebrief.zip` files, navigating 3D terrain & camera modes (`Free Orbit`, `Follow Unit`, `Cockpit`, `Dogfight`), enabling `Heading` / `Velocity` / `Pilot LOS` vectors (`1`/`2`/`5` min), `Altitude History` curtains, `90°` G-vectors, SAM threat domes, and the Primary vs Secondary engagement HUD. |
 | **[5. Audio Studio & Radio Consent](Audio-Studio-and-Radio-Consent)** | Mastering `PINNED MIX`, automatic primary control channel pinning, `Mute All` & `SOLO`, `ACTIVE NOW` vs `HISTORY` aircraft rosters, multi-crew intercom (`ICS`), DVR waveform & spectral tools, and automatic SRS `AllowRecord` voice privacy masking (`NO-REC` / `MASKED`). |
 | **[6. Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)** | Applying `Update Now` / `Later` notifications, System Tray & Daemon Manager update controls, locating logs (`%APPDATA%\AeroDebrief\logs`) and archives (`%APPDATA%\AeroDebrief\Archive`), and resolving common setup questions. |
+| **[7. Questions & Answers (Q&A)](Questions-and-Answers)** | Quick answers covering general capabilities, Beta enrollment, multi-user SRS & Tacview connections, 3D replay & voice privacy masking, archive sharing, and support links. |
 
 ---
 
@@ -41,7 +42,8 @@ flowchart LR
 - **Latest Stable Download:** [`AeroDebrief.exe` (Latest Release)](https://github.com/shalevohad/aerodebrief-releases/releases/latest/download/AeroDebrief.exe)
 - **Latest Rolling Beta:** [`AeroDebrief.exe` (`beta-latest`)](https://github.com/shalevohad/aerodebrief-releases/releases/download/beta-latest/AeroDebrief.exe)
 - **Beta Enrollment Portal:** [https://aerodebrief-licensing.shalev-ohad.workers.dev/](https://aerodebrief-licensing.shalev-ohad.workers.dev/)
+- **Support Development:** [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
 
 ---
 
-*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T10:17:06Z*
+*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T12:06:25Z*

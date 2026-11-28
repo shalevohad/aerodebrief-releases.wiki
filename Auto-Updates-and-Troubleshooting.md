@@ -1,6 +1,6 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T10:17:06Z`
+> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T12:06:25Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
@@ -63,6 +63,8 @@ Open `%APPDATA%\AeroDebrief\Archive`, send them the single **`.aerodebrief.zip`*
 ### Q: What should I include when reporting an issue during the Beta?
 Include your **AeroDebrief version** (shown in the top bar / System Tray), whether you are on the `beta` or `releases` channel, steps to reproduce, and the latest log file from **`%APPDATA%\AeroDebrief\logs\aerodebrief.log`**.
 
+> Looking for more answers? See the full **[Questions & Answers (Q&A)](Questions-and-Answers)** guide.
+
 ---
 
-*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T10:17:06Z*
+*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T12:06:25Z*

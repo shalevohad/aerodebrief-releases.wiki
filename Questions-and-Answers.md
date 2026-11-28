@@ -1,0 +1,84 @@
+# Questions & Answers (Q&A)
+
+> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T12:06:25Z`
+
+This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
+
+---
+
+## 1. General
+
+### What is AeroDebrief?
+**AeroDebrief** is a self-contained Windows application that records and replays **DCS World** flight geometry (**Tacview**) and multi-channel **SimpleRadio Standalone (SRS)** voice communications in one synchronized 3D and audio workspace—with live DVR rewind, multi-server capture, and single-file `.aerodebrief.zip` mission sharing.
+
+### Does a DCS or SRS server need any special server-side mod?
+**No.** AeroDebrief connects as a standard passive client to existing **SRS** and **Tacview Real-Time Telemetry** ports. Server administrators do not need to install any custom scripts, plugins, or mods.
+
+### What happens if I close my browser tab during a mission?
+**Your recording keeps running safely.** All live capture, DVR buffering, and `Stop & Save` archiving run inside the **Windows System Tray Daemon** (`AeroDebrief.exe`). Right-click the AeroDebrief radar icon near your Windows clock and select **Open Dashboard** to reconnect anytime.
+
+---
+
+## 2. Installation & Beta Approval
+
+### Where should I place `AeroDebrief.exe`?
+Place `AeroDebrief.exe` in a dedicated user-writable folder such as `C:\AeroDebrief\` or `%LOCALAPPDATA%\Programs\AeroDebrief\`. Avoid launching it directly from a temporary ZIP preview window or `C:\Program Files\` so in-place self-updates can replace the executable cleanly.
+
+### How do I enroll my PC in the Beta program?
+1. Launch `AeroDebrief.exe` so the **Workstation Beta Enrollment** screen opens automatically.
+2. Enter your **Full Name**, **Email**, and **Squadron / Unit** and click **`Submit Enrollment`** (or click **`Open Registration Page`** to finish in the **[AeroDebrief Beta Enrollment Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/)**).
+3. Your workstation starts in **`Pending`** status until approved. Once approved, the dashboard unlocks automatically (or click **`Refresh Status`**).
+
+### Why does Windows SmartScreen or my browser show a first-launch prompt?
+- **SmartScreen:** New releases may trigger a Windows SmartScreen prompt before reputation builds. Always verify your download against `SHA256SUMS.txt` using `Get-FileHash .\AeroDebrief.exe -Algorithm SHA256`, then click **More info** -> **Run anyway**.
+- **Local HTTPS:** AeroDebrief serves its local dashboard over `https://localhost:5001` so Web Audio and WebGL 2 work reliably. Proceeding to `localhost` connects strictly to your own local `AeroDebrief.exe` process.
+
+---
+
+## 3. Live SRS & Tacview Multi-User Connections
+
+### Can multiple squadron members record the same live DCS/SRS server at the same time?
+**Yes.** Each AeroDebrief instance uses an independent identity and standard SRS protocol handshake so multiple pilots, instructors, and controllers can connect to the same SRS and Tacview server simultaneously without colliding or polluting each other's rosters.
+
+### Why can I hear SRS radio live, but 3D Tacview telemetry is missing or delayed?
+1. Confirm that the DCS server has **Tacview Real-Time Telemetry** enabled (default TCP port `42674`).
+2. Many multiplayer servers enforce a **Tacview real-time password** (enter it in Connect Hub) or a **10-minute anti-cheat export delay**—AeroDebrief automatically aligns delayed telemetry, or you can merge your local `.zip.acmi` file from `%USERPROFILE%\Documents\Tacview` with your recorded SRS audio after the sortie.
+
+### How many live servers can AeroDebrief record simultaneously?
+You can supervise and record up to **8 simultaneous live DCS/SRS servers** from Connect Hub, or plan unattended captures in the **Scheduled Tasks** tab.
+
+---
+
+## 4. 3D Replay & Voice Privacy Masking
+
+### Why does a pilot's voice sound muffled with a `NO-REC` / `MASKED` badge?
+That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief respects their privacy choice in real time by masking their voice audio while keeping transmission timing visible on the timeline. For organized squadron debriefs, ask participating pilots to enable **`Allow Record`** in SRS.
+
+### What tactical overlays are available in the 3D viewport?
+Debrief Studio supports **Free Orbit**, **Follow Unit**, **Cockpit**, and **Dogfight** cameras, **Heading** / **Velocity** / **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO SAM threat domes, and a **Primary vs Secondary** target engagement HUD.
+
+---
+
+## 5. Archives & Exports
+
+### Where are my recordings stored, and how do I share a debrief?
+Saved missions are stored in `%APPDATA%\AeroDebrief\Archive` as self-contained **`.aerodebrief.zip`** files (containing both Tacview telemetry and synchronized radio audio). Send that single `.aerodebrief.zip` file to any squadron mate—they can drop it into their `%APPDATA%\AeroDebrief\Archive` folder and click **`Sync Recording Folders`** in Connect Hub.
+
+### Can I load existing `.acmi` or `.zip.acmi` files without live SRS audio?
+**Yes.** Drop `.acmi` or `.zip.acmi` files into `%APPDATA%\AeroDebrief\Archive` (or import them from Connect Hub) to analyze them in full 3D Debrief Studio.
+
+---
+
+## 6. Auto-Updates & Support
+
+### How do auto-updates and `releases` vs `beta` channels work?
+AeroDebrief checks your selected channel (`releases` for verified stable builds, or `beta` for early-access builds) at startup and in the background. When an update is ready, click **`Update Now`** (or **`Update & Restart Now`**) in the Web Dashboard or System Tray menu—AeroDebrief verifies the **SHA-256 checksum** over HTTPS before replacing `AeroDebrief.exe` and restarting.
+
+### Where can I report a bug, request a feature, or support development?
+- **Bug Reports & Feature Requests:** Open an issue on **[GitHub Issues](https://github.com/shalevohad/aerodebrief-releases/issues)** and include your AeroDebrief version, channel (`releases` or `beta`), steps to reproduce, and `%APPDATA%\AeroDebrief\logs\aerodebrief.log`.
+- **Beta Enrollment Portal:** **[https://aerodebrief-licensing.shalev-ohad.workers.dev/](https://aerodebrief-licensing.shalev-ohad.workers.dev/)**
+- **Support Development:** **[Buy Me a Coffee](https://buymeacoffee.com/shalevohad)**
+
+---
+
+*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T12:06:25Z*

@@ -12,6 +12,8 @@
   * [Audio Studio & Radio Consent](Audio-Studio-and-Radio-Consent)
 * **Maintenance & Support**
   * [Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)
+  * [Questions & Answers (Q&A)](Questions-and-Answers)
+  * [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
 
 ---
-*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T10:17:06Z*
+*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T12:06:25Z*
