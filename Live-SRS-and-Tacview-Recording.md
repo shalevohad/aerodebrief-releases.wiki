@@ -1,0 +1,64 @@
+# Live SRS & Tacview Recording
+
+> **Applicable Release:** `v1.0.1` (`beta`) — Updated `2026-11-28T08:07:18Z`
+
+AeroDebrief captures live **SimpleRadio Standalone (SRS)** voice communications and real-time **Tacview** 3D flight telemetry directly from your workstation—no server-side SRS recording plugin is required.
+
+---
+
+## 1. Connecting via Connect Hub
+
+Open **Connect Hub** in the Web Dashboard to start a live session:
+
+### Browse Online DCS Servers
+- The **Server Browser** lists active online DCS servers with player counts, mission titles, DCS version badges, password status (`All` / `Open` / `Locked` filter), and live SRS port reachability.
+- **Sortable & Resizable Columns:** Sort by players, ping, or server name, filter by search text, and jump across pages (`50` / `100` / `200` rows per page).
+- **Right-Click Context Menu:** Right-click any server row for quick actions:
+  - **`Connect`** — Connects both SRS radio audio and live Tacview telemetry (prompts for server/Tacview password if locked).
+  - **`Connect Audio-Only`** — Connects immediately to the SRS radio server without requiring a Tacview telemetry password.
+  - **`Discover Instances`** — Probes paired multi-instance ports on the same host (for squadrons running multiple DCS/SRS servers on offset ports).
+  - **`Schedule`** — Pre-fills a scheduled recording window for that server.
+  - **`Copy IP:Port`** / **`Copy Server Name`** — Copies connection details to your clipboard.
+- *Optional ED Account Sync:* To include official Eagle Dynamics master list servers across all DCS versions, sign in with your ED credentials in Server Browser settings (supports standard 2FA verification codes; credentials are protected locally on your Windows account).
+
+### Direct IP / LAN Connection
+- Switch to **Direct IP / LAN** to enter a custom hostname or IP address, **SRS Port** (default `5002`), and **Tacview Real-Time Telemetry Port** (default `42674`).
+- Use **Probe / Discover** to verify port reachability before starting capture; unreachable endpoints are reported honestly as `'Unreachable'`.
+
+### Password-Protected Servers & Mid-Session Tacview Connect
+- If a server's Tacview stream requires a password, AeroDebrief prompts you before connecting (passwords are used only in memory for that session and are never written to disk) and always offers **`Connect Audio-Only (No Password)`** if you only need radio capture.
+- Already recording audio-only? You can attach or re-authenticate the live Tacview telemetry stream mid-session without interrupting radio recording.
+
+---
+
+## 2. Multi-Server Background Recording
+
+- **Up to 8 Concurrent Servers:** AeroDebrief can record up to **8 distinct `(Host, DcsPort, SrsPort)` servers simultaneously** in the background.
+- **Browser-Independent Capture:** Closing the browser tab or switching between live servers in the Web Dashboard does **not** stop active recorders—the Windows System Tray Daemon owns every recording stream.
+- **Automatic Mission Rollover:** When a confirmed Tacview mission change occurs (new mission title, map theatre, or reference time), AeroDebrief automatically splits and finalizes the completed sortie archive and begins a fresh recording for the new mission.
+
+---
+
+## 3. Live DVR Time-Shift
+
+While a live session is recording, the Debrief Studio operates as a **real-time tactical DVR**:
+
+- **Live `REC` Frontier vs `PLAYHEAD`:** A pulsing red **`REC`** line marks the live incoming edge of the mission, while the cyan **`PLAYHEAD`** shows your current playback position.
+- **Rewind Mid-Flight:** Click anywhere earlier on the waveform, drag the minimap, or click an earlier transmission in the **Activity Log** to review an engagement or radio call that just happened—live recording continues uninterrupted in the background, and new waveform peaks keep growing at the `REC` frontier.
+- **Snap Back to Live:** Click the **`RETURN TO LIVE (-Ns)`** pill (or **`Follow Live`**) to jump your playhead back to real-time monitoring.
+
+---
+
+## 4. `Stop & Save` Daemon-Owned Archiving
+
+When your mission concludes, click **`End Session ▾`** in the top bar (or use the recorder card in Connect Hub) to choose how to close the session:
+
+- **`Stop & Save`:**
+  - Hands archive finalization directly to the **System Tray Daemon**—even if you close your browser tab while a multi-hour mission is compressing, the daemon finishes packaging your `.aerodebrief.zip` / `.zip.acmi` archive safely in the background.
+  - Encodes discrete radio transmissions into compact, high-clarity **Ogg Opus (`24 kbit/s` VBR)** voice clips alongside full timeline metadata, speaker presence history, waveform peaks, and Tacview telemetry—reducing multi-hour archive sizes by ~85% while keeping instant playback.
+- **`Disconnect (No Save)`:**
+  - Stops the live connection immediately and discards temporary session buffers without creating an archive entry.
+
+---
+
+*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:07:18Z*
