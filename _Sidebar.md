@@ -1,5 +1,5 @@
 ### AeroDebrief User Wiki
-**`v1.0.1`** • `beta`
+**`v1.0.2`** • `beta`
 
 * **[Home & Overview](Home)**
 * **Getting Started**
@@ -14,4 +14,4 @@
   * [Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)
 
 ---
-*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:37:47Z*
+*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T10:17:06Z*

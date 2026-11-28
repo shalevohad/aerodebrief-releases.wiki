@@ -1,6 +1,6 @@
 # Live SRS & Tacview Recording
 
-> **Applicable Release:** `v1.0.1` (`beta`) — Updated `2026-11-28T08:37:47Z`
+> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T10:17:06Z`
 
 AeroDebrief captures live **SimpleRadio Standalone (SRS)** voice communications and real-time **Tacview** 3D flight telemetry directly from your workstation—no server-side SRS recording plugin is required.
 
@@ -61,4 +61,4 @@ When your mission concludes, click **`End Session ▾`** in the top bar (or use 
 
 ---
 
-*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:37:47Z*
+*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T10:17:06Z*
