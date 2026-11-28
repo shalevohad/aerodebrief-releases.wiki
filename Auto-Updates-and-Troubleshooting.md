@@ -1,6 +1,6 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T12:06:25Z`
+> **Applicable Release:** `v1.0.3` (`beta`) — Updated `2026-11-28T12:36:32Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
@@ -67,4 +67,4 @@ Include your **AeroDebrief version** (shown in the top bar / System Tray), wheth
 
 ---
 
-*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T12:06:25Z*
+*Applicable Release: v1.0.3 (beta) — Updated 2026-11-28T12:36:32Z*

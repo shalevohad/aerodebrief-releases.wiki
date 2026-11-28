@@ -1,6 +1,6 @@
 # 3D Tacview Debrief & Tactical Vectors
 
-> **Applicable Release:** `v1.0.2` (`beta`) — Updated `2026-11-28T12:06:25Z`
+> **Applicable Release:** `v1.0.3` (`beta`) — Updated `2026-11-28T12:36:32Z`
 
 AeroDebrief features a built-in **3D Terrain & Tactical Flight Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, waveform timeline, and dogfight energy telemetry.
 
@@ -67,4 +67,4 @@ Select a **Primary Aircraft** (and click a second unit or opponent to set the **
 
 ---
 
-*Applicable Release: v1.0.2 (beta) — Updated 2026-11-28T12:06:25Z*
+*Applicable Release: v1.0.3 (beta) — Updated 2026-11-28T12:36:32Z*
