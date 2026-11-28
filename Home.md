@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Home
 
-> **Applicable Release:** `v1.0.1` (`beta`) — Updated `2026-11-28T08:07:18Z`
+> **Applicable Release:** `v1.0.1` (`beta`) — Updated `2026-11-28T08:37:47Z`
 
 Welcome to the official **AeroDebrief** operational documentation for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and squadron instructors.
 
@@ -27,7 +27,7 @@ flowchart LR
 
 | Guide | What You Will Learn |
 | :--- | :--- |
-| **[1. Installation & Beta Program Enrollment](Installation-and-Beta-Program-Enrollment)** | Downloading `AeroDebrief.exe`, verifying SHA-256 checksums, launching the System Tray Daemon, enrolling via the [Beta Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/), understanding Hardware ID (`HWID`) approval states, and switching between `Release` and `Beta` channels. |
+| **[1. Installation & Beta Program Enrollment](Installation-and-Beta-Program-Enrollment)** | Downloading `AeroDebrief.exe`, verifying SHA-256 checksums, launching the System Tray Daemon, submitting app-initiated Beta enrollment, understanding workstation approval states, and switching between `Release` and `Beta` channels. |
 | **[2. Live SRS & Tacview Recording](Live-SRS-and-Tacview-Recording)** | Discovering online servers in Connect Hub, connecting to password-protected or audio-only sessions, supervising multi-server recordings, rewinding live sorties with DVR time-shift, and saving archives cleanly with `Stop & Save`. |
 | **[3. Scheduled Recordings](Scheduled-Recordings)** | Planning unattended squadron mission captures in the `Scheduled Tasks` tab—creating, viewing, editing, enabling/disabling, and manually stopping scheduled recordings. |
 | **[4. 3D Tacview Debrief & Tactical Vectors](3D-Tacview-Debrief-and-Tactical-Vectors)** | Loading `.acmi` / `.zip.acmi` / `.aerodebrief.zip` files, navigating 3D terrain & camera modes (`Free Orbit`, `Follow Unit`, `Cockpit`, `Dogfight`), enabling `Heading` / `Velocity` / `Pilot LOS` vectors (`1`/`2`/`5` min), `Altitude History` curtains, `90°` G-vectors, SAM threat domes, and the Primary vs Secondary engagement HUD. |
@@ -44,4 +44,4 @@ flowchart LR
 
 ---
 
-*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:07:18Z*
+*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:37:47Z*

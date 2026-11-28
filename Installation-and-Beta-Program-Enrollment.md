@@ -1,6 +1,6 @@
 # Installation & Beta Program Enrollment
 
-> **Applicable Release:** `v1.0.1` (`beta`) — Updated `2026-11-28T08:07:18Z`
+> **Applicable Release:** `v1.0.1` (`beta`) — Updated `2026-11-28T08:37:47Z`
 
 This guide walks through downloading **AeroDebrief**, launching the **Windows System Tray Daemon**, enrolling your workstation in the **Beta Program**, and switching between the **Stable (`releases`)** and **Beta (`beta`)** update channels.
 
@@ -41,30 +41,31 @@ AeroDebrief is distributed as a single, self-contained Windows 64-bit executable
 
 ## 3. Enrolling in the Beta Program
 
-Beta access and hardware-authorized live recording use a simple workstation enrollment workflow tied to your PC's **Hardware ID (`HWID`)**:
+Beta access and authorized live recording use a streamlined workstation enrollment workflow initiated directly from `AeroDebrief.exe`—no manual identifier copying is required:
 
-### Option A — Enroll Directly Inside AeroDebrief
-1. Launch `AeroDebrief.exe` and view the **Beta Program Activation** card in the Web Dashboard.
-2. Review your workstation's read-only **Hardware ID** (click **`Copy HWID`** if you want a copy for your records).
-3. Enter your **Full Name**, **Email**, and **Squadron / Unit**, then click **Submit**.
+### Option A — Enroll Directly Inside AeroDebrief (Recommended)
+1. Download and launch `AeroDebrief.exe` so the **Workstation Beta Enrollment** card opens in the Web Dashboard.
+2. Enter your **Full Name**, **Email**, and **Squadron / Unit**, then click **`Submit Enrollment`**.
 
-### Option B — Enroll via the Web Portal
-1. Open the **[AeroDebrief Beta Enrollment Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/)** in your browser.
-2. Copy your **Hardware ID** from the AeroDebrief activation screen (`Copy HWID`), paste it into the enrollment form along with your name, email, and squadron, and submit your request.
+### Option B — Open the Registration Page from AeroDebrief
+1. Launch `AeroDebrief.exe` and view the **Workstation Beta Enrollment** card in the Web Dashboard.
+2. Click **`Open Registration Page`** inside AeroDebrief. Your browser opens the **[AeroDebrief Beta Enrollment Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/)** with your workstation token attached automatically.
+3. Enter your **Callsign / Full Name**, **Email Address**, and **Squadron / Unit**, then click **`Submit Enrollment`**.
+4. *(Note: Visiting [https://aerodebrief-licensing.shalev-ohad.workers.dev/](https://aerodebrief-licensing.shalev-ohad.workers.dev/) directly before launching `AeroDebrief.exe` provides the download link and quick-start steps to launch the application first.)*
 
 ---
 
-## 4. Hardware ID (`HWID`) Approval States
+## 4. Workstation Beta Approval States
 
 Your workstation displays one of the following clear activation states:
 
 | State | Meaning & Next Step |
 | :--- | :--- |
-| **`Unregistered`** | This workstation has not submitted a Beta enrollment request yet. Complete the enrollment form in-app or at [https://aerodebrief-licensing.shalev-ohad.workers.dev/](https://aerodebrief-licensing.shalev-ohad.workers.dev/). |
-| **`Pending`** | Your request has been received and is awaiting administrator review. The dashboard checks automatically every 45 seconds while open, or you can click **`Refresh Status`** anytime. |
+| **`Unregistered`** | This workstation has not submitted a Beta enrollment request yet. Launch `AeroDebrief.exe` and click **`Submit Enrollment`** (or **`Open Registration Page`**). |
+| **`Pending`** | Your request has been received and is awaiting administrator review. The dashboard checks automatically every 45 seconds while open (and whenever you return focus to the window), or you can click **`Refresh Status`** anytime. |
 | **`Approved`** | Your workstation is authorized! Full Connect Hub, live SRS/Tacview recording, scheduled tasks, and Beta channel updates are unlocked. |
-| **`Rejected`** | The enrollment request could not be approved (for example, incomplete unit/contact details). Reach out to your squadron representative or the AeroDebrief team with your `HWID`. |
-| **`Revoked`** | Authorization for this `HWID` was deactivated by an administrator. Live recording is paused immediately until re-authorized. |
+| **`Rejected`** | The enrollment request could not be approved (for example, incomplete unit/contact details). Reach out to your squadron representative or the AeroDebrief team with the email address used during enrollment. |
+| **`Revoked`** | Authorization for this workstation was deactivated by an administrator. Live recording is paused immediately until re-authorized. |
 
 ---
 
@@ -80,4 +81,4 @@ Once your workstation is approved:
 
 ---
 
-*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:07:18Z*
+*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:37:47Z*

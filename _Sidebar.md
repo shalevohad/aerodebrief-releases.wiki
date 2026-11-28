@@ -14,4 +14,4 @@
   * [Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)
 
 ---
-*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:07:18Z*
+*Applicable Release: v1.0.1 (beta) — Updated 2026-11-28T08:37:47Z*
