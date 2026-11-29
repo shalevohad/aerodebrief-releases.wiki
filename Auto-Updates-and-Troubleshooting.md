@@ -1,6 +1,6 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.0.3` (`beta`) — Updated `2026-11-28T12:36:32Z`
+> **Applicable Release:** `v1.0.4` (`beta`) — Updated `2026-11-29T13:01:10Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
@@ -55,7 +55,7 @@ AeroDebrief runs a secure local web server (`https://localhost:5001`) on your ow
 2. Some competitive multiplayer servers enforce a **Tacview real-time password** or a **10-minute anti-cheat export delay**—AeroDebrief automatically synchronizes detected export delays, or you can merge your local `%USERPROFILE%\Documents\Tacview` `.zip.acmi` file with your recorded SRS audio post-flight!
 
 ### Q: Why does one pilot's voice sound deep and muffled with a `MASKED` / `NO-REC` badge?
-That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief automatically masks their voice in real time to honor their privacy choice while keeping transmission timing visible for comms-flow awareness. To record unmasked voice in organized squadron events, ask participating pilots to enable **`Allow Record`** in their SRS client.
+That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief automatically masks their voice in real time to honor their privacy choice while keeping transmission timing visible for comms-flow awareness. To record natural voice in organized squadron events, ask participating pilots to enable **`Allow Record`** in their SRS client.
 
 ### Q: How do I share a recorded debrief with another squadron member?
 Open `%APPDATA%\AeroDebrief\Archive`, send them the single **`.aerodebrief.zip`** file for that mission, and have them place it in their `%APPDATA%\AeroDebrief\Archive` folder and click **`Sync Recording Folders`** (or open the file directly in Debrief Studio).
@@ -67,4 +67,4 @@ Include your **AeroDebrief version** (shown in the top bar / System Tray), wheth
 
 ---
 
-*Applicable Release: v1.0.3 (beta) — Updated 2026-11-28T12:36:32Z*
+*Applicable Release: v1.0.4 (beta) — Updated 2026-11-29T13:01:10Z*

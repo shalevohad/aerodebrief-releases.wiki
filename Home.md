@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Home
 
-> **Applicable Release:** `v1.0.3` (`beta`) — Updated `2026-11-28T12:36:32Z`
+> **Applicable Release:** `v1.0.4` (`beta`) — Updated `2026-11-29T13:01:10Z`
 
 Welcome to the official **AeroDebrief** operational documentation for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and squadron instructors.
 
@@ -46,4 +46,4 @@ flowchart LR
 
 ---
 
-*Applicable Release: v1.0.3 (beta) — Updated 2026-11-28T12:36:32Z*
+*Applicable Release: v1.0.4 (beta) — Updated 2026-11-29T13:01:10Z*

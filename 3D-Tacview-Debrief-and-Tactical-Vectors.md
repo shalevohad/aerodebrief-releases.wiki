@@ -1,6 +1,6 @@
 # 3D Tacview Debrief & Tactical Vectors
 
-> **Applicable Release:** `v1.0.3` (`beta`) — Updated `2026-11-28T12:36:32Z`
+> **Applicable Release:** `v1.0.4` (`beta`) — Updated `2026-11-29T13:01:10Z`
 
 AeroDebrief features a built-in **3D Terrain & Tactical Flight Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, waveform timeline, and dogfight energy telemetry.
 
@@ -67,4 +67,14 @@ Select a **Primary Aircraft** (and click a second unit or opponent to set the **
 
 ---
 
-*Applicable Release: v1.0.3 (beta) — Updated 2026-11-28T12:36:32Z*
+## 5. One-Click Bidirectional Desktop Tacview Sync (`Sync Tacview`)
+
+If you also run **Tacview Desktop** on the same Windows PC, click **`Sync Tacview`** in the Debrief Studio toolbar to pair AeroDebrief's audio/radio timeline with your desktop Tacview viewport:
+
+- **Zero Separate Add-On Installer:** `AeroDebrief.exe` remains a **100% single standalone executable**. Whenever Tacview Desktop is detected on your PC, AeroDebrief automatically provisions and enables the lightweight **Tacview Sync Bridge** Lua add-on—no manual script copying or separate add-on installer required.
+- **Automatic Launch & Mission Loading:** Clicking **`Sync Tacview`** automatically launches or connects to Tacview Desktop and opens your active `.acmi` / `.zip.acmi` sortie or live telemetry stream.
+- **Bidirectional Time, Playback & Target Sync:** Scrubbing the timeline, toggling play/pause, or selecting **Primary** / **Secondary** aircraft in either AeroDebrief or Tacview Desktop immediately synchronizes the other window.
+
+---
+
+*Applicable Release: v1.0.4 (beta) — Updated 2026-11-29T13:01:10Z*
