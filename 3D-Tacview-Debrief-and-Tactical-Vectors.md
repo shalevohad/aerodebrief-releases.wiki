@@ -1,8 +1,8 @@
 # 3D Tacview Debrief & Tactical Vectors
 
-> **Applicable Release:** `v1.0.4` (`beta`) — Updated `2026-11-29T13:01:10Z`
+> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T10:54:40Z`
 
-AeroDebrief features a built-in **3D Terrain & Tactical Flight Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, waveform timeline, and dogfight energy telemetry.
+AeroDebrief features a built-in **Military Tactical Radar Scope & 3D DTM Tacview Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, DVR waveform timeline, and dogfight energy telemetry.
 
 ---
 
@@ -18,63 +18,90 @@ You can open post-flight recordings from **Connect Hub** or directly inside the 
 - **Audio ↔ Tacview Offset Alignment:**
   - Merging separate radio and Tacview recordings—or connecting to a server with an anti-cheat Tacview export delay? AeroDebrief detects server export delays automatically and provides live **`±Xs`** offset fine-tuning so missile launches and `"Fox 3"` calls line up to the second.
 - **Mission Route & Threat Plan Overlays (`.dtc` / `.cf` / `.miz`):**
-  - Load DCS Data Cartridge (`.dtc`), CombatFlite (`.cf`), or DCS Mission (`.miz`) files across all DCS theatres to overlay planned steerpoints, flight routes, bullseyes, and pre-briefed threat rings directly onto the 3D/2D map.
+  - Load DCS Data Cartridge (`.dtc`), CombatFlite (`.cf`), or DCS Mission (`.miz`) files across all DCS theatres to overlay planned steerpoints, flight routes, bullseyes, and pre-briefed threat rings directly onto the 2D/3D battlefield.
 
 ---
 
-## 2. 3D Terrain Presets & Camera Modes
+## 2. 2D Flat Military Radar Scope (Default View)
 
-### Terrain & Map Styles
-Switch effortlessly between **3D Terrain** (with exaggerated hypsometric mountain relief and sky dome) and **2D Tactical Charts**:
-- **`Tacview 3D`** — Deep-navy tactical hypsometric 3D terrain relief optimized for blue/red air combat contrast.
-- **`Satellite 3D`** — Photorealistic 3D satellite elevation relief for low-level terrain masking and strike debriefs.
-- **`Dark 3D`** — Low-glare night/instrument 3D relief.
-- **`Flat Grid` / `2D Tactical Chart`** — Plan-view CombatFlite-style theatre chart for BVR timeline geometry and GCI/AWACS picture review.
+![AeroDebrief 2D Military Radar Scope](images/radar-scope-2d-overview.jpg)
 
-### Camera Modes
-Select your viewpoint from the viewport toolbar:
-- **`Free Orbit`:** Freely pan, tilt, zoom, and orbit anywhere across the theatre (`fit-to-session` automatically frames active units when opening a sortie).
-- **`Follow Unit`:** Locks the camera anchor smoothly onto your selected primary aircraft while allowing 360° orbit inspection around the jet.
-- **`Cockpit`:** Places the camera inside the selected aircraft's 6-DOF attitude frame (pitch, bank, yaw) so you see the horizon and bandits from the pilot's seat.
-- **`Dogfight`:** Automatically keeps **both** your Primary aircraft and your Secondary opponent framed together in 3D space throughout merges, one-circle/two-circle fights, and missile defense—with smart self-lock prevention and nearest-opponent selection.
+By default, Debrief Studio opens in a crisp **2D Flat North-Up Military Radar Scope** engineered for instant AWACS / GCI situational awareness, BVR timeline geometry, and zero-clutter air picture analysis:
+
+- **C2 Tactical Track Symbology:** Coalition-coded (`Blue`, `Red`, `Neutral`) military track icons with live heading/velocity orientation, active missile tracks, and pulsing **`ON AIR`** radio rings whenever a pilot transmits on SRS.
+- **Adjustable `Ghost Tail` (`0–12`) Slider:** Dial discrete trailing track history dots (`0` through `12` steps) to read turn radius, crank geometry, and cold/hot transitions at a glance without cluttering the scope.
+- **Time-Based `Lead Vector` (`0–120s`) Slider:** Project each aircraft's predicted future position over a live-adjustable `0–120s` lookahead window to visualize intercept geometry and lead-pursuit tracks.
+- **3 Military Label Styles (`Radar Block` / `Tactical Full` / `Minimal`):**
+  - **`Radar Block`** *(auto-linked by default in 2D Radar Scope)* — Compact C2/ATC data block displaying callsign, flight level/altitude, and airspeed.
+  - **`Tactical Full`** — Expanded combat readout including airframe type, altitude, Mach/IAS, heading, and tactical state.
+  - **`Minimal`** — Ultra-clean callsign tags for dense multi-flight engagements.
+- **`Label Declutter` Toggle:** Automatic 2D spatial de-confliction prevents overlapping data blocks inside crowded merges while keeping primary and transmitting aircraft prioritized.
+- **Persistent Preferences:** Your preferred 2D/3D view mode, label style, declutter state, `Ghost Tail` length, `Lead Vector` duration, and map overlays are saved automatically on your workstation across sessions.
 
 ---
 
-## 3. Tactical Vectors, Altitude Curtains & Threat Domes
+## 3. 3D DTM Terrain, Independent Elevation Contours & Camera Modes
 
-Use the **`Vectors`**, **`Alt History`**, and overlay controls in the map toolbar to visualize aircraft energy and sightlines:
+![AeroDebrief 3D DTM Terrain and Elevation Contours](images/terrain-3d-dtm-contours.jpg)
+
+Switch seamlessly from the 2D Radar Scope into full **3D DTM Terrain** to evaluate low-level terrain masking, mountain valley approaches, and vertical BFM geometry:
+
+### Theme-Adaptive 3D DTM & Independent Contours
+- **Clean Light / Dark DTM Relief (Zero Satellite Clutter):** Hypsometric digital terrain relief adapts automatically to your Windows **Light** or **Dark** theme—delivering clear ridgelines and valley depth without noisy satellite imagery obscuring tracks or labels.
+- **Independent `3D DTM Relief` & `Elevation Contours` Toggles:** Enable or disable 3D shaded relief and topographic elevation contour lines independently in either 2D or 3D mode.
+- **`DCS World` Terrain Profile & Local Caching:** Theatre-aware elevation rendering with automatic local tile caching keeps panning, orbiting, and zooming fluid throughout long multi-hour sorties.
+- **Coalition Visibility Filters (`Blue` / `Red` / `Neutral`):** Toggle individual coalitions on or off in one click to isolate friendly formations, inspect enemy air picture, or run fog-of-war instructor reviews.
+- **Right Vertical Control Rail & Responsive Top Strips:** Compact right-edge control rail and responsive top viewport strips keep every radar, terrain, and vector toggle within reach without crowding the tactical display.
+
+### Camera Modes & Integrated `Cockpit (F5)`
+- **`Free Orbit`:** Pan, tilt, zoom, and orbit freely across the theatre (`fit-to-session` automatically frames active units when loading a mission).
+- **`Follow Unit` (Locked Primary Orbit):** Anchors the camera smoothly onto your selected **Primary** aircraft while letting you orbit `360°` around the jet.
+- **`Dogfight` (Locked Primary/Pair Orbit) & `Swap Pri/Sec` (`X`):** Keeps **both** your Primary aircraft and Secondary target framed together throughout merges, one-circle/two-circle fights, and missile defense—press **`X`** (or click **`Swap Pri/Sec`**) at any instant to flip Primary and Secondary perspective.
+- **Integrated `Cockpit (F5)`:** Press **`F5`** (or select **`Cockpit`**) to jump straight inside the Primary aircraft's 6-DOF attitude frame (pitch, bank, yaw) to inspect horizon references and bandit sightlines from the pilot's seat.
+
+---
+
+## 4. 2D/3D Tactical BRAA / Slant-Range Ruler, Shift Laser Pointer & Context Menu
+
+![AeroDebrief 2D and 3D Tactical BRAA Ruler and Shift Laser Ping](images/tactical-braa-ruler-laser.jpg)
+
+Measure exact engagement geometry and guide squadron debrief discussions directly inside the 2D or 3D viewport:
+
+- **2D/3D Tactical BRAA & Slant-Range Ruler:**
+  - **Magnetic Unit Snap:** Click near any aircraft or ground unit to snap the ruler's start or end anchor magnetically to live moving tracks—or click any point on the map for static bullseye/waypoint measurements.
+  - **Live Rubber-Band Preview:** After placing the first anchor, a live measurement beam follows your mouse cursor across the battlefield until you place the second anchor (press **`Escape`** or click **`Clear`** to dismiss cleanly).
+  - **3D Slant-Range Right-Triangle & Callout Pill:** In 3D mode, AeroDebrief renders the full horizontal-plus-vertical right triangle between the two altitudes alongside a high-contrast tactical callout showing **`BRG`** (magnetic/true bearing), **`Ground Range`**, **`Slant Range`**, **`ΔALT`** (altitude separation), **`Elevation Angle`**, **`Aspect`**, **`Vc`** (closure velocity), and **`ETA`**.
+- **`Shift` Red Laser Pointer & Geo-Anchored Attention Ping:**
+  - **Hold `Shift`:** Projects a crisp red instructor laser pointer onto the 2D/3D terrain so you can highlight flight paths, SAM envelopes, or crank points during live briefings.
+  - **`Shift + Left-Click`:** Drops an expanding geo-anchored attention ping directly on the battlefield coordinate for effortless visual callouts.
+- **Context-Aware Right-Click Menu:** Right-click any track or map location to immediately assign **Primary** / **Secondary** target, measure **BRAA / Slant Range** from that unit, lock **Follow** or **Cockpit (F5)** view, or jump straight to the aircraft's radio channels.
+
+---
+
+## 5. Tactical Vectors, Altitude Curtains, Threat Domes & Engagement HUD
+
+Use the **`Vectors`**, **`Alt History`**, and overlay controls to analyze energy state, sightlines, and weapon engagements:
 
 - **Aircraft Tactical Vectors (`1` / `2` / `5` min):**
-  - **`Heading` Vector:** Projects where the aircraft's nose is pointing over a `1`, `2`, or `5`-minute lookahead scale.
-  - **`Velocity` (`Vector Line`):** Projects the aircraft's true 3D flight-path velocity vector (immediately revealing Angle-of-Attack / drift in high-G turns) scaled to `1`, `2`, or `5` minutes.
-  - **`Pilot LOS` (Line of Sight):** Renders the pilot's helmet/head look direction when recorded in ACMI telemetry, showing whether the pilot had visual tally inside a merge.
-- **90° Body-Frame G-Vector & Wingtip Ribbons:**
-  - Displays a perpendicular canopy lift vector (`90°` in the aircraft's body frame) whose length scales with instantaneous G-load, paired with 3D wingtip maneuver ribbons to compare turn-plane alignment during BFM.
-- **Altitude History Curtains (`Alt History` `10s–300s`):**
-  - Draws translucent coalition-colored (`Blue` / `Red`) 3D vertical curtains from each selected aircraft's flight path down to ground/sea level over a live-adjustable `10s–300s` trailing window—making altitude trades, dives, and crank profiles unmistakable.
-- **NATO Ground Meshes, 3D SAM Threat Domes & Live `ON AIR` Rings:**
-  - Visualizes ground/naval units with NATO symbology, translucent 3D Surface-to-Air Missile engagement domes, active weapon trajectories, and pulsing 3D **`ON AIR`** rings around any aircraft currently transmitting on SRS.
+  - **`Heading` Vector:** Projects aircraft nose pointing direction over a `1`, `2`, or `5`-minute scale.
+  - **`Velocity` (`Vector Line`):** Projects true 3D flight-path velocity (immediately revealing Angle-of-Attack / drift in high-G maneuvers).
+  - **`Pilot LOS` (Line of Sight):** Displays the pilot's helmet/head look vector when recorded in ACMI telemetry.
+- **90° Body-Frame G-Vector & Wingtip Ribbons:** Displays a perpendicular canopy lift vector (`90°` in the aircraft's body frame) scaled to instantaneous G-load, paired with 3D wingtip maneuver ribbons to compare turn-plane alignment during BFM.
+- **Altitude History Curtains (`Alt History` `10s–300s`):** Renders translucent coalition-colored (`Blue` / `Red`) vertical curtains from each aircraft's track down to ground/sea level over a live-adjustable `10s–300s` trailing window.
+- **NATO Ground Meshes, 3D SAM Threat Domes & Live `ON AIR` Rings:** Visualizes ground and naval units with NATO symbology, translucent 3D Surface-to-Air Missile engagement domes, active weapon trajectories, and pulsing **`ON AIR`** radio transmit rings.
+- **Primary vs Secondary Target Engagement HUD:**
+  - **`Telemetry 1 / Telemetry 2` Readout:** Side-by-side real-time comparison of IAS/Mach, Altitude, G-load, AoA, turn rate, slant range, aspect angle, closure rate, and altitude delta.
+  - **Specific Mechanical Energy (`Energy Es`) Chart:** Tracks altitude plus kinetic energy trends across the merge to pinpoint exact energy-bleed or overtake moments.
+  - **Synchronized Bottom Dock:** Resize or collapse the full-width bottom **`Activity Log & Spectral Analyzer`** dock directly below the viewport to jump straight to key radio calls or weapon events.
 
 ---
 
-## 4. Primary vs Secondary Target Engagement HUD
+## 6. Native Desktop Tacview Bidirectional Sync & Live Radio Overlay
 
-Select a **Primary Aircraft** (and click a second unit or opponent to set the **Secondary Target**) to unlock head-to-head tactical telemetry:
+Already running **Tacview Desktop** on your Windows PC? Click **`Sync Tacview`** in the Debrief Studio toolbar to pair AeroDebrief's audio timeline with native Tacview Desktop—complete with automatic installation detection, bidirectional aircraft selection, green **`ON-AIR <freq> MHz`** aircraft beacons, and an interactive **`AERODEBRIEF RADIO`** pinned frequencies HUD (`LIVE` / `MUTE`).
 
-- **`Telemetry 1 / Telemetry 2` Engagement HUD:** Side-by-side real-time readout comparing IAS/Mach, Altitude, G-load, AoA, turn rate, slant range, aspect angle, closure rate, and altitude delta between Primary and Secondary units.
-- **Specific Mechanical Energy (`Energy Es`) Chart:** Compares altitude + kinetic energy state trends across the engagement so instructors can pinpoint exact energy-bleed or overtake moments.
-- **Synchronized Bottom Dock:** Resize or collapse the full-width bottom **`Activity Log & Spectral Analyzer`** dock right below the 3D viewport to step straight to key radio calls or weapon events.
+See the full illustrated walkthrough in **[Live SRS & Tacview Recording — Native Desktop Tacview Sync & Live Radio Overlay](Live-SRS-and-Tacview-Recording#5-native-desktop-tacview-bidirectional-sync--live-radio-overlay)**.
 
 ---
 
-## 5. One-Click Bidirectional Desktop Tacview Sync (`Sync Tacview`)
-
-If you also run **Tacview Desktop** on the same Windows PC, click **`Sync Tacview`** in the Debrief Studio toolbar to pair AeroDebrief's audio/radio timeline with your desktop Tacview viewport:
-
-- **Zero Separate Add-On Installer:** `AeroDebrief.exe` remains a **100% single standalone executable**. Whenever Tacview Desktop is detected on your PC, AeroDebrief automatically provisions and enables the lightweight **Tacview Sync Bridge** Lua add-on—no manual script copying or separate add-on installer required.
-- **Automatic Launch & Mission Loading:** Clicking **`Sync Tacview`** automatically launches or connects to Tacview Desktop and opens your active `.acmi` / `.zip.acmi` sortie or live telemetry stream.
-- **Bidirectional Time, Playback & Target Sync:** Scrubbing the timeline, toggling play/pause, or selecting **Primary** / **Secondary** aircraft in either AeroDebrief or Tacview Desktop immediately synchronizes the other window.
-
----
-
-*Applicable Release: v1.0.4 (beta) — Updated 2026-11-29T13:01:10Z*
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*

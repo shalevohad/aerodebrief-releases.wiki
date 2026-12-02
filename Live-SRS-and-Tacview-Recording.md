@@ -1,6 +1,6 @@
 # Live SRS & Tacview Recording
 
-> **Applicable Release:** `v1.0.4` (`beta`) — Updated `2026-11-29T13:01:10Z`
+> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T10:54:40Z`
 
 AeroDebrief captures live **SimpleRadio Standalone (SRS)** voice communications and real-time **Tacview** 3D flight telemetry directly from your workstation—no server-side SRS recording plugin is required.
 
@@ -61,4 +61,25 @@ When your mission concludes, click **`End Session ▾`** in the top bar (or use 
 
 ---
 
-*Applicable Release: v1.0.4 (beta) — Updated 2026-11-29T13:01:10Z*
+## 5. Native Desktop Tacview Bidirectional Sync & Live Radio Overlay
+
+![AeroDebrief Native Desktop Tacview Live Radio HUD Overlay](images/native-tacview-radio-overlay.jpg)
+
+If you have **Tacview Desktop** installed on the same Windows workstation, AeroDebrief pairs directly with your native Tacview viewport—bringing live SRS radio awareness straight into Tacview's 3D scene without any separate add-on installer:
+
+- **Automatic Installation Detection & Zero External Installer:**
+  - AeroDebrief automatically detects whether Tacview Desktop is installed on your PC and enables the **`Sync Tacview`** controls only when a verified installation is present.
+  - `AeroDebrief.exe` remains a **100% single standalone executable**—whenever Tacview Desktop is detected, AeroDebrief automatically provisions and enables its lightweight native radio/sync add-on with zero manual script copying.
+- **Launch with a Specific Recording or Live Telemetry:**
+  - Click **`Sync Tacview`** from an archived debrief to launch (or connect to) native Tacview Desktop and open that exact `.acmi` / `.zip.acmi` recording automatically.
+  - During a live DCS session, **`Sync Tacview`** attaches native Tacview straight to your active telemetry stream while keeping playback time locked to AeroDebrief's DVR playhead.
+- **Bidirectional Time, Playback & Aircraft Selection Sync:**
+  - Scrubbing the timeline, toggling play/pause, or selecting **Primary** / **Secondary** aircraft in either AeroDebrief or native Tacview Desktop immediately synchronizes the other window.
+- **Green `ON-AIR <freq> MHz` Aircraft Beacon:**
+  - Whenever a pilot transmits on SRS, native Tacview Desktop renders a crisp green **`ON-AIR <freq> MHz`** callout beacon directly above the transmitting aircraft in 3D space so you can identify speakers instantly during busy merges or GCI check-ins.
+- **Interactive `AERODEBRIEF RADIO` Pinned Frequencies HUD (`LIVE` / `MUTE`):**
+  - A compact military HUD inside native Tacview Desktop lists your pinned SRS frequencies in real time, highlights active transmitters, and lets you click any frequency right inside Tacview to bidirectionally toggle **`LIVE`** / **`MUTE`** in AeroDebrief's Audio Studio.
+
+---
+
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*
