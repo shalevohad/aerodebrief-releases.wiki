@@ -1,6 +1,6 @@
 # 3D Tacview Debrief & Tactical Vectors
 
-> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T12:40:13Z`
+> **Applicable Release:** `v1.0.6` (`beta`) — Updated `2026-12-02T21:10:16Z`
 
 AeroDebrief features a built-in **Military Tactical Radar Scope & 3D DTM Tacview Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, DVR waveform timeline, and dogfight energy telemetry.
 
@@ -80,7 +80,7 @@ Measure exact engagement geometry and guide squadron debrief discussions directl
   - **3D Slant-Range Right-Triangle & Callout Pill:** In 3D mode, AeroDebrief renders the full horizontal-plus-vertical right triangle between the two altitudes alongside a high-contrast tactical callout showing **`BRG`** (magnetic/true bearing), **`Ground Range`**, **`Slant Range`**, **`ΔALT`** (altitude separation), **`Elevation Angle`**, **`Aspect`**, **`Vc`** (closure velocity), and **`ETA`**.
 - **Pure Red `Shift` Laser Pointer Dot & Geo-Anchored Attention Ping:**
   - **Hold `Shift`:** Replaces the standard OS pointer strictly over the tactical map canvas with a pure, glowing **red briefing laser dot** (with zero distracting outer ring or crosshair lines), making it effortless to point out flight paths, SAM envelopes, or crank points during live briefings. Leaving the map canvas or hovering toolbar/HUD controls immediately restores your normal cursor.
-  - **`Shift + Left-Click`:** Drops an expanding geo-anchored attention ping directly on the battlefield coordinate for effortless visual callouts.
+  - **`Shift + Left-Click`:** Drops an expanding geo-anchored attention ping directly on the battlefield coordinate for effortless visual callouts—and when clicked on an aircraft, automatically performs smart briefing selection (**Primary** if none is selected, **Secondary** if Primary is already active, or replaces **Secondary** with the newly clicked aircraft while leaving clicks on open terrain, ground units, or already-selected slots as ping-only).
 - **Context-Aware Right-Click Menu:** Right-click any track or map location to immediately assign **Primary** / **Secondary** target, measure **BRAA / Slant Range** from that unit, toggle **`Compass Rose`** or label modes, lock **Follow** or **Cockpit (F5)** view, or jump straight to the aircraft's radio channels.
 
 ---
@@ -111,4 +111,4 @@ See the full illustrated walkthrough in **[Live SRS & Tacview Recording — Nati
 
 ---
 
-*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T12:40:13Z*
+*Applicable Release: v1.0.6 (beta) — Updated 2026-12-02T21:10:16Z*
