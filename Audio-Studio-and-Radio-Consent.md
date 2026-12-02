@@ -1,8 +1,12 @@
 # Audio Studio & Radio Consent
 
-> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T10:54:40Z`
+> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T12:40:13Z`
 
 The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and debrief instructors studio-grade control over dozens of simultaneous **SimpleRadio Standalone (SRS)** frequencies and multi-crew intercoms.
+
+![AeroDebrief Multi-Channel Audio Studio, Pinned Mix and Step-On Clash Radar](images/audio-studio-and-clash-radar.png)
+
+*Multi-Channel Audio Studio showing the right-hand `PINNED MIX` (`L | C | R` stereo pan, `SOLO`, and `M` mute controls), `Active Comms` / `NETWORKS` directory, live `Spectral Analyzer`, and `Step-On Clash Radar` (`Split L/R`) alongside the synchronized multi-peak DVR waveform.*
 
 ---
 
@@ -60,4 +64,4 @@ AeroDebrief strictly respects pilot recording privacy in multiplayer communities
 
 ---
 
-*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T12:40:13Z*

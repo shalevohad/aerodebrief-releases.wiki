@@ -16,4 +16,4 @@
   * [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
 
 ---
-*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T12:40:13Z*

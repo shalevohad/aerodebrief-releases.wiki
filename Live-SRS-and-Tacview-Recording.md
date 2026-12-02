@@ -1,6 +1,6 @@
 # Live SRS & Tacview Recording
 
-> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T10:54:40Z`
+> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T12:40:13Z`
 
 AeroDebrief captures live **SimpleRadio Standalone (SRS)** voice communications and real-time **Tacview** 3D flight telemetry directly from your workstation—no server-side SRS recording plugin is required.
 
@@ -63,7 +63,9 @@ When your mission concludes, click **`End Session ▾`** in the top bar (or use 
 
 ## 5. Native Desktop Tacview Bidirectional Sync & Live Radio Overlay
 
-![AeroDebrief Native Desktop Tacview Live Radio HUD Overlay](images/native-tacview-radio-overlay.jpg)
+![AeroDebrief Live Tacview Sync, Telemetry Controls and Launch Bar](images/radar-display-controls.png)
+
+*Debrief Studio top bar and radar display controls—highlighting `Sync`, `Radio FX`, `Tacview Socket`, and `Launch Tacview (Recording)` alongside right-rail Display settings for seamless pairing with Native Desktop Tacview.*
 
 If you have **Tacview Desktop** installed on the same Windows workstation, AeroDebrief pairs directly with your native Tacview viewport—bringing live SRS radio awareness straight into Tacview's 3D scene without any separate add-on installer:
 
@@ -82,4 +84,4 @@ If you have **Tacview Desktop** installed on the same Windows workstation, AeroD
 
 ---
 
-*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T12:40:13Z*

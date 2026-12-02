@@ -1,8 +1,12 @@
 # Scheduled Recordings
 
-> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T10:54:40Z`
+> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T12:40:13Z`
 
 Squadron commanders, instructors, and mission planners can automate unattended mission recordings in advance using **Scheduled Tasks** in **Connect Hub**.
+
+![AeroDebrief Connect Hub with Local Background Engine and Scheduled Tasks](images/hub-and-debrief-archive.png)
+
+*Connect Hub showing the top `Local Background Engine: Ready` tray bar together with navigation between the DCS Server Browser, Direct IP / LAN, `Scheduled Tasks`, and the Offline Debriefs Archive.*
 
 ---
 
@@ -47,4 +51,4 @@ If a squadron mission finishes ahead of its planned end window:
 
 ---
 
-*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T12:40:13Z*

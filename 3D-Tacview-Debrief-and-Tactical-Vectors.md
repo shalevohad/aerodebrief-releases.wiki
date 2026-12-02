@@ -1,6 +1,6 @@
 # 3D Tacview Debrief & Tactical Vectors
 
-> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T10:54:40Z`
+> **Applicable Release:** `v1.0.5` (`beta`) — Updated `2026-12-02T12:40:13Z`
 
 AeroDebrief features a built-in **Military Tactical Radar Scope & 3D DTM Tacview Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, DVR waveform timeline, and dogfight energy telemetry.
 
@@ -22,12 +22,16 @@ You can open post-flight recordings from **Connect Hub** or directly inside the 
 
 ---
 
-## 2. 2D Flat Military Radar Scope (Default View)
+## 2. 2D Flat Military Radar Scope & 4-Edge Perimeter Military Compass (Default View)
 
-![AeroDebrief 2D Military Radar Scope](images/radar-scope-2d-overview.jpg)
+![AeroDebrief 2D Military Radar Scope and Perimeter Compass](images/radar-scope-2d-overview.png)
 
 By default, Debrief Studio opens in a crisp **2D Flat North-Up Military Radar Scope** engineered for instant AWACS / GCI situational awareness, BVR timeline geometry, and zero-clutter air picture analysis:
 
+- **4-Edge Rectangular Viewport-Perimeter Military Compass Frame:**
+  - Wraps all four edges of the tactical viewport in a translucent military radar bezel with corner L-brackets, inward `5°` / `10°` / `30°` bearing ticks, edge-aligned cardinals (`N` / `E` / `S` / `W`) and `030`–`330` numeric labels, keeping the center of the tactical scope completely unobstructed.
+  - Features a prominent outward **North (`000°`)** orientation chevron, a fixed top-center lubber notch (**`UP XXX°`**) that updates continuously as you rotate the camera, and coalition-colored Primary/Secondary **3-digit heading bugs & pills** projected cleanly onto the perimeter bezel.
+  - Toggleable anytime from the **`Display`** popover or the right-click map context menu (**`Compass Rose`**), with your preference persisted automatically across sessions.
 - **C2 Tactical Track Symbology:** Coalition-coded (`Blue`, `Red`, `Neutral`) military track icons with live heading/velocity orientation, active missile tracks, and pulsing **`ON AIR`** radio rings whenever a pilot transmits on SRS.
 - **Adjustable `Ghost Tail` (`0–12`) Slider:** Dial discrete trailing track history dots (`0` through `12` steps) to read turn radius, crank geometry, and cold/hot transitions at a glance without cluttering the scope.
 - **Time-Based `Lead Vector` (`0–120s`) Slider:** Project each aircraft's predicted future position over a live-adjustable `0–120s` lookahead window to visualize intercept geometry and lead-pursuit tracks.
@@ -36,22 +40,25 @@ By default, Debrief Studio opens in a crisp **2D Flat North-Up Military Radar Sc
   - **`Tactical Full`** — Expanded combat readout including airframe type, altitude, Mach/IAS, heading, and tactical state.
   - **`Minimal`** — Ultra-clean callsign tags for dense multi-flight engagements.
 - **`Label Declutter` Toggle:** Automatic 2D spatial de-confliction prevents overlapping data blocks inside crowded merges while keeping primary and transmitting aircraft prioritized.
-- **Persistent Preferences:** Your preferred 2D/3D view mode, label style, declutter state, `Ghost Tail` length, `Lead Vector` duration, and map overlays are saved automatically on your workstation across sessions.
+- **Persistent Preferences:** Your preferred 2D/3D view mode, compass frame, label style, declutter state, `Ghost Tail` length, `Lead Vector` duration, and map overlays are saved automatically on your workstation across sessions.
 
 ---
 
-## 3. 3D DTM Terrain, Independent Elevation Contours & Camera Modes
+## 3. 3D DTM Terrain, Independent Elevation Contours, Display Controls & Camera Modes
 
-![AeroDebrief 3D DTM Terrain and Elevation Contours](images/terrain-3d-dtm-contours.jpg)
+![AeroDebrief 3D DTM Terrain and Elevation Contours](images/terrain-3d-dtm-contours.png)
 
 Switch seamlessly from the 2D Radar Scope into full **3D DTM Terrain** to evaluate low-level terrain masking, mountain valley approaches, and vertical BFM geometry:
 
-### Theme-Adaptive 3D DTM & Independent Contours
+### Theme-Adaptive 3D DTM, Independent Contours & Radar Display Controls
+
+![AeroDebrief Radar Display, DCS Terrain Profile and Scope Controls](images/radar-display-controls.png)
+
 - **Clean Light / Dark DTM Relief (Zero Satellite Clutter):** Hypsometric digital terrain relief adapts automatically to your Windows **Light** or **Dark** theme—delivering clear ridgelines and valley depth without noisy satellite imagery obscuring tracks or labels.
 - **Independent `3D DTM Relief` & `Elevation Contours` Toggles:** Enable or disable 3D shaded relief and topographic elevation contour lines independently in either 2D or 3D mode.
 - **`DCS World` Terrain Profile & Local Caching:** Theatre-aware elevation rendering with automatic local tile caching keeps panning, orbiting, and zooming fluid throughout long multi-hour sorties.
 - **Coalition Visibility Filters (`Blue` / `Red` / `Neutral`):** Toggle individual coalitions on or off in one click to isolate friendly formations, inspect enemy air picture, or run fog-of-war instructor reviews.
-- **Right Vertical Control Rail & Responsive Top Strips:** Compact right-edge control rail and responsive top viewport strips keep every radar, terrain, and vector toggle within reach without crowding the tactical display.
+- **Right Vertical Control Rail & `Display` Popover:** Compact right-edge control rail opens crisp left-anchored **`Display`** and **`Layers`** popovers—putting `Radar Scope`, `Compass Rose`, `Label Style`, `Label Declutter`, `Ghost Tail`, `Lead Vector`, `3D DTM Relief`, `Elevation Contours`, and `DCS World` Terrain Profile controls within immediate reach without crowding the tactical display.
 
 ### Camera Modes & Integrated `Cockpit (F5)`
 - **`Free Orbit`:** Pan, tilt, zoom, and orbit freely across the theatre (`fit-to-session` automatically frames active units when loading a mission).
@@ -63,7 +70,7 @@ Switch seamlessly from the 2D Radar Scope into full **3D DTM Terrain** to evalua
 
 ## 4. 2D/3D Tactical BRAA / Slant-Range Ruler, Shift Laser Pointer & Context Menu
 
-![AeroDebrief 2D and 3D Tactical BRAA Ruler and Shift Laser Ping](images/tactical-braa-ruler-laser.jpg)
+![AeroDebrief 2D and 3D Tactical BRAA Slant-Range Ruler](images/tactical-braa-ruler.png)
 
 Measure exact engagement geometry and guide squadron debrief discussions directly inside the 2D or 3D viewport:
 
@@ -71,10 +78,10 @@ Measure exact engagement geometry and guide squadron debrief discussions directl
   - **Magnetic Unit Snap:** Click near any aircraft or ground unit to snap the ruler's start or end anchor magnetically to live moving tracks—or click any point on the map for static bullseye/waypoint measurements.
   - **Live Rubber-Band Preview:** After placing the first anchor, a live measurement beam follows your mouse cursor across the battlefield until you place the second anchor (press **`Escape`** or click **`Clear`** to dismiss cleanly).
   - **3D Slant-Range Right-Triangle & Callout Pill:** In 3D mode, AeroDebrief renders the full horizontal-plus-vertical right triangle between the two altitudes alongside a high-contrast tactical callout showing **`BRG`** (magnetic/true bearing), **`Ground Range`**, **`Slant Range`**, **`ΔALT`** (altitude separation), **`Elevation Angle`**, **`Aspect`**, **`Vc`** (closure velocity), and **`ETA`**.
-- **`Shift` Red Laser Pointer & Geo-Anchored Attention Ping:**
-  - **Hold `Shift`:** Projects a crisp red instructor laser pointer onto the 2D/3D terrain so you can highlight flight paths, SAM envelopes, or crank points during live briefings.
+- **Pure Red `Shift` Laser Pointer Dot & Geo-Anchored Attention Ping:**
+  - **Hold `Shift`:** Replaces the standard OS pointer strictly over the tactical map canvas with a pure, glowing **red briefing laser dot** (with zero distracting outer ring or crosshair lines), making it effortless to point out flight paths, SAM envelopes, or crank points during live briefings. Leaving the map canvas or hovering toolbar/HUD controls immediately restores your normal cursor.
   - **`Shift + Left-Click`:** Drops an expanding geo-anchored attention ping directly on the battlefield coordinate for effortless visual callouts.
-- **Context-Aware Right-Click Menu:** Right-click any track or map location to immediately assign **Primary** / **Secondary** target, measure **BRAA / Slant Range** from that unit, lock **Follow** or **Cockpit (F5)** view, or jump straight to the aircraft's radio channels.
+- **Context-Aware Right-Click Menu:** Right-click any track or map location to immediately assign **Primary** / **Secondary** target, measure **BRAA / Slant Range** from that unit, toggle **`Compass Rose`** or label modes, lock **Follow** or **Cockpit (F5)** view, or jump straight to the aircraft's radio channels.
 
 ---
 
@@ -104,4 +111,4 @@ See the full illustrated walkthrough in **[Live SRS & Tacview Recording — Nati
 
 ---
 
-*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T10:54:40Z*
+*Applicable Release: v1.0.5 (beta) — Updated 2026-12-02T12:40:13Z*
