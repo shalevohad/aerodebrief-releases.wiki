@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Home
 
-> **Applicable Release:** `v1.0.6` (`beta`) — Updated `2026-12-02T21:10:16Z`
+> **Applicable Release:** `v1.0.7` (`beta`) — Updated `2026-12-03T17:54:03Z`
 
 Welcome to the official **AeroDebrief** operational documentation for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and squadron instructors.
 
@@ -21,9 +21,9 @@ flowchart LR
     DAEMON <--> STUDIO["AeroDebrief Web Dashboard\n(Connect Hub + 3D Tacview + Audio Studio)"]
 ```
 
-1. **Windows System Tray Daemon (`AeroDebrief.exe`):** Runs quietly beside your Windows clock. Because all live network capture and file archiving run inside this background daemon, closing or refreshing your browser tab never interrupts an active recording or scheduled squadron mission.
+1. **Windows System Tray Daemon (`AeroDebrief.exe`):** Runs quietly beside your Windows clock with **Silent Idle-Aware Auto-Updates** (`Auto-Update When Idle`) and a built-in **One-Click GitHub Bug Reporter**. Because all live network capture and file archiving run inside this background daemon, closing or refreshing your browser tab never interrupts an active recording or scheduled squadron mission.
 2. **Connect Hub & SQLite Debriefs Archive:** Your mission control center for browsing online DCS servers, connecting via Direct IP/LAN, managing up to **8 simultaneous live server recordings**, configuring **Scheduled Recordings**, and opening or syncing saved debrief archives indexed in your local SQLite catalog.
-3. **Debrief Studio (2D/3D Military Radar, DTM Tacview & Audio Studio):** Your tactical analysis environment combining a default **2D Flat Military Radar Scope** (`Radar Block` / `Tactical Full` / `Minimal` labels, `Ghost Tail`, `Lead Vector`, `Label Declutter`, and a **4-Edge Rectangular Viewport-Perimeter Military Compass Frame** with 3-digit heading bugs), theme-adaptive **3D DTM Terrain & Independent Elevation Contours**, **2D/3D Tactical BRAA / Slant-Range Ruler**, pure red **`Shift` Laser Pointer** dot & Attention Ping, bidirectional **Native Desktop Tacview Live Radio HUD**, a **Multi-Channel Radio Mixer & DVR Waveform**, an **Interactive Activity Log**, **Spectral Analyzer**, **Clash Radar**, and **Frequency History Graph**.
+3. **Debrief Studio (2D/3D Military Radar, DTM Tacview & Audio Studio):** Your tactical analysis environment combining a default **2D Flat Military Radar Scope** (`Radar Block` / `Tactical Full` / `Minimal` labels, `Ghost Tail`, `Lead Vector`, `Label Declutter`, and a **4-Edge Rectangular Viewport-Perimeter Military Compass Frame** with 3-digit heading bugs), theme-adaptive **3D DTM Terrain & Independent Elevation Contours**, **2D/3D Tactical BRAA / Slant-Range Ruler**, pure red **`Shift` Laser Pointer** dot & Attention Ping, bidirectional **Native Desktop Tacview Live Radio HUD**, a **Multi-Channel Radio Mixer & DVR Waveform**, **Local Offline Whisper Speech AI & Live/Archive Subtitles**, an **Interactive Activity Log** with spoken-word search, **Spectral Analyzer**, **Clash Radar**, **Frequency Load / Comms Density Heatmap**, and **Frequency History Graph**.
 
 ---
 
@@ -35,8 +35,8 @@ flowchart LR
 | **[2. Live SRS & Tacview Recording](Live-SRS-and-Tacview-Recording)** | Discovering online servers in Connect Hub, connecting to password-protected or audio-only sessions, supervising multi-server recordings, rewinding live sorties with DVR time-shift, saving archives cleanly with `Stop & Save`, and pairing **Native Desktop Tacview** with live **`ON-AIR`** beacons and the interactive **`AERODEBRIEF RADIO`** HUD *(visual guide)*. |
 | **[3. Scheduled Recordings](Scheduled-Recordings)** | Planning unattended squadron mission captures in the `Scheduled Tasks` tab—creating, viewing, editing, enabling/disabling, and manually stopping scheduled recordings *(visual guide)*. |
 | **[4. 3D Tacview Debrief & Tactical Vectors](3D-Tacview-Debrief-and-Tactical-Vectors)** | Mastering the **2D Military Radar Scope**, **4-Edge Perimeter Military Compass Frame**, **3D DTM Terrain & Elevation Contours**, **2D/3D Tactical BRAA / Slant-Range Ruler**, pure red **`Shift` Laser Pointer** dot & Attention Ping, right-click context menu, `Cockpit (F5)` & `Swap Pri/Sec` (`X`), `Heading`/`Velocity`/`Pilot LOS` vectors, `Altitude History` curtains, SAM threat domes, and the Primary vs Secondary engagement HUD *(visual guide)*. |
-| **[5. Audio Studio & Radio Consent](Audio-Studio-and-Radio-Consent)** | Mastering `PINNED MIX`, automatic primary control channel pinning, `Mute All` & `SOLO`, `ACTIVE NOW` vs `HISTORY` aircraft rosters, multi-crew intercom (`ICS`), DVR waveform, **Spectral Analyzer**, **Step-On Clash Radar**, and automatic SRS `AllowRecord` voice privacy masking (`NO-REC` / `MASKED`) *(visual guide)*. |
-| **[6. Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)** | Applying `Update Now` / `Later` notifications, System Tray & Daemon Manager update controls, locating logs (`%APPDATA%\AeroDebrief\logs`) and archives (`%APPDATA%\AeroDebrief\Archive`), and resolving common setup questions. |
+| **[5. Audio Studio & Radio Consent](Audio-Studio-and-Radio-Consent)** | Mastering `PINNED MIX`, automatic primary control channel pinning, `Mute All` & `SOLO`, `ACTIVE NOW` vs `HISTORY` aircraft rosters, multi-crew intercom (`ICS`), DVR waveform, **Spectral Analyzer**, **Step-On Clash Radar**, **Frequency Load / Comms Density Heatmap**, **Local Offline Whisper Speech AI & Subtitles**, and automatic SRS `AllowRecord` voice privacy masking (`NO-REC` / `MASKED`) *(visual guide)*. |
+| **[6. Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)** | Understanding **Silent Idle-Aware Auto-Updates** (`Auto-Update When Idle`), manual `Update Now` / `Later` controls, the built-in **One-Click GitHub Bug Reporter**, locating logs (`%APPDATA%\AeroDebrief\logs`) and archives (`%APPDATA%\AeroDebrief\Archive`), and resolving common setup questions. |
 | **[7. Questions & Answers (Q&A)](Questions-and-Answers)** | Quick answers covering general capabilities, Beta enrollment, multi-user SRS & Tacview connections, 3D replay & voice privacy masking, archive sharing, and support links. |
 
 ---
@@ -50,4 +50,4 @@ flowchart LR
 
 ---
 
-*Applicable Release: v1.0.6 (beta) — Updated 2026-12-02T21:10:16Z*
+*Applicable Release: v1.0.7 (beta) — Updated 2026-12-03T17:54:03Z*

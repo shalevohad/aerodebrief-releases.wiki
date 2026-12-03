@@ -1,6 +1,6 @@
 # Audio Studio & Radio Consent
 
-> **Applicable Release:** `v1.0.6` (`beta`) — Updated `2026-12-02T21:10:16Z`
+> **Applicable Release:** `v1.0.7` (`beta`) — Updated `2026-12-03T17:54:03Z`
 
 The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and debrief instructors studio-grade control over dozens of simultaneous **SimpleRadio Standalone (SRS)** frequencies and multi-crew intercoms.
 
@@ -48,12 +48,25 @@ The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and d
   - **Right-Click Deconfliction Menu:** Right-click any transmission burst—even when multiple speakers overlap—to switch between overlapping bursts and **`Pin Aircraft (+ ICS)`**, **`Pin Frequency`**, or **`Mute Speaker`**.
 - **Stepped-On Comms (`Clash Radar`) & `Auto-Marks`:**
   - Automatically flags simultaneous stepped-on transmissions on the same coalition frequency (`CLASH`), custom bookmarks (`MARK`), and high-activity clusters (`Auto-Marks ▾`), with optional automatic **L/R stereo Clash `Split`** so you can hear both overlapping speakers clearly.
-- **Spectral Analyzer & Frequency History Graph:**
-  - Inspect live real-time audio FFT spectrums in the **Spectral Analyzer**, or open **`Comms Analytics` -> `Open Frequency Graph`** to audit discrete frequency-change timelines, shared-channel windows, rapid-switch anomalies, and **`NETWORK DOMINANCE`** share across the entire package.
+- **Spectral Analyzer, Frequency Load / Comms Density Heatmap & Frequency History Graph:**
+  - Inspect live real-time audio FFT spectrums in the **Spectral Analyzer**, or open **`Comms Analytics`** to review the **Frequency Load / Comms Density Heatmap** (time-bucketed duty cycle, peak concurrent speakers, step-on clash badges, `Peak Choke` jump pill, and click-to-jump directly to `Timeline & Map`) alongside **`Open Frequency Graph`** for discrete frequency-change timelines, shared-channel windows, rapid-switch anomalies, and **`NETWORK DOMINANCE`** share across the entire package.
 
 ---
 
-## 5. Automatic SRS `AllowRecord` Privacy & Voice Masking
+## 5. Local Offline Whisper Speech AI & Live/Archive Subtitles
+
+AeroDebrief includes optional 100% local, offline speech-to-text intelligence—no cloud APIs or external subscriptions required:
+
+- **Local Vulkan GPU / CPU Engine & Quick Toggles:** Enable or disable Speech AI anytime from the **Windows System Tray (`✓` checkmark)** or **Engine Settings** (`Base`, recommended `Small`, or `Large-v3-Turbo` models stored locally under `%APPDATA%\AeroDebrief\models\whisper`).
+- **English-Translated Inline Activity Log & Spoken-Word Search:** Transcribed radio calls appear inline on the same row in the **Interactive Activity Log** (prioritizing English translation for international squadrons), with instant **spoken-word search** to jump directly to key moments and editable tactical **brevity auto-bookmarks** (`Fox 1/2/3`, `Rifle`, `Magnum`, `Splash`, `Spike`, `Mayday`, `Knock It Off`, etc.).
+- **Waveform Dual-Language Context Menu & Floating Subtitles:**
+  - Right-click any transmission on the DVR Waveform to view both the original **Transcript** and its **English Translation** (or transcribe a single burst on demand).
+  - Toggle floating live/replay captions with **`Show Subtitles` / `Hide Subtitles`** and switch **`Lang: English | Original | Both`** right next to `Show ICS` on the Waveform toolbar—or press **`C`** anytime.
+- **Portable Embedded Transcripts & Privacy Compliance:** Saved `.aerodebrief.zip` and `.zip.acmi` archives embed transcripts and bookmarks directly inside the file, so squadron mates see transcripts immediately even if Whisper is disabled and no models are installed. Any burst marked `NO-REC` / `MASKED` (`Allow Record` disabled) is strictly skipped by Speech AI.
+
+---
+
+## 6. Automatic SRS `AllowRecord` Privacy & Voice Masking
 
 AeroDebrief strictly respects pilot recording privacy in multiplayer communities:
 
@@ -64,4 +77,4 @@ AeroDebrief strictly respects pilot recording privacy in multiplayer communities
 
 ---
 
-*Applicable Release: v1.0.6 (beta) — Updated 2026-12-02T21:10:16Z*
+*Applicable Release: v1.0.7 (beta) — Updated 2026-12-03T17:54:03Z*

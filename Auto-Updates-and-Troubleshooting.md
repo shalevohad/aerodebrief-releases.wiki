@@ -1,28 +1,28 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.0.6` (`beta`) — Updated `2026-12-02T21:10:16Z`
+> **Applicable Release:** `v1.0.7` (`beta`) — Updated `2026-12-03T17:54:03Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
 ---
 
-## 1. Startup Update Notifications (`Update Now` / `Later`)
+## 1. Autonomous Silent Idle Auto-Updates (`Auto-Update When Idle`)
 
 When you launch `AeroDebrief.exe` (and periodically while running in the System Tray), AeroDebrief checks your configured distribution channel (`releases` or `beta`) for newer versions:
 
-- **In-App Notification Banner:** When a newer release is available, a non-intrusive banner appears in the Web Dashboard showing the new version number:
-  - Click **`Update Now`** to download the new build over HTTPS, verify its **SHA-256 cryptographic file hash**, atomically swap `AeroDebrief.exe`, and automatically restart the daemon.
-  - Click **`Later`** to dismiss the prompt for your current flight or debrief session—AeroDebrief will never interrupt an active recording without your confirmation.
+- **Silent Background Staging & Idle-Safe Restart:** With **`Auto-Update When Idle`** enabled (on by default), AeroDebrief automatically downloads verified updates over HTTPS, validates the **SHA-256 cryptographic file hash**, and atomically swaps `AeroDebrief.exe` with a silent background restart once the workstation is idle.
+- **Zero-Interruption Deferral (`Waiting for Idle`):** AeroDebrief never interrupts an active live recording, archive save, scheduled recording window, Whisper transcription, or open Debrief Studio browser session. Instead, the staged update cleanly defers to **`Waiting for Idle`** and applies automatically once activity finishes.
+- **Manual Update Banner (`Update Now` / `Later`):** If you prefer to apply an available update immediately—or if `Auto-Update When Idle` is turned off—click **`Update Now`** in the Web Dashboard or System Tray to update and restart right away, or **`Later`** to defer.
 
 ---
 
 ## 2. System Tray & Daemon Manager Update Controls
 
-You can check for updates or switch channels manually at any time:
+You can manage update automation, check for updates, or switch channels anytime:
 
-- **Windows System Tray Icon:** Right-click the AeroDebrief radar icon near your system clock to view your installed version, click **`Check for Updates`**, trigger **`Update Now`** when an update is ready, or toggle **`Start with Windows`**.
+- **Windows System Tray Icon:** Right-click the AeroDebrief radar icon near your system clock to view your installed version, toggle the **`Auto-Update When Idle`** checkmark, click **`Check for Updates`**, trigger **`Update Now`** when an update is ready, or toggle **`Start with Windows`**.
 - **Web Dashboard (`Daemon Manager` / Settings):**
-  - View current installed version, latest available version, last check timestamp, and current channel (`releases` vs `beta`).
+  - View current installed version, latest available version, last check timestamp, current channel (`releases` vs `beta`), and toggle **`Auto-Update When Idle`**.
   - Switch between **`releases`** (official stable builds) and **`beta`** (rolling early-access builds for approved Beta participants) and click **`Check for Updates`**.
 - *Note on Folder Permissions:* Place `AeroDebrief.exe` in a user-writable folder (such as `C:\AeroDebrief\` or `%LOCALAPPDATA%\Programs\AeroDebrief\`) rather than a read-only ZIP preview window so in-place self-replacement succeeds smoothly.
 
@@ -61,10 +61,10 @@ That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. Aer
 Open `%APPDATA%\AeroDebrief\Archive`, send them the single **`.aerodebrief.zip`** file for that mission, and have them place it in their `%APPDATA%\AeroDebrief\Archive` folder and click **`Sync Recording Folders`** (or open the file directly in Debrief Studio).
 
 ### Q: What should I include when reporting an issue during the Beta?
-Include your **AeroDebrief version** (shown in the top bar / System Tray), whether you are on the `beta` or `releases` channel, steps to reproduce, and the latest log file from **`%APPDATA%\AeroDebrief\logs\aerodebrief.log`**.
+Use the built-in **`Report Bug`** dialog right inside the **Web Dashboard** (top bar / Engine Settings / Diagnostic Logs) or the **Windows System Tray** (`Report Bug...`). It automatically collects and sanitizes your version, channel, logs, runtime state, and optional telemetry slice—click **`Connect GitHub`** (GitHub Device Flow sign-in) to upload the sanitized diagnostic bundle and submit your GitHub Issue automatically in one click, or open the pre-filled GitHub Issue form in your browser.
 
 > Looking for more answers? See the full **[Questions & Answers (Q&A)](Questions-and-Answers)** guide.
 
 ---
 
-*Applicable Release: v1.0.6 (beta) — Updated 2026-12-02T21:10:16Z*
+*Applicable Release: v1.0.7 (beta) — Updated 2026-12-03T17:54:03Z*

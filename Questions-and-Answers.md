@@ -1,6 +1,6 @@
 # Questions & Answers (Q&A)
 
-> **Applicable Release:** `v1.0.6` (`beta`) — Updated `2026-12-02T21:10:16Z`
+> **Applicable Release:** `v1.0.7` (`beta`) — Updated `2026-12-03T17:54:03Z`
 
 This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
 
@@ -57,6 +57,9 @@ That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. Aer
 ### What tactical overlays are available in the 3D viewport?
 Debrief Studio supports **Free Orbit**, **Follow Unit**, **Cockpit**, and **Dogfight** cameras, **Heading** / **Velocity** / **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO SAM threat domes, and a **Primary vs Secondary** target engagement HUD.
 
+### How does Local Offline Whisper Speech AI & Subtitles work?
+AeroDebrief runs **Whisper** 100% locally on your workstation (Vulkan GPU with automatic CPU fallback)—no cloud servers or external accounts are used. Toggle it from the **Windows System Tray (`✓`)** or **Engine Settings** to get English-translated inline Activity Log transcripts, spoken-word search, brevity auto-bookmarks, Waveform right-click dual-language transcripts, and live/replay **`Subtitles`** (`Show Subtitles` / `Hide Subtitles`, `Lang: English | Original | Both`, or press **`C`**). Transcripts saved inside `.aerodebrief.zip` / `.zip.acmi` archives display for teammates even when Whisper is disabled, and `NO-REC` / `MASKED` voices are strictly skipped.
+
 ---
 
 ## 5. Archives & Exports
@@ -71,14 +74,14 @@ Saved missions are stored in `%APPDATA%\AeroDebrief\Archive` as self-contained *
 
 ## 6. Auto-Updates & Support
 
-### How do auto-updates and `releases` vs `beta` channels work?
-AeroDebrief checks your selected channel (`releases` for verified stable builds, or `beta` for early-access builds) at startup and in the background. When an update is ready, click **`Update Now`** (or **`Update & Restart Now`**) in the Web Dashboard or System Tray menu—AeroDebrief verifies the **SHA-256 checksum** over HTTPS before replacing `AeroDebrief.exe` and restarting.
+### How do silent idle auto-updates and `releases` vs `beta` channels work?
+AeroDebrief checks your selected channel (`releases` for verified stable builds, or `beta` for early-access builds) at startup and periodically in the background. With **`Auto-Update When Idle`** enabled (default, toggleable in the System Tray and Engine Settings), updates download, pass **SHA-256 checksum verification**, and apply silently once your PC is idle—automatically deferring (`Waiting for Idle`) if a recording, archive save, scheduled sortie, Whisper job, or Debrief Studio session is active. You can also trigger **`Update Now`** manually anytime.
 
 ### Where can I report a bug, request a feature, or support development?
-- **Bug Reports & Feature Requests:** Open an issue on **[GitHub Issues](https://github.com/shalevohad/aerodebrief-releases/issues)** and include your AeroDebrief version, channel (`releases` or `beta`), steps to reproduce, and `%APPDATA%\AeroDebrief\logs\aerodebrief.log`.
+- **Bug Reports & Feature Requests:** Click **`Report Bug`** inside the Web Dashboard or Windows System Tray (supports one-click **`Connect GitHub`** Device Flow sign-in with automatic sanitized diagnostic bundle upload), or open an issue directly on **[GitHub Issues](https://github.com/shalevohad/aerodebrief-releases/issues)**.
 - **Beta Enrollment Portal:** **[https://aerodebrief-licensing.shalev-ohad.workers.dev/](https://aerodebrief-licensing.shalev-ohad.workers.dev/)**
 - **Support Development:** **[Buy Me a Coffee](https://buymeacoffee.com/shalevohad)**
 
 ---
 
-*Applicable Release: v1.0.6 (beta) — Updated 2026-12-02T21:10:16Z*
+*Applicable Release: v1.0.7 (beta) — Updated 2026-12-03T17:54:03Z*
