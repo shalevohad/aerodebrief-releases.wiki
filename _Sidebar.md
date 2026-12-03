@@ -1,5 +1,5 @@
 ### AeroDebrief User Wiki
-**`v1.0.8`** • `beta`
+**`v1.0.9`** • `beta`
 
 * **[Home & Overview](Home)**
 * **Getting Started**
@@ -16,4 +16,4 @@
   * [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
 
 ---
-*Applicable Release: v1.0.8 (beta) — Updated 2026-12-03T21:23:45Z*
+*Applicable Release: v1.0.9 (beta) — Updated 2026-12-03T23:26:13Z*

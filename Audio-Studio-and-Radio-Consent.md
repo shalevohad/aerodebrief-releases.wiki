@@ -1,6 +1,6 @@
 # Audio Studio & Radio Consent
 
-> **Applicable Release:** `v1.0.8` (`beta`) — Updated `2026-12-03T21:23:45Z`
+> **Applicable Release:** `v1.0.9` (`beta`) — Updated `2026-12-03T23:26:13Z`
 
 The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and debrief instructors studio-grade control over dozens of simultaneous **SimpleRadio Standalone (SRS)** frequencies and multi-crew intercoms.
 
@@ -45,9 +45,9 @@ The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and d
 - **Color- & Pattern-Coded Multi-Peak Waveform:**
   - Every frequency has an identical color and color-blind-friendly geometric pattern across the Sidebar, Waveform, and Frequency Graph.
   - Use the full-session **Minimap** (with clamped start/end viewport time badges) to zoom into busy 30-second merges or **`Reset` / `Zoom Fit`** across multi-hour missions.
-  - **Right-Click Deconfliction Menu:** Right-click any transmission burst—even when multiple speakers overlap—to switch between overlapping bursts and **`Pin Aircraft (+ ICS)`**, **`Pin Frequency`**, or **`Mute Speaker`**.
-- **Stepped-On Comms (`Clash Radar`) & `Auto-Marks`:**
-  - Automatically flags simultaneous stepped-on transmissions on the same coalition frequency (`CLASH`), custom bookmarks (`MARK`), and high-activity clusters (`Auto-Marks ▾`), with optional automatic **L/R stereo Clash `Split`** so you can hear both overlapping speakers clearly.
+  - **Right-Click Deconfliction Menu:** Right-click any transmission burst—even when multiple speakers overlap—to switch between overlapping bursts, toggle Clash **`Split L/R`** / **`Reset L/R`** stereo separation directly on stepped-on bursts, **`Pin Aircraft (+ ICS)`**, **`Pin Frequency`**, or **`Mute Speaker`**.
+- **Stepped-On Comms (`Clash Radar`), `Auto-Marks` & Non-Blocking Bookmarks:**
+  - Automatically flags simultaneous stepped-on transmissions on the same coalition frequency (`CLASH`), custom bookmarks (`MARK` via a non-blocking inline composer), and high-activity clusters (`Auto-Marks ▾`), with one-click **L/R stereo Clash `Split L/R`** available across the Waveform right-click menu, `Auto-Marks ▾` clash rows, and the **`Clashes`** popover so you can isolate overlapping speakers cleanly.
 - **Spectral Analyzer, Frequency Load / Comms Density Heatmap & Frequency History Graph:**
   - Inspect live real-time audio FFT spectrums in the **Spectral Analyzer**, or open **`Comms Analytics`** to review the **Frequency Load / Comms Density Heatmap** (time-bucketed duty cycle, peak concurrent speakers, step-on clash badges, `Peak Choke` jump pill, and click-to-jump directly to `Timeline & Map`) alongside **`Open Frequency Graph`** for discrete frequency-change timelines, shared-channel windows, rapid-switch anomalies, and **`NETWORK DOMINANCE`** share across the entire package.
 
@@ -57,7 +57,7 @@ The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and d
 
 AeroDebrief includes optional 100% local, offline speech-to-text intelligence—no cloud APIs or external subscriptions required:
 
-- **Local Vulkan GPU / CPU Engine & Quick Toggles:** Enable or disable Speech AI anytime from the **Windows System Tray (`✓` checkmark)** or **Engine Settings** (`Base`, recommended `Small`, or `Large-v3-Turbo` models stored locally under `%APPDATA%\AeroDebrief\models\whisper`).
+- **Local Vulkan GPU / CPU Engine & Quick Toggles:** Enable or disable Speech AI anytime from the **Windows System Tray (`✓` checkmark)** or **Engine Settings** (`Base`, recommended `Small`, **`Large-v3 (1.03 GB)`** with built-in multilingual-to-English translation, or **`Large-v3-Turbo`** with automatic `Large-v3` companion English translation when translating non-English radio calls—all stored locally under `%APPDATA%\AeroDebrief\models\whisper`).
 - **English-Translated Inline Activity Log & Spoken-Word Search:** Transcribed radio calls appear inline on the same row in the **Interactive Activity Log** (prioritizing English translation for international squadrons), with instant **spoken-word search** to jump directly to key moments and editable tactical **brevity auto-bookmarks** (`Fox 1/2/3`, `Rifle`, `Magnum`, `Splash`, `Spike`, `Mayday`, `Knock It Off`, etc.).
 - **Waveform Dual-Language Context Menu & Floating Subtitles:**
   - Right-click any transmission on the DVR Waveform to view both the original **Transcript** and its **English Translation** (or transcribe a single burst on demand).
@@ -77,4 +77,4 @@ AeroDebrief strictly respects pilot recording privacy in multiplayer communities
 
 ---
 
-*Applicable Release: v1.0.8 (beta) — Updated 2026-12-03T21:23:45Z*
+*Applicable Release: v1.0.9 (beta) — Updated 2026-12-03T23:26:13Z*
