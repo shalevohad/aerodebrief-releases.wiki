@@ -1,6 +1,6 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.0.9` (`beta`) — Updated `2026-12-03T23:26:13Z`
+> **Applicable Release:** `v1.0.10` (`beta`) — Updated `2026-12-04T07:32:07Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
@@ -67,4 +67,4 @@ Use the built-in **`Report Bug`** dialog right inside the **Web Dashboard** (top
 
 ---
 
-*Applicable Release: v1.0.9 (beta) — Updated 2026-12-03T23:26:13Z*
+*Applicable Release: v1.0.10 (beta) — Updated 2026-12-04T07:32:07Z*
