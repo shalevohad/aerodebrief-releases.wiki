@@ -1,6 +1,6 @@
 # Questions & Answers (Q&A)
 
-> **Applicable Release:** `v1.0.10` (`beta`) — Updated `2026-12-04T07:32:07Z`
+> **Applicable Release:** `v1.0.11` (`beta`) — Updated `2026-12-07T20:19:11Z`
 
 This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
 
@@ -31,7 +31,7 @@ Place `AeroDebrief.exe` in a dedicated user-writable folder such as `C:\AeroDebr
 
 ### Why does Windows SmartScreen or my browser show a first-launch prompt?
 - **SmartScreen:** New releases may trigger a Windows SmartScreen prompt before reputation builds. Always verify your download against `SHA256SUMS.txt` using `Get-FileHash .\AeroDebrief.exe -Algorithm SHA256`, then click **More info** -> **Run anyway**.
-- **Local HTTPS:** AeroDebrief serves its local dashboard over `https://localhost:5001` so Web Audio and WebGL 2 work reliably. Proceeding to `localhost` connects strictly to your own local `AeroDebrief.exe` process.
+- **Opt-In Local HTTPS Trust:** AeroDebrief serves its local dashboard over `https://localhost:5001` so Web Audio and WebGL 2 work reliably, and **never prompts on startup**. Proceeding to `localhost` connects strictly to your own local `AeroDebrief.exe` process. To remove the browser `"Your connection is not private"` warning permanently, open **`Engine Settings → Health`** and optionally click **`Trust Certificate`**—requires **no admin rights**, is cryptographically restricted via **X.509 Name Constraints** exclusively to `localhost`, `127.0.0.1`, and `::1` (cannot sign any external website), shows a single standard Windows confirmation dialog, and can be revoked anytime in 1 click (`Remove Trust`).
 
 ---
 
@@ -47,6 +47,9 @@ Place `AeroDebrief.exe` in a dedicated user-writable folder such as `C:\AeroDebr
 ### How many live servers can AeroDebrief record simultaneously?
 You can supervise and record up to **8 simultaneous live DCS/SRS servers** from Connect Hub, or plan unattended captures in the **Scheduled Tasks** tab.
 
+### Why does the online Server Browser ask me to sign in with my Eagle Dynamics (ED) account?
+Eagle Dynamics requires an authenticated ED session to query the official DCS multiplayer master server list. Signing in inside Connect Hub unlocks the full online server directory (with standard 2FA support and local Windows credential protection), **automatic 5-minute background refreshes**, and built-in **rate-limit protection** so your account is never throttled. If you prefer not to sign in, **Direct IP / LAN** connections and offline archive debriefing remain 100% available.
+
 ---
 
 ## 4. 3D Replay & Voice Privacy Masking
@@ -59,6 +62,9 @@ Debrief Studio supports **Free Orbit**, **Follow Unit**, **Cockpit**, and **Dogf
 
 ### How does Local Offline Whisper Speech AI & Subtitles work?
 AeroDebrief runs **Whisper** 100% locally on your workstation (Vulkan GPU with automatic CPU fallback)—no cloud servers or external accounts are used. Toggle it from the **Windows System Tray (`✓`)** or **Engine Settings** to get English-translated inline Activity Log transcripts, spoken-word search, brevity auto-bookmarks, Waveform right-click dual-language transcripts, and live/replay **`Subtitles`** (`Show Subtitles` / `Hide Subtitles`, `Lang: English | Original | Both`, or press **`C`**). Transcripts saved inside `.aerodebrief.zip` / `.zip.acmi` archives display for teammates even when Whisper is disabled, and `NO-REC` / `MASKED` voices are strictly skipped.
+
+### How does Opt-In Local Tactical AI work?
+**Tactical AI** is **disabled by default** so AeroDebrief never consumes extra disk space or GPU memory unless you opt in. To enable it, open **`Engine Settings → Tactical AI`**—AeroDebrief automatically evaluates your local GPU/RAM and suggests **hardware-tailored Recommended Starter Models** that download and run 100% locally on your PC.
 
 ---
 
@@ -84,4 +90,4 @@ AeroDebrief checks your selected channel (`releases` for verified stable builds,
 
 ---
 
-*Applicable Release: v1.0.10 (beta) — Updated 2026-12-04T07:32:07Z*
+*Applicable Release: v1.0.11 (beta) — Updated 2026-12-07T20:19:11Z*

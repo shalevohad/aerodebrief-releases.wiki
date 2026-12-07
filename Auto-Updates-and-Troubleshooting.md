@@ -1,6 +1,6 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.0.10` (`beta`) — Updated `2026-12-04T07:32:07Z`
+> **Applicable Release:** `v1.0.11` (`beta`) — Updated `2026-12-07T20:19:11Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
@@ -44,8 +44,14 @@ AeroDebrief stores all mission archives, catalog indexes, and diagnostic logs lo
 
 ## 4. Common FAQ & Troubleshooting
 
-### Q: My browser shows a local HTTPS certificate warning on first launch—why?
-AeroDebrief runs a secure local web server (`https://localhost:5001`) on your own PC so modern browser features such as low-latency Web Audio, clipboard actions, and WebGL work reliably. If your Windows local development certificate has not been trusted yet, proceeding to `localhost` connects strictly to your own local `AeroDebrief.exe` process.
+### Q: My browser shows a "Your connection is not private" warning on `https://localhost:5001`—why, and how can I remove it?
+AeroDebrief runs a secure local web server (`https://localhost:5001`) strictly on your own PC so modern browser features such as low-latency Web Audio, clipboard actions, and WebGL 2 work reliably. **AeroDebrief intentionally does not prompt you on startup**—if you prefer, you can simply proceed in your browser knowing `localhost` connects strictly to your own local `AeroDebrief.exe` process.
+
+If you want to remove Chrome/Edge's `"Your connection is not private"` warning permanently, trusting the certificate is **100% optional**:
+1. Open **`Engine Settings → Health`** and review the **Local HTTPS Certificate** card.
+2. Click **`Trust Certificate`**. Windows will display its standard **one-time confirmation dialog**—this happens only when you click the button and requires **no administrator rights** (installed strictly in your per-user Windows certificate store).
+3. **Cryptographic Safety (X.509 Name Constraints):** AeroDebrief's per-user Local Root CA is cryptographically restricted via **X.509 Name Constraints** exclusively to **`localhost`**, **`127.0.0.1`**, and **`::1`**—it is mathematically incapable of signing or trusting any external website.
+4. **1-Click Revocation:** You can revoke trust at any time with a single click on **`Remove Trust`** in **`Engine Settings → Health`**.
 
 ### Q: I accidentally closed my browser tab during a 2-hour squadron mission! Did I lose the recording?
 **No.** All live SRS/Tacview recording and `Stop & Save` archive compression run inside the **Windows System Tray Daemon** (`AeroDebrief.exe`). Simply right-click the AeroDebrief icon in your Windows System Tray and select **Open Dashboard** to reconnect to your live session.
@@ -67,4 +73,4 @@ Use the built-in **`Report Bug`** dialog right inside the **Web Dashboard** (top
 
 ---
 
-*Applicable Release: v1.0.10 (beta) — Updated 2026-12-04T07:32:07Z*
+*Applicable Release: v1.0.11 (beta) — Updated 2026-12-07T20:19:11Z*

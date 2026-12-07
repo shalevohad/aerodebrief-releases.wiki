@@ -1,6 +1,6 @@
 # Live SRS & Tacview Recording
 
-> **Applicable Release:** `v1.0.10` (`beta`) — Updated `2026-12-04T07:32:07Z`
+> **Applicable Release:** `v1.0.11` (`beta`) — Updated `2026-12-07T20:19:11Z`
 
 AeroDebrief captures live **SimpleRadio Standalone (SRS)** voice communications and real-time **Tacview** 3D flight telemetry directly from your workstation—no server-side SRS recording plugin is required.
 
@@ -19,7 +19,7 @@ Open **Connect Hub** in the Web Dashboard to start a live session:
   - **`Discover Instances`** — Probes paired multi-instance ports on the same host (for squadrons running multiple DCS/SRS servers on offset ports).
   - **`Schedule`** — Pre-fills a scheduled recording window for that server.
   - **`Copy IP:Port`** / **`Copy Server Name`** — Copies connection details to your clipboard.
-- *Optional ED Account Sync:* To include official Eagle Dynamics master list servers across all DCS versions, sign in with your ED credentials in Server Browser settings (supports standard 2FA verification codes; credentials are protected locally on your Windows account).
+- **ED Account Sign-In, 5-Minute Auto-Refresh & Rate-Limit Protection:** Browsing the official Eagle Dynamics master server list requires signing in with your ED account inside the Server Browser (supports standard 2FA verification codes; credentials remain protected locally on your Windows account). Once signed in, Connect Hub automatically refreshes the server list every **5 minutes** with built-in **rate-limit protection** to prevent throttling. *(Direct IP / LAN connections work without signing in.)*
 
 ### Direct IP / LAN Connection
 - Switch to **Direct IP / LAN** to enter a custom hostname or IP address, **SRS Port** (default `5002`), and **Tacview Real-Time Telemetry Port** (default `42674`).
@@ -45,6 +45,7 @@ While a live session is recording, the Debrief Studio operates as a **real-time 
 
 - **Live `REC` Frontier vs `PLAYHEAD`:** A pulsing red **`REC`** line marks the live incoming edge of the mission, while the cyan **`PLAYHEAD`** shows your current playback position.
 - **Rewind Mid-Flight:** Click anywhere earlier on the waveform, drag the minimap, or click an earlier transmission in the **Activity Log** to review an engagement or radio call that just happened—live recording continues uninterrupted in the background, and new waveform peaks keep growing at the `REC` frontier.
+- **Top-Bar `Radio FX` & `Settings` Quick Access:** Toggle realistic **`Radio FX`** (PTT clicks, squelch tails, and VHF/UHF bandpass) or open **Engine `Settings`** directly from the Debrief Studio top bar while monitoring or scrubbing a live sortie.
 - **Snap Back to Live:** Click the **`RETURN TO LIVE (-Ns)`** pill (or **`Follow Live`**) to jump your playhead back to real-time monitoring.
 
 ---
@@ -84,4 +85,4 @@ If you have **Tacview Desktop** installed on the same Windows workstation, AeroD
 
 ---
 
-*Applicable Release: v1.0.10 (beta) — Updated 2026-12-04T07:32:07Z*
+*Applicable Release: v1.0.11 (beta) — Updated 2026-12-07T20:19:11Z*

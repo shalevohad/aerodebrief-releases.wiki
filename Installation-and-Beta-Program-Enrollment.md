@@ -1,6 +1,6 @@
 # Installation & Beta Program Enrollment
 
-> **Applicable Release:** `v1.0.10` (`beta`) — Updated `2026-12-04T07:32:07Z`
+> **Applicable Release:** `v1.0.11` (`beta`) — Updated `2026-12-07T20:19:11Z`
 
 This guide walks through downloading **AeroDebrief**, launching the **Windows System Tray Daemon**, enrolling your workstation in the **Beta Program**, and switching between the **Stable (`releases`)** and **Beta (`beta`)** update channels.
 
@@ -81,4 +81,14 @@ Once your workstation is approved:
 
 ---
 
-*Applicable Release: v1.0.10 (beta) — Updated 2026-12-04T07:32:07Z*
+## 6. Optional Post-Install Setup (Local HTTPS, Server Browser & Tactical AI)
+
+All three capabilities below are **opt-in** and never nag you on startup:
+
+- **Optional Local HTTPS Trust (`Engine Settings → Health`):** AeroDebrief serves its local dashboard over `https://localhost:5001` without forcing a startup certificate popup. To remove Chrome/Edge's `"Your connection is not private"` warning permanently, click **`Trust Certificate`**—requires **no admin rights**, uses **X.509 Name Constraints** restricted exclusively to `localhost`, `127.0.0.1`, and `::1` (cannot sign any external site), shows a single standard Windows confirmation dialog, and can be revoked anytime in 1 click via **`Remove Trust`**.
+- **Eagle Dynamics (ED) Server Browser Sign-In:** To browse the live official DCS multiplayer master list in Connect Hub, sign in with your ED account inside the **Server Browser** (supports standard 2FA; credentials remain protected locally on your Windows account). Once signed in, the server list automatically refreshes every **5 minutes** with built-in **rate-limit protection**. *(Direct IP / LAN connections work without signing in.)*
+- **Opt-In Local Tactical AI (`Engine Settings → Tactical AI`):** Tactical AI is **disabled by default** to save disk space. When you choose to enable it, AeroDebrief inspects your GPU/RAM and presents **hardware-tailored Recommended Starter Models** that download and run 100% locally on your workstation.
+
+---
+
+*Applicable Release: v1.0.11 (beta) — Updated 2026-12-07T20:19:11Z*
