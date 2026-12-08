@@ -1,6 +1,6 @@
 # Questions & Answers (Q&A)
 
-> **Applicable Release:** `v1.0.12` (`beta`) — Updated `2026-12-08T13:20:39Z`
+> **Applicable Release:** `v1.0.13` (`beta`) — Updated `2026-12-08T18:40:30Z`
 
 This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
 
@@ -31,7 +31,7 @@ Place `AeroDebrief.exe` in a dedicated user-writable folder such as `C:\AeroDebr
 
 ### Why does Windows SmartScreen or my browser show a first-launch prompt?
 - **SmartScreen:** New releases may trigger a Windows SmartScreen prompt before reputation builds. Always verify your download against `SHA256SUMS.txt` using `Get-FileHash .\AeroDebrief.exe -Algorithm SHA256`, then click **More info** -> **Run anyway**.
-- **Opt-In Local HTTPS Trust:** AeroDebrief serves its local dashboard over `https://localhost:5001` so Web Audio and WebGL 2 work reliably, and **never prompts on startup**. Proceeding to `localhost` connects strictly to your own local `AeroDebrief.exe` process. To remove the browser `"Your connection is not private"` warning permanently, open **`Engine Settings → Health`** and optionally click **`Trust Certificate`**—requires **no admin rights**, is cryptographically restricted via **X.509 Name Constraints** exclusively to `localhost`, `127.0.0.1`, and `::1` (cannot sign any external website), shows a single standard Windows confirmation dialog, and can be revoked anytime in 1 click (`Remove Trust`).
+- **Automatic First-Launch Local HTTPS Trust:** AeroDebrief serves its local dashboard over `https://localhost:5001` so Web Audio and WebGL 2 work reliably. On first launch, AeroDebrief automatically prompts Windows once to install **`AeroDebrief Local Root CA`** in your per-user certificate store—click **Yes** once so your browser opens with zero security warnings. It requires **no admin rights**, is cryptographically restricted via **X.509 Name Constraints** exclusively to `localhost`, `127.0.0.1`, and `::1` (cannot sign any external website), and can be managed or revoked anytime in 1 click (`Trust Certificate` / `Remove Trust`) in **`Engine Settings → Health`**.
 
 ---
 
@@ -63,8 +63,8 @@ Debrief Studio supports **Free Orbit**, **Follow Unit**, **Cockpit**, and **Dogf
 ### How does Local Offline Whisper Speech AI & Subtitles work?
 AeroDebrief runs **Whisper** 100% locally on your workstation (Vulkan GPU with automatic CPU fallback)—no cloud servers or external accounts are used. Toggle it from the **Windows System Tray (`✓`)** or **Engine Settings** to get English-translated inline Activity Log transcripts, spoken-word search, brevity auto-bookmarks, Waveform right-click dual-language transcripts, and live/replay **`Subtitles`** (`Show Subtitles` / `Hide Subtitles`, `Lang: English | Original | Both`, or press **`C`**). Transcripts saved inside `.aerodebrief.zip` / `.zip.acmi` archives display for teammates even when Whisper is disabled, and `NO-REC` / `MASKED` voices are strictly skipped.
 
-### How does Opt-In Local Tactical AI work?
-**Tactical AI** is **disabled by default** so AeroDebrief never consumes extra disk space or GPU memory unless you opt in. To enable it, open **`Engine Settings → Tactical AI`**—AeroDebrief automatically evaluates your local GPU/RAM and suggests **hardware-tailored Recommended Starter Models** that download and run 100% locally on your PC.
+### How does Opt-In Local Tactical AI work, and what hardware does it need?
+**Tactical AI** is **disabled by default** so AeroDebrief never consumes extra disk space or GPU memory unless you opt in, and automatically pauses while you are flying in DCS (**Zero-AI Flight Mode**). Local LLM reasoning requires **16 GB total system RAM minimum** (PCs under 16 GB run deterministic kinematics only at `0 MB` extra): **`Qwen3 4B`** (`~2.6 GB` disk, `16 GB` RAM, `4+ GB` VRAM or CPU), **`Qwen3 8B`** *(Recommended, `~5.2 GB` disk, `16–32 GB` RAM, `6+ GB` free VRAM / `8 GB+` GPU)*, and **`Qwen4 35B-A3B MoE`** *(High-End, `~37.5 GB` disk, `64 GB` RAM, `12–24 GB` VRAM hybrid)*. Open **`Engine Settings → Tactical AI`** to choose a storage folder, download a recommended model, or delete models in 1 click.
 
 ---
 
@@ -90,4 +90,4 @@ AeroDebrief checks your selected channel (`releases` for verified stable builds,
 
 ---
 
-*Applicable Release: v1.0.12 (beta) — Updated 2026-12-08T13:20:39Z*
+*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08T18:40:30Z*

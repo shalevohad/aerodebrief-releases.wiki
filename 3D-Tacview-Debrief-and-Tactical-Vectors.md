@@ -1,6 +1,6 @@
 # 3D Tacview Debrief & Tactical Vectors
 
-> **Applicable Release:** `v1.0.12` (`beta`) — Updated `2026-12-08T13:20:39Z`
+> **Applicable Release:** `v1.0.13` (`beta`) — Updated `2026-12-08T18:40:30Z`
 
 AeroDebrief features a built-in **Military Tactical Radar Scope & 3D DTM Tacview Engine** synchronized frame-by-frame with your multi-channel SRS radio audio, DVR waveform timeline, and dogfight energy telemetry.
 
@@ -127,4 +127,4 @@ See the full illustrated walkthrough in **[Live SRS & Tacview Recording — Nati
 
 ---
 
-*Applicable Release: v1.0.12 (beta) — Updated 2026-12-08T13:20:39Z*
+*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08T18:40:30Z*
