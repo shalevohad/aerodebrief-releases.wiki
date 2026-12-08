@@ -1,6 +1,6 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.0.13` (`beta`) — Updated `2026-12-08T18:47:21Z`
+> **Applicable Release:** `v1.0.13` (`beta`) — Updated `2026-12-08 20:43 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
@@ -36,6 +36,15 @@ This roadmap tracks upcoming **AeroDebrief** milestones from our current Closed 
   - **Host-Authoritative Room Clock ("on the ONE"):** Mini-NTP offset estimation, `100–150 ms` future start anchor, hardware-paced `AudioContext` master clock with Soft PLL drift correction, and Host-routed **Presenter Baton**.
   - **WebRTC P2P Swarm Archive Transfer:** Zero cloud storage of mission archives or audio. Signed `256–512 KB` SHA-256 chunk manifests, instant local Seeder status, Map-First progressive chunk ordering, and Peer-Assisted Mesh Relay fallback.
   - **Granular Host Room Permissions:** 1-click room presets (**`Briefing Lock`**, **`Interactive`**, **`Open`**), per-pilot capability toggles (`Playback & Timeline`, `Camera & PRI/SEC`, `Laser Pointer`, `Draw & Annotate`, `Solo Break-Away`), plus instant **`Clear All`** and **`Reclaim Control`**.
+- ⬜ **Native Tactical ACMI Enrichment & BFM Kinematics Engine** *(100% native self-contained architecture — zero external database/Python runtimes)*
+  - **Missile Fate & Kinematic Defeat Analysis:** Two-pass closest-approach trajectory analysis classifying weapons into `PROXIMITY_KILL` (≤ 25 m fuse window), `DECOYED` (linked to exact `Chaff` / `Flare` release), `KINEMATIC_DEFEAT` (opening closure, energy bleed, high-G pull, pointing error), and `NEAR_MISS` (3D miss distance in meters)—feeding Events, Scoreboard, and Tactical AI defensive critique.
+  - **Simultaneous Destruction `Spatial Clusters`:** Groups co-located removals (`±0.5 s`, `50 m`) to distinguish **Splash Damage**, **Weapon Intercepts** (SAM/CIWS shooting down missiles/HARM/JSOW), and **Mid-Air Collisions** (`> 50 m/s`).
+  - **Two-Stage Launcher Attribution & Hygiene Rules:** Matches moving launchers (`±0.2 s`, `100 m`) with **Last-Known State** fallback (`500 m`) for static SAMs and ships, links jettisoned drop-tanks/pylons (`Misc+Container`) to parent aircraft, and prevents unguided bombs/rockets/shells from being misclassified as missile intercepts.
+  - **Gun / Cannon `Burst` Aggregation & 3D Cone Intended-Target Tracking:** Aggregates rapid `Projectile+Shell` rounds (`< 1.0 s` gap) into discrete shooter **Gun Bursts** with hit counts and infers intended BFM gun targets within a 3D nose-cone (`±22.5°`, up to `4 km`) for missed bursts.
+  - **Pilot Ejection & Parachutist Attribution:** Links spawned `Parachutist` (`Pilot`) objects to their parent aircraft (`±0.5 s`, `500 m`, aircraft removed within `120 s`) for explicit `EJECTION` events and `Destroyed (Ejected)` vs. `Destroyed (KIA)` tracking.
+  - **AGL-Aware Lifecycle State Machine:** Fixed-wing vs. rotorcraft AGL/speed state machine separating `Air Start`, `Takeoff`, `Touch-and-Go`, `Landing`, `Destroyed`, and `Clean Despawn` so ramp despawns are never miscounted as combat losses.
+  - **BFM Specific Energy (`Es`) & 3-Axis G-Load Kinematics:** Tacview-aligned ISA `Mach`/`CAS`/`AoA`/`AoS`, Specific Energy (`Es = h + v² / 2g`), PE/KE, 3-axis G-loads (`g_vertical`, `g_lateral`, `g_longitudinal`), and turn rate/radius for BFM Telemetry charts and AI energy coaching.
+  - **Incremental Bitmask Enrichment:** Per-object enrichment tracking so live DVR indexing processes newly finished weapons and events incrementally without re-scanning already-enriched objects.
 
 ---
 
@@ -111,4 +120,4 @@ Solo core recording, playback, and joining collaborative debrief rooms as a sync
 
 ---
 
-*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08T18:47:21Z*
+*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08 20:43 UTC*
