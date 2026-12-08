@@ -2,6 +2,7 @@
 **`v1.0.13`** • `beta`
 
 * **[Home & Overview](Home)**
+* **[Product Roadmap](Roadmap)**
 * **Getting Started**
   * [Installation & Beta Enrollment](Installation-and-Beta-Program-Enrollment)
 * **Live Operations**
@@ -16,4 +17,4 @@
   * [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
 
 ---
-*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08T18:40:30Z*
+*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08T18:47:21Z*
