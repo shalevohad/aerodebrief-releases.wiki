@@ -1,6 +1,6 @@
 # Questions & Answers (Q&A)
 
-> **Applicable Release:** `v1.0.11` (`beta`) — Updated `2026-12-07T20:19:11Z`
+> **Applicable Release:** `v1.0.12` (`beta`) — Updated `2026-12-08T13:20:39Z`
 
 This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
 
@@ -90,4 +90,4 @@ AeroDebrief checks your selected channel (`releases` for verified stable builds,
 
 ---
 
-*Applicable Release: v1.0.11 (beta) — Updated 2026-12-07T20:19:11Z*
+*Applicable Release: v1.0.12 (beta) — Updated 2026-12-08T13:20:39Z*
