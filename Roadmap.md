@@ -1,6 +1,6 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.1.0` (`beta`) — Updated `2026-12-09T15:07:17Z`
+> **Applicable Release:** `v1.1.1` (`beta`) — Updated `2026-12-09T22:52:25Z`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
@@ -121,4 +121,4 @@ Solo core recording, playback, and joining collaborative debrief rooms as a sync
 
 ---
 
-*Applicable Release: v1.1.0 (beta) — Updated 2026-12-09T15:07:17Z*
+*Applicable Release: v1.1.1 (beta) — Updated 2026-12-09T22:52:25Z*
