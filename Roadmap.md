@@ -1,21 +1,22 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.0.13` (`beta`) — Updated `2026-12-09 13:38 UTC`
+> **Applicable Release:** `v1.1.0` (`beta`) — Updated `2026-12-09 14:46 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks upcoming **AeroDebrief** milestones from our current Closed Beta baseline through Open Beta, P2P Collaborative Debriefing, self-hosted `AeroDebrief.SquadronNode` operations, Commercial GA, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.1.0` Open Beta baseline through self-hosted `AeroDebrief.SquadronNode` operations, Commercial GA, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
 ## Shipped Baseline
 
+- ✅ **`v1.1.0` — Phase 1 Open Beta: 60-Second Onboarding, Pilot Hub V1, Native Tactical ACMI Enrichment & BFM Kinematics, Heavy-Sortie Hardening & Ad-Hoc P2P Swarm Collab V2.0** ([View `v1.1.0` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.1.0))
+  - **60-Second Onboarding, DCS Special Options & Diagnostics:** Auto-detects `Saved Games\DCS*`, SRS, and Tacview; installs native `Mods/tech/AeroDebrief` (`Settings -> Special -> AeroDebrief`) with bidirectional sync; 1-click Discord SSO (`open_beta_pro`), deep links, and `Preflight Health Check` with 1-click remediation.
+  - **Pilot Hub V1 & Ad-Hoc P2P Swarm Collab V2.0:** Unified in-app home screen with 1-click `Host Room` / `Join Room`, Host-Authoritative Mini-NTP + Soft PLL sync ("on the ONE"), signed SHA-256 WebRTC P2P Swarm transfer with Mesh Relay fallback, and granular Host room permissions.
+  - **Native Tactical ACMI Enrichment, BFM Kinematics & Heavy-Sortie Hardening:** Missile fate classification (`PROXIMITY_KILL`, `DECOYED`, `KINEMATIC_DEFEAT`, `NEAR_MISS`), Spatial Clusters, Gun Bursts, Ejections, AGL lifecycle, Specific Energy (`Es`) & 3-axis G-loads, plus soak-tested 2–3 hour / 40+ pilot / >100 MB performance.
 - ✅ **`v1.0.13` — Core 2D/3D Debrief Studio, Multi-Server SRS, Local Whisper, Tactical AI Overlay & DCS Hook** ([View `v1.0.13` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.0.13))
   - Full-bleed **Map-Centric 2D Radar & True 3D Globe** Debrief Studio with Mapterhorn 3D DEM across 13 DCS theaters, 23 lightweight 3D airframe silhouettes, 6 3D weapon silhouettes, 3D SAM threat domes, and independent DCS Aviation overlays.
-  - **Multi-Server Background Recording** (up to 8 live DCS/SRS servers simultaneously), **DCS GameGUI Auto-Record Hook**, **Zero-AI Flight Mode**, and **Post-Flight Local Tacview Auto-Merge**.
-  - **Multi-Channel SRS Radio Mixer & DVR Waveform** with `Solo Comms`, Smart Ducking, Clash Radar, Frequency Load Heatmap, and fail-closed `NO-REC` / `MASKED` radio privacy redaction.
-  - **Opt-In 100% Offline AI Suite:** Local Whisper Speech AI (multilingual & specialist routing, FTS5 spoken-word search, live/archive subtitles) + Deterministic Kinematics & Local Tactical AI with on-map **AI Overlay**, What-If Ghost Missile arcs, and configurable VRAM/RAM offload.
-  - **Automatic First-Launch Local HTTPS Trust** (`AeroDebrief Local Root CA` restricted strictly to `localhost`/`127.0.0.1`/`::1`) and **Silent Idle-Aware Auto-Updates**.
+  - **Multi-Server Background Recording** (up to 8 live DCS/SRS servers simultaneously), **DCS GameGUI Auto-Record Hook**, **Zero-AI Flight Mode**, **Post-Flight Local Tacview Auto-Merge**, **Multi-Channel SRS Radio Mixer & DVR Waveform**, **100% Offline Whisper + Local Tactical AI**, automatic **Local HTTPS Trust**, and **Silent Idle-Aware Auto-Updates**.
 
 ---
 
@@ -23,20 +24,20 @@ This roadmap tracks upcoming **AeroDebrief** milestones from our current Closed 
 
 *Objective: Eliminate setup friction so any pilot or squadron can move from download to a synchronized, multi-pilot collaborative debrief in under 60 seconds.*
 
-- ⬜ **60-Second Onboarding, DCS Special Options & Diagnostics**
+- ✅ **60-Second Onboarding, DCS Special Options & Diagnostics**
   - Guided **60-Second Onboarding Wizard** auto-detecting `Saved Games\DCS*`, SRS, and Tacview installations.
   - Native **`Mods/tech/AeroDebrief`** DCS module exposing **`Settings -> Special -> AeroDebrief`** inside DCS World with 1-click safe Lua hook install and bidirectional sync.
   - 1-click **Discord SSO** (`aerodebrief://auth/...`) automatically issuing signed `open_beta_pro` tokens (no manual beta-key approvals), plus 1-link Squadron Setup (`aerodebrief://squad/...`) and 1-click Collab Room Deep Links (`aerodebrief://join/AERO-XXXX`).
   - Built-in **`Preflight Health Check`** with 1-click **`Fix Automatically`** remediation and **`Export Diagnostics`**.
-- ⬜ **Pilot Hub V1**
+- ✅ **Pilot Hub V1**
   - Unified in-app home screen surfacing daemon/recorder health, license status, pilot profile, recent local debriefs, and 1-click **`Host Room`** / **`Join Room`** actions.
-- ⬜ **Heavy-Sortie Stress & Performance Hardening**
+- ✅ **Heavy-Sortie Stress & Performance Hardening**
   - Soak testing and frame-budget profiling on **2–3 hour sorties, 40+ concurrent pilots, and >100 MB archives** across ACMI indexing, 3D globe rendering, Opus audio decoding, and waveforms.
-- ⬜ **Ad-Hoc Collab V2.0 (App-to-App P2P Swarm Debrief Rooms)**
+- ✅ **Ad-Hoc Collab V2.0 (App-to-App P2P Swarm Debrief Rooms)**
   - **Host-Authoritative Room Clock ("on the ONE"):** Mini-NTP offset estimation, `100–150 ms` future start anchor, hardware-paced `AudioContext` master clock with Soft PLL drift correction, and Host-routed **Presenter Baton**.
   - **WebRTC P2P Swarm Archive Transfer:** Zero cloud storage of mission archives or audio. Signed `256–512 KB` SHA-256 chunk manifests, instant local Seeder status, Map-First progressive chunk ordering, and Peer-Assisted Mesh Relay fallback.
   - **Granular Host Room Permissions:** 1-click room presets (**`Briefing Lock`**, **`Interactive`**, **`Open`**), per-pilot capability toggles (`Playback & Timeline`, `Camera & PRI/SEC`, `Laser Pointer`, `Draw & Annotate`, `Solo Break-Away`), plus instant **`Clear All`** and **`Reclaim Control`**.
-- ⬜ **Native Tactical ACMI Enrichment & BFM Kinematics Engine** *(100% native self-contained architecture — zero external database/Python runtimes)*
+- ✅ **Native Tactical ACMI Enrichment & BFM Kinematics Engine** *(100% native self-contained architecture — zero external database/Python runtimes)*
   - **Missile Fate & Kinematic Defeat Analysis:** Two-pass closest-approach trajectory analysis classifying weapons into `PROXIMITY_KILL` (≤ 25 m fuse window), `DECOYED` (linked to exact `Chaff` / `Flare` release), `KINEMATIC_DEFEAT` (opening closure, energy bleed, high-G pull, pointing error), and `NEAR_MISS` (3D miss distance in meters)—feeding Events, Scoreboard, and Tactical AI defensive critique.
   - **Simultaneous Destruction `Spatial Clusters`:** Groups co-located removals (`±0.5 s`, `50 m`) to distinguish **Splash Damage**, **Weapon Intercepts** (SAM/CIWS shooting down missiles/HARM/JSOW), and **Mid-Air Collisions** (`> 50 m/s`).
   - **Two-Stage Launcher Attribution & Hygiene Rules:** Matches moving launchers (`±0.2 s`, `100 m`) with **Last-Known State** fallback (`500 m`) for static SAMs and ships, links jettisoned drop-tanks/pylons (`Misc+Container`) to parent aircraft, and prevents unguided bombs/rockets/shells from being misclassified as missile intercepts.
@@ -120,4 +121,4 @@ Solo core recording, playback, and joining collaborative debrief rooms as a sync
 
 ---
 
-*Applicable Release: v1.0.13 (beta) — Updated 2026-12-09 13:38 UTC*
+*Applicable Release: v1.1.0 (beta) — Updated 2026-12-09 14:46 UTC*
