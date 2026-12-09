@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Home
 
-> **Applicable Release:** `v1.0.13` (`beta`) — Updated `2026-12-08T18:47:21Z`
+> **Applicable Release:** `v1.1.0` (`beta`) — Updated `2026-12-09T15:07:17Z`
 
 Welcome to the official **AeroDebrief** operational documentation for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and squadron instructors.
 
@@ -38,7 +38,7 @@ flowchart LR
 | **[5. Audio Studio & Radio Consent](Audio-Studio-and-Radio-Consent)** | Mastering `PINNED MIX`, automatic primary control channel pinning, pilots-per-frequency chips & right-click mixer menu, `Mute All`, `SOLO` & **`Solo Comms`** speaker allow-list isolation, top-bar `Radio FX` & `Settings`, Comms Log vertical time rail & page-jump Auto-Scroll, `ACTIVE NOW` vs `HISTORY` aircraft rosters, multi-crew intercom (`ICS`), DVR waveform, **Spectral Analyzer**, **Step-On Clash Radar**, **Frequency Load / Comms Density Heatmap**, **Local Offline Whisper Speech AI & Subtitles**, and **unified opt-out consent redaction** (`NO-REC` / `MASKED`) *(visual guide)*. |
 | **[6. Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)** | Understanding **Silent Idle-Aware Auto-Updates** (`Auto-Update When Idle`), manual `Update Now` / `Later` controls, **automatic first-launch Local HTTPS Trust** (X.509 Name Constraints, no admin rights, 1-click `Remove Trust`), the built-in **One-Click GitHub Bug Reporter**, locating logs (`%APPDATA%\AeroDebrief\logs`) and archives (`%APPDATA%\AeroDebrief\Archive`), and resolving common setup questions. |
 | **[7. Questions & Answers (Q&A)](Questions-and-Answers)** | Quick answers covering general capabilities, Beta enrollment, multi-user SRS & Tacview connections, 3D replay & voice privacy masking, archive sharing, and support links. |
-| **[8. Product Roadmap (`v1.1` → `v2.2`)](Roadmap)** | Upcoming milestones from `v1.0.13` through Open Beta (`v1.1` P2P Swarm Collab), `v1.2` (`SquadronNode`, ACMI 2.2 Superset & Multi-Pilot Cockpit Federation), `v2.0 GA` (Licensing, Logbooks & Code Signing), and `v2.1`–`v2.2` (Live DVR & Falcon BMS). |
+| **[8. Product Roadmap (`v1.1` → `v2.2`)](Roadmap)** | Shipped `v1.1.0` Open Beta (`v1.1` P2P Swarm Collab) and upcoming milestones through `v1.2` (`SquadronNode`, ACMI 2.2 Superset & Multi-Pilot Cockpit Federation), `v2.0 GA` (Licensing, Logbooks & Code Signing), and `v2.1`–`v2.2` (Live DVR & Falcon BMS). |
 
 ---
 
@@ -52,4 +52,4 @@ flowchart LR
 
 ---
 
-*Applicable Release: v1.0.13 (beta) — Updated 2026-12-08T18:47:21Z*
+*Applicable Release: v1.1.0 (beta) — Updated 2026-12-09T15:07:17Z*
