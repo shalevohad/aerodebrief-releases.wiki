@@ -1,17 +1,17 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.1.3` (`beta`) — Updated `2026-12-10T21:23:52Z`
+> **Applicable Release:** `v1.1.3` (`beta`) — Updated `2026-12-10 22:53 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.1.2` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode` operations & ecosystem bridges, Commercial GA with Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.1.3` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
 ## Shipped Baseline
 
-- ✅ **`v1.1.2` — Open Beta + Live DVR AI Coach, ACMI-Only Mode, Auto Post-Flight Logbook (Bomb CEP & Combat Accuracy), Verified Cloud Share & Bonsai 2.5 27B MTP** ([View `v1.1.2` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.1.2))
-  - **Post-Phase 1 Upgrades (`v1.1.1`–`v1.1.2+`):** First-class `ACMI-Only` debrief mode (1-click load & drag-and-drop), zero-GPU `Live DVR AI Coach` with compact de-cluttered AI map bubbles, automatic post-flight Pilot Logbook with deep combat accuracy (`Missile Pk %`, `Gun %`, `Bomb CEP`), verified anti-impersonation read-only cloud logbook sharing & Squadron Webhooks, and commit-pinned `Ternary Bonsai 2.5 27B` local reasoning with native MTP speculative decoding.
+- ✅ **`v1.1.3` — Open Beta + MIDS Link-16, Live DVR AI Coach, ACMI-Only Mode, Auto Post-Flight Logbook (Bomb CEP), Verified Cloud Share & Bonsai 2.5 27B MTP** ([View `v1.1.3` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.1.3))
+  - **Post-Phase 1 Upgrades (`v1.1.1`–`v1.1.3`):** Full DCS-SRS MIDS (Link-16 VOC A/B) L-band recording/playback/mixer support, first-class `ACMI-Only` debrief mode (1-click load & drag-and-drop), zero-GPU `Live DVR AI Coach` with compact de-cluttered AI map bubbles, automatic post-flight Pilot Logbook with deep combat accuracy (`Missile Pk %`, `Gun %`, `Bomb CEP`), verified anti-impersonation read-only cloud logbook sharing & Squadron Webhooks, and commit-pinned `Ternary Bonsai 2.5 27B` local reasoning with native MTP speculative decoding.
 - ✅ **`v1.1.0` — Phase 1 Open Beta: 60-Second Onboarding, Pilot Hub V1, Native Tactical ACMI Enrichment & BFM Kinematics, Heavy-Sortie Hardening & Ad-Hoc P2P Swarm Collab V2.0** ([View `v1.1.0` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.1.0))
   - **60-Second Onboarding, DCS Special Options & Diagnostics:** Auto-detects `Saved Games\DCS*` (including custom drives), SRS, and Tacview; installs native `Mods/tech/AeroDebrief` (`Settings -> Special -> AeroDebrief`) with bidirectional sync; 1-click Discord SSO (`open_beta_pro`), deep links, and `Preflight Health Check` with transparent auto-remediation.
   - **Pilot Hub V1 & Ad-Hoc P2P Swarm Collab V2.0:** Unified in-app home screen with 1-click `Host Room` / `Join Room`, Host-Authoritative Mini-NTP + Soft PLL sync ("on the ONE"), signed SHA-256 WebRTC P2P Swarm transfer with Mesh Relay fallback, and granular Host room permissions.
@@ -44,42 +44,45 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.1.2` Open Be
   - **`Spatial Clusters`:** Groups co-located removals (`±0.5 s`, `50 m`) to separate Splash Damage, Weapon Intercepts, and Mid-Air Collisions.
   - **`Gun Bursts` & `Ejections`:** Dynamic + static Last-Known State SAM/ship attribution, drop-tank linking, 3D-cone `Gun Bursts`, and `EJECTION` vs. `KIA` tracking.
   - **AGL & Specific Energy (`Es`)/3-Axis G:** Fixed-wing/rotorcraft AGL state machine (`Clean Despawn` vs. combat loss), ISA `Mach`/`CAS`/`AoA`/`AoS`/`Es`, 3-axis G-loads, and incremental DVR enrichment.
-- ✅ **Post-Phase 1 Upgrades (`v1.1.1`–`v1.1.2+`)**
+- ✅ **Post-Phase 1 Upgrades (`v1.1.1`–`v1.1.3`)**
   - **`ACMI-Only` Mode:** 1-click `Load ACMI` & drag-and-drop with clean audio-free Studio UX and zero-comms Tactical AI hardening.
   - **Zero-GPU Live DVR AI Coach:** Human-priority real-time kinematic coaching during `LIVE DVR` plus compact pill/cluster AI map bubbles.
   - **Auto Logbook (Bomb CEP & Combat Accuracy):** Automatic post-flight & delayed Tacview indexing, optional DCS SP `logbook.lua`, `Missile Pk %`, `Gun %`, and median `Bomb CEP`.
-  - **Verified Cloud Share, Webhooks & `Bonsai 2.5 27B` MTP:** Anti-impersonation read-only cloud logbook sharing, signed HTTPS Squadron Webhooks, and commit-pinned `Ternary Bonsai 2.5 27B` native MTP speculative decoding.
+  - **MIDS Link-16, Cloud Share & `Bonsai 2.5 27B` MTP:** Full DCS-SRS MIDS (Link-16 VOC A/B) L-band recording/playback/mixer support, anti-impersonation read-only cloud logbook sharing, signed HTTPS Squadron Webhooks, and commit-pinned `Ternary Bonsai 2.5 27B` native MTP speculative decoding.
 
 ---
 
-## Phase 2 — `v1.2–v1.3` (Debrief Visual Dominance, Grading, `SquadronNode` & Ecosystem Bridges)
+## Phase 2 — `v1.2–v1.3` (Debrief Grading, `SquadronNode`, Cockpit AVTR Stage 1 & Bridges)
 
-*Objective: Deliver Phase 2A visual analysis, automated carrier/airfield/formation grading, and multi-monitor ergonomics (`v1.2`), followed by Phase 2B self-hosted `AeroDebrief.SquadronNode`, native ACMI 2.2 + cockpit sensor federation, open ecosystem bridges, and Plan-vs-Actual compliance (`v1.2–v1.3`).*
+*Objective: Deliver Phase 2A visual analysis, automated carrier/airfield/formation grading, and multi-monitor ergonomics (`v1.2`), followed by Phase 2B self-hosted `AeroDebrief.SquadronNode`, native ACMI 2.2 + cockpit sensor & AVTR MFD federation, open ecosystem bridges, and Plan-vs-Actual compliance (`v1.2–v1.3`).*
 
-- ⬜ **Phase 2A (`v1.2`): Safety Envelopes, DEM Viewsheds & Automated Grading**
-  - **3D/2D Frag Safety Envelopes (`SAFE`):** 35-second `10%`/`1%`/`0.1%`/`Max` hazard domes, magenta self-exposure alerts, editable nose/tail Fuze/Airburst/Delay/Dud + `Apply to Ripple`, Arming Check safe-delay recommendation, `PRAC` mode, and AI Weaponeering Critique.
-  - **DEM Viewsheds & Multi-SAM IADS Shadow:** `4/3 Earth` curvature-corrected ephemeral/pinned viewsheds, `Sync Ingress`, Multi-SAM IADS Composite Shadow, and clickable Route Threat-Exposure Timeline Strip synced with RWR.
-  - **Carrier LSO Suite & Greenie Board:** Automated Case I/II/III LSO Grader (`_OK_`..`B`, wire 1–4, bolter/waveoff), Live & Replay LSO PLAT Cam, Top-Down Carrier Deck View (`CVN-71`..`75` / `Forrestal`), Verified Greenie Board, and AI Paddles Coach with synced LSO/pilot SRS audio.
-  - **Break, Formation & AAR Graders:** Customizable Wing Standards with historical re-grading—Overhead Break Grader (Ideal vs. Actual Ghost Pattern overlay), Formation Geometry & Rejoin Detector cross-checked with Interflight SRS brevity, and AAR contact/fuel-window detection.
-  - **Pop-Outs, `Ctrl+K`, Currency & Highlight Reels:** Dogfight Cam, FPV Cockpit Ride Cam, Control Zones, detachable multi-monitor windows (PLAT/PAR/Deck/Strips/Call Deck/Telemetry/Mixer), universal `Ctrl+K` + `Ctrl+Z` Undo, Pilot Currency/Readiness Board + Verified Auto-Awards, and 1-click 30–60 s Highlight Reel / Interactive HTML Debrief Card export.
-- ⬜ **Phase 2B (`v1.2–v1.3`): `AeroDebrief.SquadronNode` & Ecosystem Bridges**
-  - **Native ACMI 2.2 Server Hook & 24/7 Seeder:** `AeroDebriefServerHook.lua` (100% Tacview-compatible ACMI 2.2 + `aerodebrief.events.jsonl`), full-server SRS capture, 24/7 P2P Swarm Seeder, Zero-Trust Discord User-Proof Roster + instant `Kick / Revoke`, signed Push Webhooks & `/api/v1/...` REST API.
-  - **Sensor-Filtered RTT (SkyEye/PvP) & LotATC 2.9.1 Bridge:** Coalition `Blue Radar` / `Red Radar` / `Full` password feeds with DEM terrain LOS + 40/25 NM ID range for plug-and-play SkyEye AI GCI and fair PvP telemetry, plus a built-in LotATC Client 2.9.1 Bridge sharing drawings and ATIS with `AeroATC`.
-  - **DCSServerBot, Fox3 & Public Opt-In Clipping:** 1-click DCSServerBot extension, Fox3 & custom server integrations, and Public Server Opt-In Recordings allowing visiting pilots and squadrons to clip their own flights + SRS audio.
-- ⬜ **Phase 2B: Cockpit Sensor Hook & Multi-Pilot Federation**
-  - **Universal Sensors & Single-Seat (`F-16C`, `F/A-18C`, `A-10C II`):** `AeroDebriefClientHook.lua` capturing fuel/stores/CM/bookmark hotkey across all DCS aircraft plus TGP/Laser, Radar cones, RWR & Link-16.
-  - **Multicrew & Transport (`AH-64D`, `F-14`, `F-15E+Mod`, `C-130J`):** Automatic Pilot + Backseat fusion (`AH-64D` CPG, `F-14A/B` RIO, `F-15E` + New Mod / `F-15I` WSO) plus `C-130J` Hercules transport adapters.
-  - **Offline Set-Union Cockpit Federation:** Content-addressed `layers/cockpit.<unitId>.<seatRole>.<sha256>.jsonl` persisting locally offline and merging via Set-Union into 2D/3D sensor overlays and Tactical AI.
-- ⬜ **Phase 2B: `Squadron Command Center`, Importers & Plan-vs-Actual**
-  - **`My Squadrons` & `Squadron Command Center`:** Multi-squadron switcher, live `SquadronNode` health & floating seat monitor, roster & webhook testing.
+- ⬜ **Phase 2A (`v1.2`): Safety Envelopes, Viewsheds & Grading**
+  - **3D/2D Safety Envelopes (`SAFE`):** 35-second `10%`/`1%`/`0.1%`/`Max` fragmentation hazard domes, magenta self-exposure alerts, editable nose/tail Fuze/Airburst/Delay/Dud + `Apply to Ripple`, Arming Check safe-delay recommendation, `PRAC` mode, and AI Weaponeering Critique.
+  - **DEM Viewsheds & IADS Shadow:** `4/3 Earth` curvature-corrected ephemeral/pinned viewsheds, `Sync Ingress`, Multi-SAM IADS Composite Shadow, and clickable Route Threat-Exposure Timeline Strip synced with RWR.
+  - **Carrier LSO & Greenie Board:** Automated Case I/II/III LSO Grader (`_OK_`..`B`, wire 1–4, bolter/waveoff), Live & Replay LSO PLAT Cam, Top-Down Carrier Deck View (`CVN-71`..`75` / `Forrestal`), Verified Greenie Board, and AI Paddles Coach with synced LSO/pilot SRS audio.
+  - **Break/Form/AAR Graders:** Customizable Wing Standards with historical re-grading—Overhead Break Grader (Ideal vs. Actual Ghost Pattern overlay), Formation Geometry & Rejoin Detector cross-checked with Interflight SRS brevity, and AAR contact/fuel-window detection.
+  - **Pop-Outs, `Ctrl+K` & Highlight Reels:** Dogfight Cam, FPV Cockpit Ride Cam, Control Zones, detachable multi-monitor windows (PLAT/PAR/Deck/Strips/Call Deck/Telemetry/Mixer), universal `Ctrl+K` + `Ctrl+Z` Undo, Pilot Currency/Readiness Board + Verified Auto-Awards, and 1-click 30–60 s Highlight Reel / Interactive HTML Debrief Card export.
+- ⬜ **Phase 2B (`v1.2–v1.3`): `SquadronNode` & Bridges**
+  - **ACMI 2.2 Hook & 24/7 Seeder:** Native `AeroDebriefServerHook.lua` (100% Tacview-compatible ACMI 2.2 + `aerodebrief.events.jsonl`), full-server SRS capture, 24/7 P2P Swarm Seeder, Zero-Trust Discord User-Proof Roster + instant `Kick / Revoke`, signed Push Webhooks & `/api/v1/...` REST API.
+  - **SkyEye RTT & LotATC 2.9.1 Bridge:** Coalition sensor-filtered `Blue Radar` / `Red Radar` / `Full` password feeds with DEM terrain LOS + 40/25 NM ID range for plug-and-play SkyEye AI GCI and fair PvP telemetry, plus a built-in LotATC Client 2.9.1 Bridge sharing drawings and ATIS with `AeroATC`.
+  - **DCSServerBot, Fox3 & Opt-In Clipping:** 1-click DCSServerBot extension, Fox3 & custom server integrations, and Public Server Opt-In Recordings allowing visiting pilots and squadrons to clip their own flights + SRS audio.
+- ⬜ **Phase 2B: Cockpit Sensors & Federation**
+  - **Single-Seat (`F-16C`, `F/A-18C`, `A-10C II`):** Universal sensors via `AeroDebriefClientHook.lua` capturing fuel/stores/CM/bookmark hotkey across all DCS aircraft plus TGP/Laser, Radar cones, RWR & Link-16.
+  - **Multicrew (`AH-64D`, `F-14`, `F-15E+Mod`, `C-130J`):** Automatic Pilot + Backseat fusion (`AH-64D` CPG, `F-14A/B` RIO, `F-15E` + New Mod / `F-15I` WSO) plus `C-130J` Hercules transport adapters.
+  - **Offline Set-Union Federation:** Content-addressed `layers/cockpit.<unitId>.<seatRole>.<sha256>.jsonl` persisting locally offline and merging via Set-Union into 2D/3D sensor overlays and Tactical AI.
+- ⬜ **Phase 2B: Cockpit AVTR Stage 1 — MFDs (2D & VR, Opt-In Hot-Reload & VTR/HOTAS):** Video-only Pilot & WSO/RIO/CPG MFD/MPD/MPCD/TEDAC capture (10/30 fps VFR + idle FFmpeg AV1/HEVC max-compression, 5-min fMP4 in `.zip.acmi` & full P2P Swarm).
+  - **Explicit Opt-In, Mid-Flight Hot Reload & VTR / HOTAS Triggers:** Disabled by default; once enabled in Daemon / Engine Settings, Tray, or DCS Special Options, toggle before or mid-flight via in-cockpit clickable VTR switch, dedicated physical HOTAS bind (for modules with non-clickable 3D VTR switches like `F-16C`/`F-15E`), or optional `Master Arm = ARM`—zero DLL injection and 100% Pure-Scripts IC compliant.
+  - **Maximum Multi-Aircraft Compression & 5-Min `fMP4` Swarm:** Captures 2D & VR `MonitorSetup.lua` viewports strictly video-only (0 audio tracks) via WGC/DXGI with adaptive `10 fps ↔ 24–30 fps` True VFR static-frame drop, 0-byte cold/dark skip, idle post-flight `FFmpeg` AV1/HEVC screen-content repack (`~45–200 MB` per 2h seat), crash-resilient 5-minute `fMP4` segments embedded in Tacview-compatible `.zip.acmi`, Multicrew Pilot+WSO/RIO/CPG fusion, and full P2P Swarm distribution with Playhead-Preemptive Priority.
+- ⬜ **Phase 2B: `Squadron Command Center` & Importers**
+  - **`My Squadrons` & Command Center:** Multi-squadron switcher, live `SquadronNode` health & floating seat monitor, roster & webhook testing.
   - **1-Click `.miz`/`.stm`/`.dtc`/`.kmz`/JSON Importers:** Clean 1-click import of `.miz`, `.stm`, `.dtc`, `.kmz`, and third-party mission/kneeboard JSON packages (zero kneeboard form bloat) plus Fog-of-War & Live Theater Overlays.
-  - **Step Briefings, Plan-vs-Actual Scorecard & Campaign `.miz`:** Step-based mission briefings (synced map + whiteboard + PDF), Automated Plan-vs-Actual compliance scoring (TOT delta, altitude/ROE, comm plan, DMPI Bomb CEP), HTML/PDF debrief reports, and Campaign Turn Result `.miz` export with verified BDA losses applied.
+  - **Step Briefings, Plan-vs-Actual & Campaign `.miz`:** Step-based mission briefings (synced map + whiteboard + PDF), Automated Plan-vs-Actual compliance scoring (TOT delta, altitude/ROE, comm plan, DMPI Bomb CEP), HTML/PDF debrief reports, and Campaign Turn Result `.miz` export with verified BDA losses applied.
 
 ---
 
-## Phase 3 — `v2.0 GA` (Commercial Launch, Verified Logbooks, What-If Sandbox & Code Signing)
+## Phase 3 — `v2.0 GA` (Commercial GA, Verified Logbooks, What-If Sandbox & AVTR HUD/HMD)
 
-*Objective: Launch sustainable Freemium tiers, deep longitudinal verified analytics, interactive counterfactual simulation, and trusted Windows code-signed releases.*
+*Objective: Launch sustainable Freemium tiers, deep longitudinal verified analytics, interactive counterfactual simulation, full HUD/HMD Cockpit AVTR video with isolated RWR/warnings audio, and trusted Windows code-signed releases.*
 
 - ⬜ **Freemium GA Billing & Azure Trusted Signing**
   - Merchant-of-Record `Free`/`Pro`/`Squadron` checkout & subscriptions (Early Supporter perk for Open Beta testers) + Azure Trusted Signing on MSI/EXE releases.
@@ -89,6 +92,9 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.1.2` Open Be
   - **Verified Readiness & Campaign Leaderboards:** Automated squadron readiness rollups, verified auto-awards, and campaign leaderboards.
 - ⬜ **Interactive "What-If" Ghost Maneuver Sandbox**
   - Drag-and-test alternate BVR notch/crank/dive, SAM evasion, or bomb-release ghost profiles computing real-time MAR, DLZ, Pk & fragmentation-clearance deltas with Tactical AI.
+- ⬜ **Cockpit AVTR Stage 2 — HUD/HMD (2D & VR OpenXR) + Isolated RWR Audio:** Opt-in HUD & JHMCS/IHADSS capture (2D WGC + OpenXR VR, VTR/HOTAS, RWR/warnings-only Opus auto-active on HUD view or Cockpit Exclusive, 5-min fMP4 Swarm) for Commercial GA + Vision AI.
+  - **2D WGC Center-ROI & Native VR OpenXR Layer:** Zero-injection 2D/TrackIR HUD/HMD capture with Center-ROI sharpness + official lightweight OpenXR API layer for head-stabilized VR `JHMCS / Scorpion / IHADSS` (backed by zero-FPS Vector HUD/HMD telemetry overlay), reusing Stage 1 opt-in Hot Reload, VTR/HOTAS/`Master Arm` triggers, `10↔30 fps` VFR + `FFmpeg` AV1/HEVC repack, and 5-minute `fMP4` P2P Swarm.
+  - **Isolated Helmet-Bus RWR & Aircraft Warnings Audio + Vision AI:** Exclusively for HUD/HMD (MFDs remain strictly silent), captures only DCS's native `Headphones` bus (RWR tones, launch warbles, Betty/Master Caution, AIM-9 growl—zero engines, SRS, or Discord) in silence-gated `16–24 kbps` Opus (`~1.5–4 MB`/2h, plus synthetic telemetry fallback); muted in overview and auto-active only when viewing that aircraft's HUD/HMD or in `Cockpit Exclusive` (with personal mixer mute/volume), plus Multicrew HMD fusion & local Vision-LLM (`Bonsai 2.5 27B` `mmproj`) frame critique.
 
 ---
 
@@ -122,6 +128,7 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 | **Join Collaborative Debrief Rooms (Synced Viewer)** | Unlimited (0 Seats Used) | Unlimited + Solo Break-Away & Personal Controls | Unlimited + Squadron Policies |
 | **Host Ad-Hoc P2P Swarm Collab Rooms** | Limited / Trial | Unlimited (`AERO-XXXX` + Granular Permissions) | Unlimited + Floating Host Seats |
 | **Client Cockpit Sensor Recording & Multi-Pilot Federation** | Local Single-Seat View | Full Multi-Pilot & Multicrew Federation | Full Squadron-Wide Federation |
+| **Cockpit AVTR Video (`MFD/MPD/MPCD/TEDAC` & `HUD/HMD` + Isolated RWR Audio, 2D & VR, VTR/HOTAS, 5-min `fMP4` Swarm)** | Local Solo Capture & Replay | Full Multi-Seat AVTR Federation + P2P Swarm Sync | Full Squadron-Wide AVTR Swarm & 24/7 Seeding |
 | **`AeroDebrief.SquadronNode` + Bridges (SkyEye RTT, LotATC 2.9.1, DCSServerBot, Fox3, Opt-In Clipping)** | — | — | Included (1-Click Installer + Full Ecosystem Bridges) |
 | **Zero-Trust Discord User-Proof Roster & Signed Webhooks / REST API** | — | — | Included (No Bot Token Required) |
 | **Offline Signed License Bundle (Air-Gapped / LAN Ops)** | — | Offline Grace Window | Strict Offline Squadron Bundle |
@@ -139,4 +146,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.1.3 (beta) — Updated 2026-12-10T21:23:52Z*
+*Applicable Release: v1.1.3 (beta) — Updated 2026-12-10 22:53 UTC*
