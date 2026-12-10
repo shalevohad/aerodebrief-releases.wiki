@@ -1,6 +1,6 @@
 # Questions & Answers (Q&A)
 
-> **Applicable Release:** `v1.1.1` (`beta`) — Updated `2026-12-09T22:52:25Z`
+> **Applicable Release:** `v1.1.2` (`beta`) — Updated `2026-12-10T12:23:59Z`
 
 This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
 
@@ -83,6 +83,12 @@ Saved missions are stored in `%APPDATA%\AeroDebrief\Archive` as self-contained *
 ### How do silent idle auto-updates and `releases` vs `beta` channels work?
 AeroDebrief checks your selected channel (`releases` for verified stable builds, or `beta` for early-access builds) at startup and periodically in the background. With **`Auto-Update When Idle`** enabled (default, toggleable in the System Tray and Engine Settings), updates download, pass **SHA-256 checksum verification**, and apply silently once your PC is idle—automatically deferring (`Waiting for Idle`) if a recording, archive save, scheduled sortie, Whisper job, or Debrief Studio session is active. You can also trigger **`Update Now`** manually anytime.
 
+### Will the Beta channel stay free, and how do Buy Me a Coffee Supporter Discord roles work?
+- **Beta Channel Remains Free:** Even when the stable **`releases`** channel transitions to paid licensing in the future, the **`beta`** channel remains **free** for community beta testers who help test new builds and report feedback.
+- **☕ Supporter (One-Time Donation):** Any one-time contribution on **[Buy Me a Coffee](https://buymeacoffee.com/shalevohad)** automatically grants the **`☕ Supporter`** Discord role for **30 days** (repeat donations stack `+30 days` onto your active period).
+- **⭐ Monthly Supporter (Recurring Membership):** Starting a monthly membership on Buy Me a Coffee grants the **`⭐ Monthly Supporter`** Discord role for as long as your membership is active (and automatically upgrades you from `☕ Supporter` if you already held it). If you cancel, you keep the role through the end of your current billing period.
+- **Claiming Your Role (`/claim-supporter`):** If you use the same email as your Beta enrollment or include your Discord handle in your Buy Me a Coffee note, your role is assigned automatically with a thank-you DM. If you donated with a different email, simply run **`/claim-supporter email:<your-bmc-email>`** in the AeroDebrief Discord server to link your account and receive your role immediately.
+
 ### Where can I report a bug, request a feature, or support development?
 - **Bug Reports & Feature Requests:** Click **`Report Bug`** inside the Web Dashboard or Windows System Tray (supports one-click **`Connect GitHub`** Device Flow sign-in with automatic sanitized diagnostic bundle upload), or open an issue directly on **[GitHub Issues](https://github.com/shalevohad/aerodebrief-releases/issues)**.
 - **Beta Enrollment Portal:** **[https://aerodebrief-licensing.shalev-ohad.workers.dev/](https://aerodebrief-licensing.shalev-ohad.workers.dev/)**
@@ -90,4 +96,4 @@ AeroDebrief checks your selected channel (`releases` for verified stable builds,
 
 ---
 
-*Applicable Release: v1.1.1 (beta) — Updated 2026-12-09T22:52:25Z*
+*Applicable Release: v1.1.2 (beta) — Updated 2026-12-10T12:23:59Z*
