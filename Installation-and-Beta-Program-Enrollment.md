@@ -1,6 +1,6 @@
 # Installation & Beta Program Enrollment
 
-> **Applicable Release:** `v1.2.0` (`beta`) — Updated `2026-12-11T21:25:48Z`
+> **Applicable Release:** `v1.2.1` (`beta`) — Updated `2026-12-12T11:04:38Z`
 
 This guide walks through downloading **AeroDebrief**, launching the **Windows System Tray Daemon**, enrolling your workstation in the **Beta Program**, and switching between the **Stable (`releases`)** and **Beta (`beta`)** update channels.
 
@@ -96,4 +96,4 @@ Once your workstation is approved:
 
 ---
 
-*Applicable Release: v1.2.0 (beta) — Updated 2026-12-11T21:25:48Z*
+*Applicable Release: v1.2.1 (beta) — Updated 2026-12-12T11:04:38Z*
