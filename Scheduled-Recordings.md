@@ -1,6 +1,6 @@
 # Scheduled Recordings
 
-> **Applicable Release:** `v1.2.1` (`beta`) — Updated `2026-12-12T11:04:38Z`
+> **Applicable Release:** `v1.3.0` (`beta`) — Updated `2026-12-13T18:03:05Z`
 
 Squadron commanders, instructors, and mission planners can automate unattended mission recordings in advance using **Scheduled Tasks** in **Connect Hub**.
 
@@ -51,4 +51,4 @@ If a squadron mission finishes ahead of its planned end window:
 
 ---
 
-*Applicable Release: v1.2.1 (beta) — Updated 2026-12-12T11:04:38Z*
+*Applicable Release: v1.3.0 (beta) — Updated 2026-12-13T18:03:05Z*
