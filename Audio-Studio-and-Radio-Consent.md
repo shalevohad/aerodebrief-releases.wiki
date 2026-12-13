@@ -1,6 +1,6 @@
 # Audio Studio & Radio Consent
 
-> **Applicable Release:** `v1.3.0` (`beta`) — Updated `2026-12-13T18:03:05Z`
+> **Applicable Release:** `v1.4.0` (`beta`) — Updated `2026-12-13T21:11:44Z`
 
 The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and debrief instructors studio-grade control over dozens of simultaneous **SimpleRadio Standalone (SRS)** frequencies and multi-crew intercoms.
 
@@ -84,4 +84,4 @@ AeroDebrief strictly respects pilot recording privacy in multiplayer communities
 
 ---
 
-*Applicable Release: v1.3.0 (beta) — Updated 2026-12-13T18:03:05Z*
+*Applicable Release: v1.4.0 (beta) — Updated 2026-12-13T21:11:44Z*
