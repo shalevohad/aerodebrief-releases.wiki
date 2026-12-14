@@ -1,14 +1,17 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.4.0` (`beta`) — Updated `2026-12-13T21:11:44Z`
+> **Applicable Release:** `v1.4.1` (`beta`) — Updated `2026-12-14 15:19 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.4.0` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.4.1` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
 ## Shipped Baseline
+
+- ✅ **`v1.4.1` — Tactical 3D & Optics, Context-Aware Multi-Language Tactical AI, SquadronNode System Tray Daemon & DCS Reference Catalog** ([View `v1.4.1` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.4.1))
+  - **Tactical 3D, Multi-Language AI & Operations Upgrades:** Terrain-draped seeker footprints, 3D 2-second SAFE frag window, HUD cockpit & smooth dogfight cameras, GBU-12/TGP optics, astronomical Sun/starfield sky, embedded DCS reference catalog (`328` warheads / `172` SAMs / `171` aircraft), context-aware 360-degree threat-aware AI coach with 17-language local translation, persistent Connect Hub preferences, Windows system tray daemon & Linux portal banner for `AeroDebrief.SquadronNode`, and bidirectional GitHub Issues ↔ Discord Forum sync.
 
 - ✅ **`v1.4.0` — Configurable Maps, ONC/TPC Aeronautical Charts, App Data Directory, DCS Reference Catalog, Smooth Playback/Pan/Zoom, Velocity-Aligned 3D Bomb Pitch & Archive Auto-Refresh** ([View `v1.4.0` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.4.0))
   - **Maps, Charts, Storage & Performance Upgrades:** Configurable tile servers with DCS terrain DEM + Mapterhorn fallback, ONC/TPC aeronautical charts (auto Z6–8.5 → Z8.5–11+ handoff & night tint), configurable application data directory + `2 GiB` persistent LRU tile cache, versioned DCS reference catalog with data-patch overrides, pure white PDF export margins, continuous loading overlays, lifted `MapLayerRail`, zero-lag 60+ FPS `SAFE Frag & CBU`, smooth DEM-cached playback/pan/zoom, velocity-aligned 3D bomb pitch, fullscreen-safe DCS `MonitorSetup` auto-heal, and automatic post-flight mission archive auto-refresh.
@@ -149,4 +152,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.4.0 (beta) — Updated 2026-12-13T21:11:44Z*
+*Applicable Release: v1.4.1 (beta) — Updated 2026-12-14 15:19 UTC*
