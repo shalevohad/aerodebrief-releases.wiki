@@ -1,14 +1,17 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.4.2` (`beta`) — Updated `2026-12-15T05:45:46Z`
+> **Applicable Release:** `v1.4.3` (`beta`) — Updated `2026-12-15 16:19 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.4.2` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.4.3` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
 ## Shipped Baseline
+
+- ✅ **`v1.4.3` — First-Person 6-DoF Cockpit POV, Dynamic 3D Airframe Surfaces, Tiered Labels & Dual Altitude Curtains, 14-Mode Trails & MGRS/DEM Coordinates, Continuous GPU AI & Verified Storage Migration** ([View `v1.4.3` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.4.3))
+  - **First-Person Cockpit POV, Dynamic 3D Airframes, Tiered Tactical Overlays, Continuous GPU AI & Verified Storage Migration:** True first-person 6-DoF cockpit POV with optical FOV zoom & 1:1 proximity, dynamic 3D landing gear/flaps/tailhooks/airbrakes across 23 airframes, 4-tier tactical labels, green ballistic jettison detection & PRI/SEC dual past/future altitude curtains, 14-mode trail coloring & DMS/DDM/DD/MGRS cursor coordinates with live DEM elevation, 60 FPS SAFE overlay pooling, continuous GPU-first Vulkan local AI co-residency, 6-folder SHA-256-verified live-progress storage migration, Windows Media Foundation H.264/CMAF AVTR encoder, in-app legal notices viewer, and native Discord Rich Presence.
 
 - ✅ **`v1.4.2` — 29-Model 3D GLB Air/Ground Library, 3D Terrain Lock & Centered HUD, Physical Sun/Lunar Sky, Live Carrier LSO Workstation, Live DVR Performance & DCSServerBot Discovery** ([View `v1.4.2` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.4.2))
   - **3D Models, Globe Terrain Lock, Astronomical Sky, Live Carrier LSO & Server Discovery:** 29 calibrated `CC-BY-4.0` / `CC0-1.0` `.glb` airframe and ground/SAM models (coalition-tinted & GPU-instanced), spherical Globe & Mercator 3D terrain lock + centered Fighter/Dogfight HUD + velocity bomb orientation + clustered `N× SAFE` domes + `Strata -> llama.cpp -> Deterministic` AI fallback, physical Sun sky/terrain gradient & Jean Meeus Moon phase/size/moonlight engine, 3-panel Live Carrier Radar/3D PLAT/Deck Takeoff Queue LSO workstation + coalesced Live DVR performance, HTTPS DCSServerBot REST server discovery (`Live` badge), and clearer DCS username login guidance.
@@ -155,4 +158,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.4.2 (beta) — Updated 2026-12-15T05:45:46Z*
+*Applicable Release: v1.4.3 (beta) — Updated 2026-12-15 16:19 UTC*
