@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Home
 
-> **Applicable Release:** `v1.4.2` (`beta`) — Updated `2026-12-15T05:45:46Z`
+> **Applicable Release:** `v1.4.2` (`beta`) — Updated `2026-12-15T10:47:01Z`
 
 Welcome to the official **AeroDebrief** operational documentation for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and squadron instructors.
 
@@ -39,6 +39,8 @@ flowchart LR
 | **[6. Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)** | Understanding **Silent Idle-Aware Auto-Updates** (`Auto-Update When Idle`), manual `Update Now` / `Later` controls, **automatic first-launch Local HTTPS Trust** (X.509 Name Constraints, no admin rights, 1-click `Remove Trust`), the built-in **One-Click GitHub Bug Reporter**, locating logs (`%APPDATA%\AeroDebrief\logs`) and archives (`%APPDATA%\AeroDebrief\Archive`), and resolving common setup questions. |
 | **[7. Questions & Answers (Q&A)](Questions-and-Answers)** | Quick answers covering general capabilities, Beta enrollment, multi-user SRS & Tacview connections, 3D replay & voice privacy masking, archive sharing, and support links. |
 | **[8. Product Roadmap (`v1.1` → `v2.2`)](Roadmap)** | Shipped `v1.1.0` Open Beta (`v1.1` P2P Swarm Collab) and upcoming milestones through `v1.2` (`SquadronNode`, ACMI 2.2 Superset & Multi-Pilot Cockpit Federation), `v2.0 GA` (Licensing, Logbooks & Code Signing), and `v2.1`–`v2.2` (Live DVR & Falcon BMS). |
+| **[9. Terms of Service](Terms-of-Service)** | License grant, Closed Beta & squadron seat rules, acceptable use, third-party asset attributions (`THIRD_PARTY_NOTICES.md`), non-affiliation disclaimer, and simulation-only `"AS IS"` terms. |
+| **[10. Privacy Policy](Privacy-Policy)** | Local-first workstation storage (`%APPDATA%\AeroDebrief`), Discord OAuth2 & Bot purpose limitation, DCS-SRS `Allow Record` privacy redaction, and 3-step Discord deauthorization & data deletion rights. |
 
 ---
 
@@ -49,7 +51,8 @@ flowchart LR
 - **Latest Stable Download:** [`AeroDebrief.exe` (Latest Release)](https://github.com/shalevohad/aerodebrief-releases/releases/latest/download/AeroDebrief.exe)
 - **Latest Rolling Beta:** [`AeroDebrief.exe` (`beta-latest`)](https://github.com/shalevohad/aerodebrief-releases/releases/download/beta-latest/AeroDebrief.exe)
 - **Support Development:** [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
+- **Legal & Privacy:** [Terms of Service](Terms-of-Service) • [Privacy Policy](Privacy-Policy)
 
 ---
 
-*Applicable Release: v1.4.2 (beta) — Updated 2026-12-15T05:45:46Z*
+*Applicable Release: v1.4.2 (beta) — Updated 2026-12-15T10:47:01Z*

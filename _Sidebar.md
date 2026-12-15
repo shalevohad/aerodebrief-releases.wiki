@@ -15,6 +15,9 @@
   * [Auto-Updates & Troubleshooting](Auto-Updates-and-Troubleshooting)
   * [Questions & Answers (Q&A)](Questions-and-Answers)
   * [Buy Me a Coffee](https://buymeacoffee.com/shalevohad)
+* **Legal & Privacy**
+  * [Terms of Service](Terms-of-Service)
+  * [Privacy Policy](Privacy-Policy)
 
 ---
-*Applicable Release: v1.4.2 (beta) — Updated 2026-12-15T05:45:46Z*
+*Applicable Release: v1.4.2 (beta) — Updated 2026-12-15T10:47:01Z*
