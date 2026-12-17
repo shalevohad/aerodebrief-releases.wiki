@@ -1,6 +1,6 @@
 # Questions & Answers (Q&A)
 
-> **Applicable Release:** `v1.4.3` (`beta`) — Updated `2026-12-15T16:50:50Z`
+> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17T15:46:31Z`
 
 This page answers the most common questions pilots, flight leads, GCI/AWACS controllers, and squadron administrators ask when getting started with **AeroDebrief**.
 
@@ -54,8 +54,8 @@ Eagle Dynamics requires an authenticated ED session to query the official DCS mu
 
 ## 4. 3D Replay & Voice Privacy Masking
 
-### Why does a pilot's voice sound muffled with a `NO-REC` / `MASKED` badge?
-That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief respects their privacy choice in real time by masking their voice audio while keeping transmission timing visible on the timeline. For organized squadron debriefs, ask participating pilots to enable **`Allow Record`** in SRS.
+### Why does a pilot's voice sound like scrambled radio chatter with a `NO-REC` / `MASKED` badge?
+That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief respects their privacy choice in real time by replacing their voice audio with a non-reversible, unintelligible synthetic scrambled radio voice—preserving speech cadence, pauses, and timeline visibility so step-on timing stays clear while original words cannot be reconstructed. For organized squadron debriefs, ask participating pilots to enable **`Allow Record`** in SRS.
 
 ### What tactical overlays are available in the 3D viewport?
 Debrief Studio supports **Free Orbit**, **Follow Unit**, **Cockpit**, and **Dogfight** cameras, **Heading** / **Velocity** / **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO SAM threat domes, and a **Primary vs Secondary** target engagement HUD.
@@ -96,4 +96,4 @@ AeroDebrief checks your selected channel (`releases` for verified stable builds,
 
 ---
 
-*Applicable Release: v1.4.3 (beta) — Updated 2026-12-15T16:50:50Z*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*

@@ -1,6 +1,6 @@
 # Auto-Updates & Troubleshooting
 
-> **Applicable Release:** `v1.4.3` (`beta`) — Updated `2026-12-15T16:50:50Z`
+> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17T15:46:31Z`
 
 This guide covers how **AeroDebrief** keeps your installation up to date, where your recordings and diagnostic logs live on disk, and answers to common operational questions.
 
@@ -57,8 +57,8 @@ AeroDebrief runs a secure local web server (`https://localhost:5001`) strictly o
 1. Verify that the DCS server has **Tacview Real-Time Telemetry** enabled (default TCP port `42674`).
 2. Some competitive multiplayer servers enforce a **Tacview real-time password** or a **10-minute anti-cheat export delay**—AeroDebrief automatically synchronizes detected export delays, or you can merge your local `%USERPROFILE%\Documents\Tacview` `.zip.acmi` file with your recorded SRS audio post-flight!
 
-### Q: Why does one pilot's voice sound deep and muffled with a `MASKED` / `NO-REC` badge?
-That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief automatically masks their voice in real time to honor their privacy choice while keeping transmission timing visible for comms-flow awareness. To record natural voice in organized squadron events, ask participating pilots to enable **`Allow Record`** in their SRS client.
+### Q: Why does one pilot's voice sound like unintelligible scrambled radio speech with a `MASKED` / `NO-REC` badge?
+That pilot has disabled **`Allow Record`** in their DCS-SRS client settings. AeroDebrief automatically replaces their voice in real time with a non-reversible synthetic scrambled radio voice to honor their privacy choice while keeping transmission rhythm and step-on timing audible for comms-flow awareness. To record natural voice in organized squadron events, ask participating pilots to enable **`Allow Record`** in their SRS client.
 
 ### Q: How do I share a recorded debrief with another squadron member?
 Open `%APPDATA%\AeroDebrief\Archive`, send them the single **`.aerodebrief.zip`** file for that mission, and have them place it in their `%APPDATA%\AeroDebrief\Archive` folder and click **`Sync Recording Folders`** (or open the file directly in Debrief Studio).
@@ -70,4 +70,4 @@ Use the built-in **`Report Bug`** dialog right inside the **Web Dashboard** (top
 
 ---
 
-*Applicable Release: v1.4.3 (beta) — Updated 2026-12-15T16:50:50Z*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*

@@ -1,6 +1,6 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17 15:09 UTC`
+> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17T15:46:31Z`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
@@ -161,4 +161,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17 15:09 UTC*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*

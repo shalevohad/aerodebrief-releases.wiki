@@ -20,4 +20,4 @@
   * [Privacy Policy](Privacy-Policy)
 
 ---
-*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T14:53:02Z*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*

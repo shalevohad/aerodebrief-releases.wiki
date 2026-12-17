@@ -1,6 +1,6 @@
 # Audio Studio & Radio Consent
 
-> **Applicable Release:** `v1.4.3` (`beta`) — Updated `2026-12-15T16:50:50Z`
+> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17T15:46:31Z`
 
 The **AeroDebrief Audio Studio** gives flight leads, tactical controllers, and debrief instructors studio-grade control over dozens of simultaneous **SimpleRadio Standalone (SRS)** frequencies and multi-crew intercoms.
 
@@ -77,11 +77,11 @@ AeroDebrief includes optional 100% local, offline speech-to-text intelligence—
 
 AeroDebrief strictly respects pilot recording privacy in multiplayer communities with **unified fail-closed opt-out consent redaction across every view and audio path**:
 
-- **Automatic Consent Enforcement Across Live & Replay Audio:** Whenever an SRS participant disables **`Allow Record`** in their SimpleRadio client settings, AeroDebrief automatically applies real-time non-reversible voice masking (deep pitch-shifting and low-pass filtering) **before** live monitoring playout and **before** writing audio to disk—and enforces fail-closed redaction during both live audio streaming and archived burst playback.
+- **Automatic Consent Enforcement Across Live & Replay Audio:** Whenever an SRS participant disables **`Allow Record`** in their SimpleRadio client settings, AeroDebrief automatically replaces their speech in real time with an **audible, non-reversible synthetic scrambled radio voice** (a frame-quantized digital scrambled-radio vocoder driven solely by speech amplitude cadence and pauses inside the aviation VHF/UHF passband) **before** live monitoring playout and **before** writing audio to disk—and enforces the same fail-closed synthetic scrambling during both live audio streaming and archived burst playback so original words cannot be reconstructed while transmission rhythm and step-on timing remain clear by ear.
 - **Unified Redaction Across All Visual Surfaces (`NO-REC` / `MASKED`):**
   - Opted-out transmissions are consistently redacted across the **Comms Log**, **Interactive Activity Log**, **DVR Waveform & Hover Tooltips**, **Map Speech Bubbles**, **Floating Subtitles / Ticker**, **Events Timeline**, and **Brevity Radar**—and are strictly skipped by **Whisper Speech AI** transcription.
   - You still see **when** and **on which frequency** a transmission occurred—waveform timing and amplitude envelopes remain intact so flight leads can still diagnose stepped-on comms or radio discipline—while speech content remains private and clearly badged with **`NO-REC`** / **`MASKED`** indicators.
 
 ---
 
-*Applicable Release: v1.4.3 (beta) — Updated 2026-12-15T16:50:50Z*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*
