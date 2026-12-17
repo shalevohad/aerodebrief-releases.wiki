@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Terms of Service
 
-> **Applicable Release:** `v1.5.0` (`beta`) • **Updated:** `2026-12-17T15:46:31Z`
+> **Applicable Release:** `v1.5.0` (`beta`) • **Updated:** `2026-12-17T21:56:47Z`
 
 **Effective Date:** December 15, 2026  
 **Last Updated:** December 15, 2026
@@ -87,4 +87,4 @@ We reserve the right to suspend or terminate Beta access, license leases, or Dis
 
 ---
 
-*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T21:56:47Z*
