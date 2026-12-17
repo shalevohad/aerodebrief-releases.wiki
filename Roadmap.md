@@ -1,10 +1,21 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17T15:46:31Z`
+> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17 21:56 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
 This roadmap tracks **AeroDebrief** milestones from our current `v1.5.0` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+
+---
+
+## Upcoming / In Development (Next Release)
+
+- 🟨 **Real Solar & Lunar Eclipses, Altitude Horizon Dip, Atmospheric Refraction & Stratospheric Sky**
+  - **Solar Eclipses (Partial, Total with Corona & Annular Ring of Fire):** Exact 3D observer lunar parallax and real perihelion/perigee apparent sizes enable physical lunar occlusion of the Sun with radial-streamer solar corona and star reveal at totality, photospheric Ring of Fire during annular eclipses, progressive daytime sky/terrain/shadow darkening, and a moving feathered umbra/penumbra shadow spot draped on the 3D Globe.
+  - **Lunar Eclipses ("Blood Moon") & Horizon Physics:** Earth shadow-cone geometry drives progressive coppery Blood Moon rendering and proportional night-side moonlight dimming, paired with altitude-driven geometric **Horizon Dip** (earlier sunrise and later sunset at flight altitude), pressure-attenuated **atmospheric refraction**, and **stratospheric sky darkening** at high altitude.
+- 🟨 **Optional Rotating-Earth Ballistics (Coriolis / Eötvös / WGS-84) & NOAA/NCEI `WMM2025` Magnetic Variation (`TRUE`/`MAG` & Bullseye)**
+  - **Toggleable Coriolis, Eötvös & WGS-84 Ballistics (`OFF` by Default):** Preserves exact DCS World flat-Earth ballistic parity by default, with an independent **Settings → System** toggle enabling WGS-84 ellipsoid gravity, Coriolis deflection, and Eötvös range corrections for live airborne ballistic CEP and Ghost What-If air-to-ground simulations.
+  - **Live `WMM2025` Magnetic Variation & `TRUE`/`MAG` Quick-Toggle:** Switch independently between fixed simulator theater magnetic variation and live geomagnetic declination computed from the public-domain NOAA/NCEI **World Magnetic Model (`WMM2025`, Epoch 2025.0–2030.0, for simulation debriefing only — unaffiliated with NOAA/NCEI)** with a live declination preview in Settings and a 1-click **`TRUE`/`MAG`** toolbar toggle updating HUD headings, Cockpit HUD, map labels, cursor coordinates, and draped Bullseye radials.
 
 ---
 
@@ -161,4 +172,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17T15:46:31Z*
+*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17 21:56 UTC*
