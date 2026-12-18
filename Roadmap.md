@@ -1,10 +1,10 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.5.0` (`beta`) — Updated `2026-12-17 21:56 UTC`
+> **Applicable Release:** `v1.5.1` (`beta`) — Updated `2026-12-18T05:54:34Z`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.5.0` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.5.1` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
@@ -20,6 +20,13 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.5.0` Open Be
 ---
 
 ## Shipped Baseline
+
+- ✅ **`v1.5.1` — Carrier LSO Station & 7-Class Hull Calibration, Instant Collab Studio Entry & Total Live Workspace Sync, Fox-2 IR Seeker Heatmap PIP & 3D Sun/Moon/Eclipses/Terrain Shadows** ([View `v1.5.1` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.1))
+  - **End-to-End Carrier LSO Station, LSODS Console & 7-Class Hull Calibration:** Full carrier approach pass detection, ADMACS Marshal and recovery pattern queue, automated LSO grading & persistent Greenie Board, zero-overlap LSODS workstation console, 4-camera 3D optical rig (`PLAT Centerline`, `LSO Platform`, `Deck Edge`, `Chase`) with TDZ-anchored 7-class carrier hull alignment, SRS carrier frequency soloing, and 2D BRC-Up recovery map.
+  - **Instant Collaborative Debrief Studio Entry & Total Live Workspace Sync:** Immediate guest transition into `Debrief Studio` upon room join with 1-click `aerodebrief://join` deep-link support, sparse Map-First `.zip.acmi` aircraft hydration, hardened multi-adapter WebRTC signaling with batched ICE, compact roster capability icons, and 100% live synchronization of tactical maps (`ONC`/TPC charts, elevation, terrain), `Viewshed`, `SAFE`/fuze/Ghost A-G, `IR Seeker`, trails/vectors, camera & 6-DoF cockpit head-look/FOV, PIPs, and analysis drawers while keeping `Labels` personal per pilot.
+  - **Fox-2 IR Seeker Thermal Heatmap PIP & Local Thermal Profiles:** Reconstructed Fox-2 infrared seeker-head thermal heatmap PIP and multi-monitor pop-out (`Ironbow` and `White-Hot` palettes), solar/flare/plume heat modeling, and local runtime airframe thermal profiles.
+  - **3D Sun/Moon/Stars Sky, DEM Terrain Cast Shadows, Eclipses & WMM2025 Geophysics:** Infinite-sky 3D Sun, Moon, and stars with solar/lunar eclipses, GPU DEM terrain cast shadows, night-only moonlight & vivid feathered globe terminators, altitude-dependent horizon dip, toggleable Coriolis/WGS-84 ballistics, and `WMM2025` magnetic vs. true north reference bearings.
+  - **Smooth Contour Persistent Viewshed, Radios Grid UX, Fast Mission Summary & Self-Contained Single-File EXE:** Zoom-invariant smooth contour terrain viewshed with persistent map overlay and default-on DTM relief, collapsed-by-default radio frequency grid with unified recording consent badges, sub-second mission summary computation, true self-contained single-file `AeroDebrief.exe` bundling, and clamped Direct-IP Olympus port inputs.
 
 - ✅ **`v1.5.0` — 3D Bow PLAT & CASE III IFR Carrier Suite, 2D/3D Hex Viewshed, 3D Naval Fleet & Declutter, Geocentric Sun/Moon Globe, IR Solar Reasoning, Scrambled Comms & Fast Telemetry Load** ([View `v1.5.0` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.0))
   - **3D Bow PLAT & CASE III IFR Carrier Suite, 2D/3D Hex Viewshed, 3D Naval Fleet, Geocentric Sun/Moon Globe & IR Solar Reasoning:** Added Three.js 3D Bow PLAT camera with CASE III IFR workstation and floating in-map Carrier PIP, sparse 2D/3D hexgrid viewshed with real-time SEAD updates, 3D naval fleet with 2D tactical symbology, zoom-aware smart scaling and task-group declutter, geocentric Sun/Moon globe lighting with dynamic terminators, SunMoon toggle and DCS theater timezones, IR missile solar-seeker reasoning, digital scrambled masked comms, Strata AI auto-bootstrap, and sub-second telemetry load progress.
@@ -172,4 +179,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.5.0 (beta) — Updated 2026-12-17 21:56 UTC*
+*Applicable Release: v1.5.1 (beta) — Updated 2026-12-18T05:54:34Z*
