@@ -1,21 +1,22 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.5.2` (`beta`) — Updated `2026-12-18T08:47:42Z`
+> **Applicable Release:** `v1.5.2` (`beta`) — Updated `2026-12-18 21:55 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Beta baseline across a 3-stage simulator-agnostic rollout: Wave 0 (`v1.5.3` Telemetry v2, studio rollup & multi-sim architecture foundation), Wave 1 (`v1.6` **Stage 1:** Automated Round-Trip Plan → AI Debrief → Results Sync via `AOMX v1`, `AeroLiveView`, live Discord auto-cards, 3D debrief precision & opt-in read-only local MCP bridge), Wave 2 / Phase 3 (`v1.7` **Stage 2:** Native Squadron Management + Bidirectional Wing Sync + Sandboxed Embeddable Flight-Planner Host → `v2.0 GA` Sustainable Freemium GA, Interactive What-If Ghost Sandbox & Cockpit AVTR Stage 2 HUD/HMD + OpenXR VR + isolated RWR audio), and Wave 3 / Phase 4 (`v2.1` **Stage 3:** Drop-in Falcon BMS & Multi-Sim expansion first, followed by `v2.2` Multi-Sim Voice/AI-differentiated `AeroATC / AeroGCI / CATCC`). Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
 ## Upcoming / In Development (Next Release)
 
-- 🟨 **Real Solar & Lunar Eclipses, Altitude Horizon Dip, Atmospheric Refraction & Stratospheric Sky**
-  - **Solar Eclipses (Partial, Total with Corona & Annular Ring of Fire):** Exact 3D observer lunar parallax and real perihelion/perigee apparent sizes enable physical lunar occlusion of the Sun with radial-streamer solar corona and star reveal at totality, photospheric Ring of Fire during annular eclipses, progressive daytime sky/terrain/shadow darkening, and a moving feathered umbra/penumbra shadow spot draped on the 3D Globe.
-  - **Lunar Eclipses ("Blood Moon") & Horizon Physics:** Earth shadow-cone geometry drives progressive coppery Blood Moon rendering and proportional night-side moonlight dimming, paired with altitude-driven geometric **Horizon Dip** (earlier sunrise and later sunset at flight altitude), pressure-attenuated **atmospheric refraction**, and **stratospheric sky darkening** at high altitude.
-- 🟨 **Optional Rotating-Earth Ballistics (Coriolis / Eötvös / WGS-84) & NOAA/NCEI `WMM2025` Magnetic Variation (`TRUE`/`MAG` & Bullseye)**
-  - **Toggleable Coriolis, Eötvös & WGS-84 Ballistics (`OFF` by Default):** Preserves exact DCS World flat-Earth ballistic parity by default, with an independent **Settings → System** toggle enabling WGS-84 ellipsoid gravity, Coriolis deflection, and Eötvös range corrections for live airborne ballistic CEP and Ghost What-If air-to-ground simulations.
-  - **Live `WMM2025` Magnetic Variation & `TRUE`/`MAG` Quick-Toggle:** Switch independently between fixed simulator theater magnetic variation and live geomagnetic declination computed from the public-domain NOAA/NCEI **World Magnetic Model (`WMM2025`, Epoch 2025.0–2030.0, for simulation debriefing only — unaffiliated with NOAA/NCEI)** with a live declination preview in Settings and a 1-click **`TRUE`/`MAG`** toolbar toggle updating HUD headings, Cockpit HUD, map labels, cursor coordinates, and draped Bullseye radials.
+- 🟨 **`v1.5.3` — UX/Carrier/Night-Vision Rollup, Multi-Sim Core Foundation, Native DCS `Export.lua` Telemetry v2 & V1 Cleanup**
+  - **Next-Release Studio Rollup (Merged on Main):** Ships the 4-phase UX overhaul (`Tactical Map | Carrier LSO | Brief & Grade` Workspace Switcher, 5 Tactical Presets, `Ctrl+K` Omni-Search, 9-tab Unified Settings), Carrier Recovery & Pattern Flow Suite (8 safety conflict detectors, Case III Marshal compliance & MOOSE AIRBOSS importer), Dynamic IADS `Operational → Degraded → Destroyed` SAM lifecycle, strict aircraft-carrier-only LSO auto-focus, unified 2D/3D **Night/NVG/FLIR Debrief Vision**, and 22 ground 3D archetypes.
+  - **Multi-Sim Core Foundation, Telemetry v2 & Cleanup:** Introduces simulator-agnostic ports and per-simulator adapter isolation for future multi-sim support alongside Native DCS `Export.lua` Telemetry v2 (universal `LoGet*`, historical archive cockpit replay, fuel/CMS/fault charts, clean-room `F-16C`/`F/A-18C`/`F-15E`/`AH-64D` switchology, AI telemetry) and final legacy V1 cleanup.
+- ⬜ **`v1.6` — Stage 1: Automated Round-Trip Plan → AI Debrief → Results Sync (`AOMX v1`), `AeroLiveView`, Discord Auto-Cards, 3D Precision & Read-Only MCP**
+  - **Automated Round-Trip Workflow (`AOMX v1` + External Wing Results Sync):** Open, documented mission-planning exchange schema with clean-room format adapters supporting Digital Kneeboard Simulator (DKS), CombatFlite (`.cf`), DCS-DTC / JAFDTC / ED `.dtc`, `.miz`/`.stm`/`.kmz`/`.kml`, Falcon BMS planners, and future tools — auto-ingesting mission plans into AI/forensic debriefing and auto-pushing verified sortie results (LSO grades, bomb CEP, strafe scores, BDA, logbook deltas & debrief links) back to user-authorized external wing systems via durable retry outbox + OpenKneeboard PNG exports (without rebuilding a monolithic mission editor or kneeboard designer).
+  - **Live Discord Auto-Cards, 3D Precision & `AeroLiveView`:** Instant post-trap LSO grade + glideslope cards and range bomb/strafe impact plots posted to Discord; 14th DCS theater (**Marianas WWII**), animated pulled arresting wire, native **F-14 AoA units**, **TGP LOS beam**, **3D Radar Scan Volumes**, and **Strafe Scoring**; plus **`AeroLiveView`** unlimited local 3D live spectator & rewind.
+  - **Security-Hardened External Local MCP Bridge (Off-by-Default / Read-Only / Air-Gapped-Safe):** Disabled by default (with admin policy lock for air-gapped deployments); when explicitly enabled, exposes strictly read-only tactical analysis tools over loopback (`127.0.0.1`) with scoped token auth, zero secret exposure, and full audit logging.
 
 ---
 
@@ -28,7 +29,7 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Be
   - **End-to-End Carrier LSO Station, LSODS Console & 7-Class Hull Calibration:** Full carrier approach pass detection, ADMACS Marshal and recovery pattern queue, automated LSO grading & persistent Greenie Board, zero-overlap LSODS workstation console, 4-camera 3D optical rig (`PLAT Centerline`, `LSO Platform`, `Deck Edge`, `Chase`) with TDZ-anchored 7-class carrier hull alignment, SRS carrier frequency soloing, and 2D BRC-Up recovery map.
   - **Instant Collaborative Debrief Studio Entry & Total Live Workspace Sync:** Immediate guest transition into `Debrief Studio` upon room join with 1-click `aerodebrief://join` deep-link support, sparse Map-First `.zip.acmi` aircraft hydration, hardened multi-adapter WebRTC signaling with batched ICE, compact roster capability icons, and 100% live synchronization of tactical maps (`ONC`/TPC charts, elevation, terrain), `Viewshed`, `SAFE`/fuze/Ghost A-G, `IR Seeker`, trails/vectors, camera & 6-DoF cockpit head-look/FOV, PIPs, and analysis drawers while keeping `Labels` personal per pilot.
   - **Fox-2 IR Seeker Thermal Heatmap PIP & Local Thermal Profiles:** Reconstructed Fox-2 infrared seeker-head thermal heatmap PIP and multi-monitor pop-out (`Ironbow` and `White-Hot` palettes), solar/flare/plume heat modeling, and local runtime airframe thermal profiles.
-  - **3D Sun/Moon/Stars Sky, DEM Terrain Cast Shadows, Eclipses & WMM2025 Geophysics:** Infinite-sky 3D Sun, Moon, and stars with solar/lunar eclipses, GPU DEM terrain cast shadows, night-only moonlight & vivid feathered globe terminators, altitude-dependent horizon dip, toggleable Coriolis/WGS-84 ballistics, and `WMM2025` magnetic vs. true north reference bearings.
+  - **3D Sun/Moon/Stars Sky, DEM Terrain Cast Shadows, Solar & Lunar Eclipses & WMM2025 Geophysics:** Infinite-sky 3D Sun, Moon, and stars with Partial/Total/Annular **Solar & Lunar Eclipses** (corona & Blood Moon), GPU DEM terrain cast shadows, night-only moonlight & vivid feathered globe terminators, altitude-dependent horizon dip & atmospheric refraction, toggleable **Coriolis / Eötvös / WGS-84** ballistics (`OFF` by default), and public-domain NOAA/NCEI **`WMM2025`** magnetic vs. true north reference bearings (for simulation debriefing only — unaffiliated with NOAA/NCEI).
   - **Smooth Contour Persistent Viewshed, Radios Grid UX, Fast Mission Summary & Self-Contained Single-File EXE:** Zoom-invariant smooth contour terrain viewshed with persistent map overlay and default-on DTM relief, collapsed-by-default radio frequency grid with unified recording consent badges, sub-second mission summary computation, true self-contained single-file `AeroDebrief.exe` bundling, and clamped Direct-IP Olympus port inputs.
 
 - ✅ **`v1.5.0` — 3D Bow PLAT & CASE III IFR Carrier Suite, 2D/3D Hex Viewshed, 3D Naval Fleet & Declutter, Geocentric Sun/Moon Globe, IR Solar Reasoning, Scrambled Comms & Fast Telemetry Load** ([View `v1.5.0` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.0))
@@ -94,83 +95,76 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Be
 
 ---
 
-## Phase 2 — `v1.2–v1.3` (Debrief Grading, `SquadronNode`, Cockpit AVTR Stage 1 & Bridges)
+## Phase 2 — `v1.2–v1.5` (Debrief Grading, `SquadronNode`, Cockpit AVTR Stage 1, 3D Precision & Carrier LSO)
 
-*Objective: Deliver Phase 2A visual analysis, automated carrier/airfield/formation grading, and multi-monitor ergonomics (`v1.2`), followed by Phase 2B self-hosted `AeroDebrief.SquadronNode`, native ACMI 2.2 + cockpit sensor & AVTR MFD federation, open ecosystem bridges, and Plan-vs-Actual compliance (`v1.2–v1.3`).*
+*Objective: Deliver Phase 2A visual analysis, automated carrier/airfield/formation grading, and multi-monitor ergonomics (`v1.2`), followed by Phase 2B/2C/2D self-hosted `AeroDebrief.SquadronNode`, native ACMI 2.2 + cockpit sensor & zero-copyleft AVTR Stage 1 federation, open ecosystem bridges, Plan-vs-Actual compliance, 6-DoF Cockpit POV, Fox-2 IR Seeker PIP, Docked Carrier LSO Station, and 3D Astro/Geophysics (`v1.2–v1.5`).*
 
-- ✅ **Phase 2A (`v1.2–v1.3`): Safety Envelopes, LASER/CBU, Viewsheds & Grading**
-  - **Zero-Panel `SAFE/CEP`, `LASER` & CBU `HOF`:** On-map `SAFE/CEP` toggle (fuze/HOF/RPM & `PRAC`), universal seeker-basket cones + stretched laser beams, analytical 3D/2D CBU `HOF` clouds, exact 13-theater WGS-84 `tmerc` `.miz` projection, and AI Weaponeering Critique.
-  - **Viewsheds & Automated Graders:** `4/3 Earth` DEM viewsheds, IADS Shadow & RWR Route Exposure Strip, Case I/II/III LSO Grader + PLAT/Deck Cam + persistent SQLite Greenie Board, Break/Form/AAR Graders, Highlight Reels, `Ctrl+K`/`Ctrl+Z`, and `flight-grading` pop-outs.
-- ✅ **Phase 2B (`v1.2–v1.3`): `SquadronNode`, Bridges & Pluggable `24h` Roster**
-  - **Zero-Bloat `SquadronNode` (`win-x64` / `linux-x64`) & Automation:** Adaptive ACMI 2.2 hook (`Health=` + PvP fallback), wideband SRS, 24/7 Seeder, `SortieClipAudioScope` public clipping, automated post-sortie pipeline, SkyEye RTT, LotATC 2.9.1, and DCSServerBot/Fox3 bridges.
+- ✅ **Phase 2A (`v1.2–v1.5`): Safety Envelopes, LASER/CBU, Viewsheds, IR PIP & Grading**
+  - **Zero-Panel `SAFE/CEP`, `LASER` & CBU `HOF`:** On-map `SAFE/CEP` toggle (fuze/HOF/RPM & `PRAC`), universal seeker-basket cones + stretched laser beams, analytical 3D/2D CBU `HOF` clouds, exact 13-theater WGS-84 `tmerc` `.miz` projection, Fox-2 IR Seeker Thermal Heatmap PIP, and AI Weaponeering Critique.
+  - **Viewsheds & Automated Graders:** `4/3 Earth` smooth-contour & 3D volumetric DEM Viewsheds, IADS Shadow & RWR Route Exposure Strip, Docked Carrier LSO Station (7 hulls + 4-cam 3D PLAT) + persistent SQLite Greenie Board, Break/Form/AAR Graders, Highlight Reels, `Ctrl+K`/`Ctrl+Z`, and `flight-grading` pop-outs.
+- ✅ **Phase 2B (`v1.2–v1.5`): `SquadronNode`, Bridges & Pluggable `24h` Roster**
+  - **Zero-Bloat `SquadronNode` (`win-x64` / `linux-x64`) & Automation:** Adaptive ACMI 2.2 hook (`Health=` + PvP fallback), wideband SRS, 24/7 Seeder, `SortieClipAudioScope` public clipping, automated post-sortie pipeline, SkyEye RTT, LotATC 2.9.1 TCP bridge, client HTTPS DCSServerBot discovery, and downloadable DCSServerBot/Fox3 server scripts.
   - **Pluggable `24h` Roster, Floating Seats & Webhooks:** `24h` Discord OAuth2 Ed25519 proof, pluggable roster providers (`Admin Approval`, `Discord OAuth 24h`, `Local JSON`, `External HTTP API`), `90s` floating seat leases (`0` viewer seats), signed webhooks, and `/api/v1` REST API.
-- ✅ **Phase 2B (`v1.2–v1.3`): Cockpit Sensors & Smooth Collab Layer Federation**
-  - **Universal + Wave-1 & Multicrew Sensors:** Pure-IC `Export.lua` chaining, dual laser codes, DCS 2.9 fuzes/HOF/RPM, WWII/non-MFD sensors, foreground-gated HOTAS triggers, and automatic Pilot + WSO/RIO/CPG fusion (`AH-64D`, `F-14`, `F-15E+Mod`, `C-130J`).
-  - **Zero-Click Set-Union & `4-Zone Soft PLL`:** Permanent offline persistence, zero-click Set-Union `cockpit` + `avtr` federation, `60–144 Hz` smooth playback + `4-Zone Soft PLL`, Two-Stage Free-Cam vs. Solo Break-Away, and 4-surface Swarm/AVTR sync progress UX.
-- ✅ **Phase 2B (`v1.2–v1.3`): Cockpit AVTR Stage 1 (`MFDs` + `GUN_CAM` & MSE)**
-  - **Smart Capture, `GUN_CAM` & Ring Buffer:** Atomic `options.lua` backup/restore, `GUN_CAM` boresight (`+5.0s` overrun) for WWII/early jets/non-MFD helos, unified MP+SP spool, single-pass `PrintWindow` + `BitBlt` fallback, `10s`-GOP `[T-30s, T+20s]` ring buffer, and VTR/HOTAS triggers.
+- ✅ **Phase 2B (`v1.2–v1.5`): Cockpit Sensors, 6-DoF POV & Smooth Collab Layer Federation**
+  - **Universal + Wave-1 & Multicrew Sensors:** Pure-IC `Export.lua` chaining, dual laser codes, DCS 2.9 fuzes/HOF/RPM, WWII/non-MFD sensors, articulated 3D surfaces, foreground-gated HOTAS triggers, and automatic Pilot + WSO/RIO/CPG fusion (`AH-64D`, `F-14`, `F-15E+Mod`, `C-130J`).
+  - **Zero-Click Set-Union & 8-Domain Total Sync:** Permanent offline persistence, zero-click Set-Union `cockpit` + `avtr` federation, `60–144 Hz` smooth playback + `4-Zone Soft PLL`, Two-Stage Free-Cam vs. Solo Break-Away, 8-domain live workspace sync (keeping `Labels` personal), and 4-surface Swarm/AVTR sync UX.
+- ✅ **Phase 2B (`v1.2–v1.5`): Cockpit AVTR Stage 1 (`MFDs` + `GUN_CAM` & MSE)**
+  - **Smart Capture, `GUN_CAM` & Zero-Copyleft Media Foundation H.264:** Atomic `options.lua` backup/restore, `GUN_CAM` boresight (`+5.0s` overrun), unified MP+SP spool, safe Win32 `PrintWindow` + `BitBlt` capture, `10s`-GOP `[T-30s, T+20s]` ring buffer, VTR/HOTAS triggers, and in-process native Windows Media Foundation H.264 CMAF `fMP4` encoding.
   - **Smooth MSE Playback & Profiler:** Continuous single-`MediaSource` sliding `SourceBuffer` + Video Soft-PLL (`±6%`), 4 explicit in-tile states, `AVTR Performance Profiler & Bottleneck Advisor`, 5-min `fMP4` `.zip.acmi` embedding, and P2P Swarm `Prioritize`.
-- ✅ **Phase 2B: `Squadron Command Center`, Importers & Plan-vs-Actual**
-  - **`My Squadrons` & Command Center:** Multi-squadron switcher, live `SquadronNode` health & floating seat monitor, roster & webhook testing, and unified SQLite Greenie Board analytics.
-  - **Importers, Briefings & Campaign Loop:** 1-click `.miz`/`.stm`/`.dtc`/`.kmz`/JSON importers, Fog-of-War & Live Theater Overlays, Step Briefings (PDF), Automated Plan-vs-Actual scoring (`TOT`, ROE, `DMPI CEP`), and Campaign Turn Result `.miz` export.
+- ✅ **Phase 2B: `Squadron Command Center`, Importers, Plan-vs-Actual & Local MCP**
+  - **`My Squadrons`, Desktop Shell & Local MCP:** Multi-squadron switcher, live `SquadronNode` health & floating seat monitor, roster & webhook testing, unified SQLite Greenie Board analytics, native Edge WebView2 desktop shell (zero-RAM-in-flight), 13-tool internal local MCP engine, and Discord Rich Presence.
+  - **Importers, Briefings & Campaign Loop:** 1-click `.miz`/`.stm`/`.dtc`/`.kmz`/`.cf`/JSON importers, Fog-of-War & Live Theater Overlays, Step Briefings (PDF), Automated Plan-vs-Actual scoring (`TOT`, ROE, `DMPI CEP`), and Campaign Turn Result `.miz` export.
 
 ---
 
-## Phase 3 — `v2.0 GA` (Commercial GA, Verified Logbooks, What-If Sandbox & AVTR HUD/HMD)
+## Phase 3 — `v1.7–v2.0 GA` (Stage 2: Bidirectional Squadron Sync & Embeddable Planner Host → Commercial GA, What-If Sandbox & AVTR HUD/HMD)
 
-*Objective: Launch sustainable Freemium tiers, deep longitudinal verified analytics, interactive counterfactual simulation, full HUD/HMD Cockpit AVTR video with isolated RWR/warnings audio, and trusted Windows code-signed releases.*
+*Objective: Enable zero-cliff squadron migration with Native Squadron Management, Bidirectional Wing Sync, and a sandboxed Embeddable Flight-Planner Host (`v1.7`), then launch Sustainable Freemium GA, Interactive What-If Ghost Sandbox, Cockpit AVTR Stage 2 HUD/HMD + OpenXR VR + isolated RWR audio, and code-signed releases (`v2.0 GA`).*
 
-- ⬜ **Freemium GA Billing & Azure Trusted Signing**
-  - Merchant-of-Record `Free`/`Pro`/`Squadron` checkout & subscriptions (Early Supporter perk for Open Beta testers) + Azure Trusted Signing on MSI/EXE releases.
-- ⬜ **Dual-View Verified Logbooks, Currency & Greenie Boards**
-  - **Career Logbook (All Flights):** Local-first SQLite analytics tracking hours, airframes, Missile Pk%, Gun %, Bomb CEP, AAR, BVR/BFM trends, and personal Currency with verified cloud sharing.
-  - **Isolated Per-Squadron Logbooks & Greenie Boards:** Strictly isolated per squadron so campaign stats, readiness matrices, and LSO Greenie Boards never bleed across communities.
-  - **Verified Readiness & Campaign Leaderboards:** Automated squadron readiness rollups, verified auto-awards, and campaign leaderboards.
-- ⬜ **Interactive "What-If" Ghost Maneuver Sandbox**
-  - Drag-and-test alternate BVR notch/crank/dive, SAM evasion, or bomb-release ghost profiles computing real-time MAR, DLZ, Pk & fragmentation-clearance deltas with Tactical AI.
-- ⬜ **Cockpit AVTR Stage 2 — HUD/HMD (2D & VR OpenXR) + Isolated RWR Audio:** Opt-in HUD & JHMCS/IHADSS capture (2D WGC + OpenXR VR, VTR/HOTAS, RWR/warnings-only Opus auto-active on HUD view or Cockpit Exclusive, 5-min fMP4 Swarm) for Commercial GA + Vision AI.
-  - **2D WGC Center-ROI & Native VR OpenXR Layer:** Zero-injection 2D/TrackIR HUD/HMD capture with Center-ROI sharpness + official lightweight OpenXR API layer for head-stabilized VR `JHMCS / Scorpion / IHADSS` (backed by zero-FPS Vector HUD/HMD telemetry overlay), reusing Stage 1 opt-in Hot Reload, VTR/HOTAS/`Master Arm` triggers, `10↔30 fps` VFR + `FFmpeg` AV1/HEVC repack, and 5-minute `fMP4` P2P Swarm.
-  - **Isolated Helmet-Bus RWR & Aircraft Warnings Audio + Vision AI:** Exclusively for HUD/HMD (MFDs remain strictly silent), captures only DCS's native `Headphones` bus (RWR tones, launch warbles, Betty/Master Caution, AIM-9 growl—zero engines, SRS, or Discord) in silence-gated `16–24 kbps` Opus (`~1.5–4 MB`/2h, plus synthetic telemetry fallback); muted in overview and auto-active only when viewing that aircraft's HUD/HMD or in `Cockpit Exclusive` (with personal mixer mute/volume), plus Multicrew HMD fusion & local Vision-LLM (`Bonsai 2.5 27B` `mmproj`) frame critique.
+- ⬜ **`v1.7` — Native Squadron Ops, Bidirectional Wing Sync & Dual-View Logbooks**
+  - Native Squadron Ops, Career & Isolated Per-Squadron Logbooks & Greenie Boards synced bidirectionally with authorized external wing systems.
+- ⬜ **`v1.7` — Sandboxed Embeddable Next-Gen Flight-Planner Host (`Plan & Brief`)**
+  - Sandboxed `Plan & Brief` slot hosting partner/next-gen flight planners via live two-way `AOMX v1` bridge (zero local secret/DB exposure).
+- ⬜ **`v2.0 GA` — Sustainable Freemium GA, Code Signing & Interactive "What-If" Sandbox**
+  - MoR `Free`/`Pro`/`Squadron-Enterprise` (free Shareable HTML Cards), Azure Trusted Signing & interactive BVR/SAM/bomb What-If Ghost Sandbox.
+- ⬜ **`v2.0 GA` — Cockpit AVTR Stage 2 — HUD/HMD (2D WGC & VR OpenXR) + Isolated RWR Audio:** Opt-in HUD/JHMCS/IHADSS (2D WGC + OpenXR VR, RWR Opus on HUD view or Cockpit Exclusive, 5-min fMP4 Swarm) + Vision AI.
+  - **2D WGC/DXGI Center-ROI & Native VR OpenXR Layer:** Zero-injection 2D/TrackIR HUD/HMD capture with Center-ROI sharpness + official lightweight OpenXR API layer for head-stabilized VR `JHMCS / Scorpion / IHADSS` (backed by zero-FPS Vector HUD/HMD telemetry overlay), reusing Stage 1 opt-in Hot Reload, VTR/HOTAS/`Master Arm` triggers, zero-copyleft hardware CMAF encoding, and 5-minute `fMP4` P2P Swarm.
+  - **Isolated Helmet-Bus RWR & Aircraft Warnings Audio + Vision AI:** Exclusively for HUD/HMD (MFDs remain strictly silent), captures only the simulator's native `Headphones` bus (RWR tones, launch warbles, Betty/Master Caution, AIM-9 growl—zero engines, SRS, or Discord) in silence-gated `16–24 kbps` Opus (`~1.5–4 MB`/2h, plus synthetic telemetry fallback); muted in overview and auto-active only when viewing that aircraft's HUD/HMD or in `Cockpit Exclusive` (with personal mixer mute/volume), plus Multicrew HMD fusion & local Vision-LLM (`Bonsai 2.5 27B` `mmproj`) frame critique.
 
 ---
 
-## Phase 4 — `v2.1–v2.2` (Voice-Aware `AeroATC / AeroGCI / CATCC` Suite & Falcon BMS)
+## Phase 4 — `v2.1–v2.2` (Stage 3: Drop-In Falcon BMS & Multi-Sim Expansion FIRST → Multi-Sim Voice/AI `AeroATC / AeroGCI / CATCC` SECOND)
 
-*Objective: Extend the native SRS, Whisper, P2P, and `SquadronNode` architecture into a full voice-aware live tactical control suite and multi-simulator coverage.*
+*Objective: Harvest AeroDebrief's simulator-agnostic core with a pure drop-in Falcon BMS expansion first (`v2.1`), then deliver a Multi-Sim Voice/AI-differentiated live tactical control suite across DCS and Falcon BMS (`v2.2`).*
 
-- ⬜ **`v2.1` — Voice-Aware `AeroATC / AeroGCI / CATCC` Control Suite**
-  - **Dual-Mode Radar Scope (`GCI ↔ ATC ↔ CATCC`, `Alt+M`) & Pop-Outs:** Native high-framerate scope with independent saved per-mode layouts and detachable multi-monitor panels.
-  - **Full GCI Suite (ATP 1-02.1) & Realistic IFF/SRS Transponders:** `3/3.5 NM` Group Clustering + `STACK`, MIL-STD-2525 Declarations, Navy & Multi-Service Labeled `PICTURE` Builder, `COMMIT`/`TARGET`/`JUDY`, Hooked BRAA + `MIN` CPA Diamonds, Call Deck, ROE, Multi-Grid `NAV GRID`, plus Mode 1/2/3A/4 IFF, `IDENT`, `7400–7777`, `CODE`/`DUP`, `Hold Q` Beaconator & Squawk Bank/CSV.
-  - **Full ATC, PAR, ASDE-X, Carrier CATCC, Safety Alerts & Multi-Controller:** Wind/Flow Runway-in-Use, FAA JO 7110.65 ATIS + Built-In Native SRS Voice ATIS, Flight Strips (`Auto/DEL/GND/TWR`, pattern legs `INIT..FINL`, ETA sequencing), PAR (`2°–6°`, custom FARP/road strips), ASDE-X (`G`), Night-Mode Aerodrome Charts, SID/STAR/Sectors (`Handoffs Due`), Carrier CATCC Board (BRC Drift, WOD, Fuel-Aware Marshal Stack `P`/`E`/`H` + EAT solver, Deck View, Live LSO PLAT Cam), full Safety Alerts (`CA`/`MCI`/`MSAW`/`MVA`/`RTE`/`RWY`/`CLR`/`GEAR`/`LEAKER`/`WEZ`/`SAM`), and Multi-Controller Teamwork (`Take Control`, `Handoff`, `Point-Out`, Consolidated Positions, Chat).
-  - **Voice-Aware Whisper Co-Controller, Unlimited Audio Rewind & Offline Sandbox:** Live `< 1 s` spoken pilot request detection + voice-assisted strip/commit prompts, unlimited live rewind with full multi-channel SRS audio, Offline `.miz` Controller Sandbox (late-activation triggers), Real Voice-Graded Zero-to-Hero Check Rides, Built-In Local AI GCI/ATIS/LSO Partner, and DCS Olympus Read-Only Feed.
-- ⬜ **`v2.2` — Falcon BMS Expansion:** Native Falcon BMS support covering ACMI telemetry ingestion, IVC/SRS voice synchronization, and BMS recorder integration.
+- ⬜ **`v2.1` — Falcon BMS Drop-In Adapter & Multi-Sim Expansion (Prioritized First):** Pure clean-room Falcon BMS adapter plugging into AeroDebrief's simulator-agnostic core (ACMI/RTT telemetry, IVC/SRS voice sync, SharedMemory cockpit sensors, MFD AVTR, Korea/Balkans/Israel theaters, `AOMX v1` WDP/Mission Commander planners) — unlocking turnkey runway for future MSFS, X-Plane, and commercial training simulators.
+- ⬜ **`v2.2` — Multi-Sim Voice/AI-Differentiated `AeroATC / AeroGCI / CATCC` Control Suite:** Re-scoped around 4 local/AI differentiators—`< 1 s` local **Whisper Co-Controller**, offline **Local AI GCI/ATIS/LSO Partner**, **Unlimited Local Audio + Radar Rewind**, and **Multi-Sim (DCS + BMS)** support—alongside Dual-Mode Radar Scope (`GCI ↔ ATC ↔ CATCC`, `Alt+M`), ATP 1-02.1 GCI & SRS IFF, ATC Strips/Built-In SRS Voice ATIS/PAR/ASDE-X, Carrier CATCC, 11 Safety Alerts, Multi-Controller handoffs/point-outs, Offline `.miz` Voice-Graded Drills, and DCS Olympus Read-Only Feed.
 
 ---
 
-## Planned Tier Capability Overview (`Free` / `Pro` / `Squadron`)
+## Planned Tier Capability Overview (`Free` / `Pro` / `Squadron-Enterprise`)
 
-Solo core recording, `ACMI-Only` playback, and joining collaborative debrief rooms as a synced viewer remain **forever free**. Paid tiers unlock personal interactive controls, automated grading, voice-aware live ops, interactive simulation, and squadron-wide multi-pilot network effects:
+Core 2D/3D debriefing, solo multi-server recording, `ACMI-Only` playback, zero-install Shareable HTML Debrief Cards, and joining collaborative rooms as a synced viewer remain **forever free**. Paid tiers are anchored on AeroDebrief's deep local/AI/AVTR/security moats:
 
-| Capability | `Free` (Solo Core) | `Pro` (Individual Pilot) | `Squadron` (Self-Hosted Fleet) |
+| Capability | `Free` (Solo Core) | `Pro` (Individual Pilot) | `Squadron-Enterprise` (Self-Hosted / Air-Gapped) |
 | :--- | :--- | :--- | :--- |
-| **Local Multi-Server SRS + Tacview/ACMI Capture, Merge & `ACMI-Only`** | Unlimited (Forever Free) | Unlimited | Unlimited |
-| **Map-Centric 2D/3D Globe Studio, Multi-Monitor Pop-Outs & Audio Mixer** | Full Solo Core | Full + Pop-Outs + Dogfight/FPV Cam + `Ctrl+K` | Full + Squadron Policies |
-| **Local Whisper Transcription & Spoken-Word Search** | Basic / Solo | Full Multilingual + Specialists | Full for Squadron Members |
-| **Deterministic Kinematics, Local Tactical AI (`Bonsai 2.5 27B MTP`) & Live DVR Coach** | Deterministic + Live DVR Coach | Full Local AI + Overlays | Full for Squadron Members + Distributed AI |
-| **3D/2D Safety Envelopes (`SAFE`, Fuze/Arming) & Terrain DEM Viewsheds** | 2D Rings + Single-SAM Viewshed | Full 3D Envelopes, IADS Composite Shadow, Exposure Strip & AI Critique | Full + Squadron Safety Metrics |
-| **Automated Carrier LSO / Break / Formation / AAR Grading, Greenie Board & Currency** | Personal Pass/Break Summary | LSO PLAT/Deck Cam, AI Paddles Coach, Ghost Pattern & Personal Currency | Verified Squadron Greenie Board, Wing Standards + Re-Grading & Readiness Board |
-| **Interactive "What-If" Ghost Maneuver Sandbox (BVR / SAM / Bomb)** | — | Full Interactive Ghost Sandbox (MAR/DLZ/Pk/Frag Deltas) | Full + Shared Collab What-If Walkthroughs |
-| **Voice-Aware `AeroATC / AeroGCI / CATCC` Scope & Unlimited Audio Rewind** | Single-Seat Live DVR Viewer | Full Dual-Mode Scope, Whisper Co-Controller, Built-In SRS ATIS, `.miz` Sandbox & Voice Drills | Multi-Controller Shared Picture, Handoffs/Sectors & Built-In Local AI GCI/LSO Partner |
-| **Join Collaborative Debrief Rooms (Synced Viewer)** | Unlimited (0 Seats Used) | Unlimited + Solo Break-Away & Personal Controls | Unlimited + Squadron Policies |
-| **Host Ad-Hoc P2P Swarm Collab Rooms** | Limited / Trial | Unlimited (`AERO-XXXX` + Granular Permissions) | Unlimited + Floating Host Seats |
-| **Client Cockpit Sensor Recording & Multi-Pilot Federation** | Local Single-Seat View | Full Multi-Pilot & Multicrew Federation | Full Squadron-Wide Federation |
-| **Cockpit AVTR Video (`MFD/MPD/MPCD/TEDAC` & `HUD/HMD` + Isolated RWR Audio, 2D & VR, VTR/HOTAS, 5-min `fMP4` Swarm)** | Local Solo Capture & Replay | Full Multi-Seat AVTR Federation + P2P Swarm Sync | Full Squadron-Wide AVTR Swarm & 24/7 Seeding |
-| **`AeroDebrief.SquadronNode` + Bridges (SkyEye RTT, LotATC 2.9.1, DCSServerBot, Fox3, Opt-In Clipping)** | — | — | Included (1-Click Installer + Full Ecosystem Bridges) |
+| **Local Multi-Server SRS (8× Daemon) + Tacview/ACMI Capture, Merge & `ACMI-Only`** | Unlimited (Forever Free) | Unlimited | Unlimited |
+| **Map-Centric 2D/3D Globe Studio, Night/NVG/FLIR Vision, Pop-Outs & Audio Mixer** | Full Solo Core + Consent Vocoder | Full + Pop-Outs + 6-DoF Cockpit/Dogfight Cam + `Ctrl+K` | Full + Squadron Policies |
+| **Local Whisper Transcription, FTS5 Search & 17-Language / Hebrew Specialists** | Basic / Solo | Full Multilingual, Hebrew Specialists & Local Translation | Full for Squadron Members |
+| **Deterministic Kinematics, Local Tactical AI (`Bonsai 2.5 27B MTP`), Encrypted Doctrine RAG & Live DVR Coach** | Deterministic + Live DVR Coach | Full Local AI + Encrypted Doctrine RAG + Overlays | Full for Squadron Members + Distributed AI |
+| **3D/2D `SAFE` Envelopes, Dynamic IADS Terrain Viewsheds & Fox-2 IR Seeker PIP** | 2D Rings + Viewshed | Full 3D Envelopes, Dynamic IADS Shadow, Fox-2 IR Seeker PIP & Local Thermal Profiles | Full + Squadron Safety Metrics |
+| **Automated Carrier LSO (7 Hulls + Pattern Flow), Break, Formation, AAR & Strafe Grading** | Personal Pass/Break Summary | Full Docked LSO Station, 4-Cam 3D PLAT, AI Paddles Coach & Personal Currency | Verified Squadron Greenie Board, Live Discord Auto-Cards & Readiness Board |
+| **Interactive "What-If" Ghost Maneuver Sandbox (BVR / SAM / Bomb)** | — | Full Interactive Ghost Sandbox (MAR/DLZ/Pk/Frag Deltas + AI Critique) | Full + Shared Collab What-If Walkthroughs |
+| **Join Collaborative Debrief Rooms & Zero-Install Shareable HTML Debrief Cards** | Unlimited Viewer (0 Seats) + Shareable HTML Cards | Unlimited + Solo Break-Away + 1-Click 30–60 s Highlight Reels | Unlimited + Squadron Policies & Branding |
+| **Host Ad-Hoc P2P Swarm Collab Rooms (8-Domain Total Sync)** | Basic / Trial | Unlimited (`AERO-XXXX` + Granular Permissions + 8-Domain Sync) | Unlimited + Floating Host Seats |
+| **Client Cockpit Sensor Recording (`Export.lua` v2) & Multi-Pilot Federation** | Local Single-Seat View | Full Archive Replay, Switchology & Multicrew Federation | Full Squadron-Wide Federation |
+| **Cockpit AVTR Stage 1 (`MFDs` + `GUN_CAM`) & Stage 2 (`HUD/HMD` WGC + OpenXR VR + Isolated RWR Audio)** | Local Solo Stage 1 Capture & Replay | Full Multi-Seat AVTR Stage 1 & Stage 2 Federation + P2P Swarm + Vision AI | Full Squadron-Wide AVTR Swarm & 24/7 Seeding |
+| **`AeroDebrief.SquadronNode` + Bridges (SkyEye RTT, LotATC 2.9.1, DCSServerBot/Fox3 Scripts, Opt-In Clipping, Discord Auto-Cards)** | Client DCSServerBot Discovery | Client DCSServerBot Discovery | Included (`win-x64`/`linux-x64` + Air-Gapped Bundle + Full Bridges & Auto-Cards) |
 | **Zero-Trust Discord User-Proof Roster & Signed Webhooks / REST API** | — | — | Included (No Bot Token Required) |
 | **Offline Signed License Bundle (Air-Gapped / LAN Ops)** | — | Offline Grace Window | Strict Offline Squadron Bundle |
-| **Verified Career & Isolated Per-Squadron Logbooks (Bomb CEP / Cloud Share)** | Local Auto-Logbook + Combat Accuracy | Full Career Analytics, Verified Cloud Share & Webhooks | Career + Isolated Per-Squadron Campaigns, Greenie Board & Currency |
-| **1-Click Importers (`.miz`/`.stm`/`.dtc`/`.kmz`/JSON), Step Briefings & Plan-vs-Actual** | Local `.miz`/`.kmz` Overlay View | 1-Click Importers, Step Briefings (PDF), Plan-vs-Actual Scorecard & Reports | Full + Theater Overlays, Campaign Result `.miz` & Squadron Branding |
-| **1-Click Tactical Highlight Reels & Interactive HTML Debrief Cards** | Standard Snapshot Export | 1-Click 30–60 s Highlight Reels & Interactive HTML Cards (Subtitles + SRS Audio) | Full + Squadron Branding & Discord Push |
+| **Verified Career & Isolated Per-Squadron Logbooks (Bomb CEP / Strafe / Cloud Share)** | Local Auto-Logbook + Combat Accuracy | Full Career Analytics, Verified Cloud Share & Webhooks | Career + Isolated Per-Squadron Logbooks, Greenie Board & Currency |
+| **Planner-Agnostic Interop (`AOMX v1`: DKS, CombatFlite, DCS-DTC/JAFDTC, `.miz`/`.stm`/`.kmz`, BMS Planners)** | Local Import & Overlay View | Full Bidirectional `AOMX v1`, Step Briefings (PDF), Plan-vs-Actual & OpenKneeboard PNG | Full + Theater Overlays, Campaign Result `.miz` & Squadron Branding |
+| **Multi-Sim (`v2.1` Falcon BMS + IVC) & Voice/AI `AeroATC / AeroGCI / CATCC` (`v2.2`)** | Single-Seat `AeroLiveView` Rewind | Full Multi-Sim + Whisper Co-Controller, Local AI GCI/ATIS/LSO Partner & Unlimited Rewind | Multi-Controller Shared Picture, Handoffs/Sectors & Squadron Multi-Sim Training |
 
 ---
 
@@ -180,6 +174,8 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 - **All Shipped Releases & Changelogs:** [Browse GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)
 - **Feature Requests & Voting:** Share ideas and upvote upcoming features in Discord **`#feature-requests`**
 
+> *Trademark & Non-Affiliation Notice: AeroDebrief is an independent third-party flight-simulation debriefing tool and is not affiliated with, endorsed by, sponsored by, or approved by Eagle Dynamics SA (DCS World), Benchmark Sims (Falcon BMS), Raia Software Inc. (Tacview), Ciribob (DCS-SRS), Discord Inc., NOAA/NCEI, Microsoft Corporation, Laminar Research, or the authors/owners of Digital Kneeboard Simulator (DKS), CombatFlite, DCS-DTC, JAFDTC, OpenKneeboard, LotATC, SkyEye, MOOSE, DCSServerBot, Fox3, or other referenced third-party tools. All third-party product names, file formats, and trademarks remain the property of their respective owners and are cited strictly for descriptive interoperability and simulation-only reference.*
+
 ---
 
-*Applicable Release: v1.5.2 (beta) — Updated 2026-12-18T08:47:42Z*
+*Applicable Release: v1.5.2 (beta) — Updated 2026-12-18 21:55 UTC*
