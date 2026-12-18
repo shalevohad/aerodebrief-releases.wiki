@@ -1,10 +1,10 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.5.1` (`beta`) — Updated `2026-12-18T05:54:34Z`
+> **Applicable Release:** `v1.5.2` (`beta`) — Updated `2026-12-18T08:47:42Z`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.5.1` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Beta baseline through Phase 2A visual debrief dominance & automated grading, Phase 2B self-hosted `AeroDebrief.SquadronNode`, Cockpit AVTR Stage 1 MFDs & ecosystem bridges, Commercial GA with Cockpit AVTR Stage 2 HUD/HMD + isolated RWR audio & Interactive What-If simulation, Voice-Aware `AeroATC / AeroGCI / CATCC` live control, and Falcon BMS expansion. Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
@@ -20,6 +20,9 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.5.1` Open Be
 ---
 
 ## Shipped Baseline
+
+- ✅ **`v1.5.2` — Aerospace Reference Catalog & Kinematics Update (DCS 2.9.33.31054)** ([View `v1.5.2` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.2))
+  - **Aerospace Reference Catalog & Kinematics Update (DCS 2.9.33.31054):** Refresh factual aerospace reference catalog & missile kinematics parameters.
 
 - ✅ **`v1.5.1` — Carrier LSO Station & 7-Class Hull Calibration, Instant Collab Studio Entry & Total Live Workspace Sync, Fox-2 IR Seeker Heatmap PIP & 3D Sun/Moon/Eclipses/Terrain Shadows** ([View `v1.5.1` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.1))
   - **End-to-End Carrier LSO Station, LSODS Console & 7-Class Hull Calibration:** Full carrier approach pass detection, ADMACS Marshal and recovery pattern queue, automated LSO grading & persistent Greenie Board, zero-overlap LSODS workstation console, 4-camera 3D optical rig (`PLAT Centerline`, `LSO Platform`, `Deck Edge`, `Chase`) with TDZ-anchored 7-class carrier hull alignment, SRS carrier frequency soloing, and 2D BRC-Up recovery map.
@@ -179,4 +182,4 @@ Solo core recording, `ACMI-Only` playback, and joining collaborative debrief roo
 
 ---
 
-*Applicable Release: v1.5.1 (beta) — Updated 2026-12-18T05:54:34Z*
+*Applicable Release: v1.5.2 (beta) — Updated 2026-12-18T08:47:42Z*
