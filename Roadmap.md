@@ -1,10 +1,10 @@
 # AeroDebrief Product Roadmap (`v1.1` → `v2.2`)
 
-> **Applicable Release:** `v1.5.2` (`beta`) — Updated `2026-12-18 21:55 UTC`
+> **Applicable Release:** `v1.5.3` (`beta`) — Updated `2026-12-20 00:15 UTC`
 
 **Status Legend:** `✅ Shipped` • `🟨 In Progress` • `⬜ Planned`
 
-This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Beta baseline across a 3-stage simulator-agnostic rollout: Wave 0 (`v1.5.3` Telemetry v2, studio rollup & multi-sim architecture foundation), Wave 1 (`v1.6` **Stage 1:** Automated Round-Trip Plan → AI Debrief → Results Sync via `AOMX v1`, `AeroLiveView`, live Discord auto-cards, 3D debrief precision & opt-in read-only local MCP bridge), Wave 2 / Phase 3 (`v1.7` **Stage 2:** Native Squadron Management + Bidirectional Wing Sync + Sandboxed Embeddable Flight-Planner Host → `v2.0 GA` Sustainable Freemium GA, Interactive What-If Ghost Sandbox & Cockpit AVTR Stage 2 HUD/HMD + OpenXR VR + isolated RWR audio), and Wave 3 / Phase 4 (`v2.1` **Stage 3:** Drop-in Falcon BMS & Multi-Sim expansion first, followed by `v2.2` Multi-Sim Voice/AI-differentiated `AeroATC / AeroGCI / CATCC`). Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
+This roadmap tracks **AeroDebrief** milestones from our current `v1.5.3` Open Beta baseline across a 3-stage simulator-agnostic rollout: Wave 0 (`v1.5.3` Telemetry v2, studio rollup & multi-sim architecture foundation), Wave 1 (`v1.6` **Stage 1:** Automated Round-Trip Plan → AI Debrief → Results Sync via `AOMX v1`, `AeroLiveView`, live Discord auto-cards, 3D debrief precision & opt-in read-only local MCP bridge), Wave 2 / Phase 3 (`v1.7` **Stage 2:** Native Squadron Management + Bidirectional Wing Sync + Sandboxed Embeddable Flight-Planner Host → `v2.0 GA` Sustainable Freemium GA, Interactive What-If Ghost Sandbox & Cockpit AVTR Stage 2 HUD/HMD + OpenXR VR + isolated RWR audio), and Wave 3 / Phase 4 (`v2.1` **Stage 3:** Drop-in Falcon BMS & Multi-Sim expansion first, followed by `v2.2` Multi-Sim Voice/AI-differentiated `AeroATC / AeroGCI / CATCC`). Follow live development progress in **Discord `#roadmap`** ([Join AeroDebrief Discord](https://discord.gg/r4muumhX6)) and inspect shipped builds in **[GitHub Releases](https://github.com/shalevohad/aerodebrief-releases/releases)**.
 
 ---
 
@@ -21,6 +21,9 @@ This roadmap tracks **AeroDebrief** milestones from our current `v1.5.2` Open Be
 ---
 
 ## Shipped Baseline
+
+- ✅ **`v1.5.3` — Hub App Shell, 3-Tier Viewshed, Radar & Terrain Polish** ([View `v1.5.3` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.3))
+  - **Hub App Shell, 3-Tier Viewshed, Radar & Terrain Polish:** Desktop Hub overhaul with collapsible rail and smart archive pairing, 3-tier Viewshed combat threat colors with IADS radar-loss suppression, cleaner weapon radar rendering and map-bearing icon alignment, 3D terrain DEM seam fix, and SAFE weapon-separation alert accuracy.
 
 - ✅ **`v1.5.2` — Aerospace Reference Catalog & Kinematics Update (DCS 2.9.33.31054)** ([View `v1.5.2` Changelog](https://github.com/shalevohad/aerodebrief-releases/releases/tag/v1.5.2))
   - **Aerospace Reference Catalog & Kinematics Update (DCS 2.9.33.31054):** Refresh factual aerospace reference catalog & missile kinematics parameters.
@@ -178,4 +181,4 @@ Core 2D/3D debriefing, solo multi-server recording, `ACMI-Only` playback, zero-i
 
 ---
 
-*Applicable Release: v1.5.2 (beta) — Updated 2026-12-18 21:55 UTC*
+*Applicable Release: v1.5.3 (beta) — Updated 2026-12-20 00:15 UTC*
