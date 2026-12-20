@@ -1,5 +1,5 @@
 ### AeroDebrief User Wiki
-**`v1.5.2`** • `beta`
+**`v1.5.3`** • `beta`
 
 * **[Home & Overview](Home)**
 * **[Product Roadmap](Roadmap)**
@@ -20,4 +20,4 @@
   * [Privacy Policy](Privacy-Policy)
 
 ---
-*Applicable Release: v1.5.2 (beta) — Updated 2026-12-18T21:55:18Z*
+*Applicable Release: v1.5.3 (beta) — Updated 2026-12-20T00:15:07Z*
