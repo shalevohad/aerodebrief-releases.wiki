@@ -1,6 +1,6 @@
 # AeroDebrief User Wiki — Privacy Policy
 
-> **Applicable Release:** `v1.6.0` (`beta`) • **Updated:** `2026-12-23T23:08:32Z`
+> **Applicable Release:** `v1.6.0` (`beta`) • **Updated:** `2026-12-23T23:26:40Z`
 
 **Effective Date:** December 15, 2026  
 **Last Updated:** December 22, 2026
@@ -113,4 +113,4 @@ We may update this Privacy Policy to reflect operational, legal, or regulatory c
 
 ---
 
-*Applicable Release: v1.6.0 (beta) — Updated 2026-12-23T23:08:32Z*
+*Applicable Release: v1.6.0 (beta) — Updated 2026-12-23T23:26:40Z*
